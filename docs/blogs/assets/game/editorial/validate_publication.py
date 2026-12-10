@@ -7,6 +7,8 @@ import json
 import re
 import struct
 import subprocess
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
 BLOGS = HERE.parents[2]
@@ -38,11 +40,14 @@ def prose_count(text):
 
 
 def validate(require_ready=False):
-    """逐篇检查结构、资源和代码原样保留，并输出可定位的错误。"""
+    """逐篇检查结构、资源、原稿代码保留与新增片段出处，并输出可定位的错误。"""
     baseline = read_json(HERE / "baseline.json")
-    changes = {x["id"]: x for x in read_json(HERE / "article_changes.json")}
+    changes = {x["id"]: x for x in read_json(HERE / "revision-2026-12-10.json")}
+    sources = {x["id"]: x for x in read_json(HERE / "code_sources.json")}
     links = {x["id"]: x for x in read_json(HERE / "series_links.json")}
     diagrams = {x["path"]: x for x in read_json(HERE / "diagram_render_results.json")}
+    ledger = {x["id"]: x for x in read_json(HERE / "publication_ledger.json")["articles"]}
+    directory = (BLOGS / "发布准备清单.md").read_text(encoding="utf-8")
     errors, rows, all_images = [], [], set()
     code_counts = {}
 
@@ -57,7 +62,15 @@ def validate(require_ready=False):
         p = BLOGS / a["file"]
         t = p.read_text(encoding="utf-8")
         config = read_json(p.with_suffix(".publish.json"))
-        check(config["id"] == ident and config["title"] == a["title"] == t.splitlines()[0][2:], ident + " 标题/ID")
+        check(ledger[ident]["title"] == config["title"] and ledger[ident]["file"] == a["file"], ident + " 发布台账")
+        check(f"[{config['title']}](./{a['file']})" in directory, ident + " 当前目录标题")
+        actual_refs = re.findall(r"第\d{2}篇《[^》]+》", t)
+        check(actual_refs == [r["replacement"] for r in links[ident]["references"]], ident + " 前文映射数量/顺序")
+        for ref in links[ident]["references"]:
+            target_title = changes[ref["target"]]["title"]
+            check(ref["replacement"] == "第" + ref["target"][-2:] + "篇《" + target_title + "》", ident + " 回顾标题不同步")
+        check(changes[ident]["reading"]["url"] in t, ident + " 推荐记录不同步")
+        check(config["id"] == ident and config["title"] == changes[ident]["title"] == t.splitlines()[0][2:], ident + " 标题/ID")
         check(config["schemaVersion"] == 2 and config["platform"] == "csdn", ident + " 配置版本")
         check(config["categoryNames"] == ["末法纪元", "Godot"] and "categoryName" not in config, ident + " 双分类")
         check(config["articleType"] == "original", ident + " 原创类型")
@@ -66,7 +79,37 @@ def validate(require_ready=False):
         check(not re.search(r"PUBLISH_ASSIST|\{\{(?:IMG|LINK):", t), ident + " 发布占位残留")
         check(t.count("```") % 2 == 0, ident + " 代码围栏不成对")
         blocks = re.findall(r"```([^\n]*)\n(.*?)```", t, re.S)
-        check(blocks == re.findall(r"```([^\n]*)\n(.*?)```", a["body"], re.S), ident + " 代码被改写")
+        old_blocks = re.findall(r"```([^\n]*)\n(.*?)```", a["body"], re.S)
+        cursor = 0
+        for block in old_blocks:
+            while cursor < len(blocks) and blocks[cursor] != block:
+                cursor += 1
+            check(cursor < len(blocks), ident + " 原稿代码缺失或被改写")
+            cursor += 1
+        check(len(blocks) == len(sources[ident]["blocks"]), ident + " 代码出处数量")
+        for (language, code), rec in zip(blocks, sources[ident]["blocks"]):
+            check(hashlib.sha256(code.encode()).hexdigest() == rec["sha256"], ident + " 代码出处哈希")
+            if rec["kind"] == "source_excerpt":
+                check(not rec["unmatchedLines"], ident + " 代码与源码有未匹配语句")
+                check(rec["url"] in t and rec["commit"] in rec["url"], ident + " 固定源码链接")
+                raw = subprocess.check_output(["git", "show", rec["commit"] + ":" + rec["path"]], cwd=ROOT, text=True)
+                region = "\n".join(raw.splitlines()[rec["startLine"]-1:rec["endLine"]])
+                normalize = lambda line: re.sub(r"\s+", "", line.split("#")[0]).replace("\\", "")
+                flat = "".join(normalize(line) for line in region.splitlines())
+                offset = 0
+                for line in code.splitlines():
+                    value = normalize(line)
+                    if not value:
+                        continue
+                    at = flat.find(value, offset)
+                    check(at >= 0, ident + " 源码行号范围不含片段: " + rec["path"])
+                    if at >= 0:
+                        offset = at + len(value)
+        check("各位看官" not in t and "大家好，我是" not in t, ident + " 固定开场残留")
+        check("点赞、收藏并关注" in t, ident + " 互动结尾")
+        check(t.rstrip().endswith("> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**"), ident + " 新版署名")
+        check("blog.csdn.net/fungleo/article/details/" in t.split("### 相关内容", 1)[1], ident + " 已发布延伸阅读")
+        check(config["title"].startswith("Godot 游戏开发·末法纪元 " + a["number"] + "·"), ident + " 新版标题格式")
         for index, (language, code) in enumerate(blocks):
             code_counts[language] = code_counts.get(language, 0) + 1
             if language == "sh":
@@ -105,7 +148,7 @@ def validate(require_ready=False):
                 check(key in diagrams and diagrams[key]["sha256"] == sha, ident + " 图解制作记录校验")
             all_images.add(key)
             image_rows.append({"path": key, "width": width, "height": height, "sha256": sha})
-        check(digest(p) == changes[ident]["finalSha256"], ident + " 正文变更记录哈希")
+        check(digest(p) == changes[ident]["afterSha256"], ident + " 正文变更记录哈希")
         source = subprocess.check_output(["git", "show", f"6c7aa51b:docs/blogs/{a['file']}"], cwd=ROOT)
         check(hashlib.sha256(source).hexdigest() == a["sha256"], ident + " 历史审阅基线不一致")
         for ref in links[ident]["references"]:
@@ -122,8 +165,8 @@ def validate(require_ready=False):
     diff = subprocess.run(["git", "diff", "--check"], cwd=ROOT, text=True, capture_output=True)
     check(diff.returncode == 0, "git diff --check: " + diff.stdout + diff.stderr)
     changed = subprocess.check_output(["git", "diff", "--name-only", "-z"], cwd=ROOT, text=True).strip("\0").split("\0")
-    check(all(p.startswith("docs/blogs/") for p in changed), "存在博客目录外的已跟踪修改")
-    return {"date": "2026-11-10", "passed": not errors, "errors": errors,
+    check(all(p.startswith("docs/blogs/") for p in changed if p), "存在博客目录外的已跟踪修改")
+    return {"date": datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat(), "executedAt": datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(), "historicalAuditDate": "2026-11-05", "passed": not errors, "errors": errors,
             "scope": "本地文章/发布配置/配图静态检查；不代表线上发布或游戏测试通过",
             "sourceAuditCommit": "6c7aa51b", "sourceHead": baseline["commit"],
             "articleCount": len(rows), "imageCount": len(all_images), "codeBlocks": code_counts,

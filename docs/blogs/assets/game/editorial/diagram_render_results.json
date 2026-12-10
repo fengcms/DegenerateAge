@@ -1711,7 +1711,7 @@
       1500,
       1000
     ],
-    "sha256": "bb05ca05b164f008408ee4da71058bd3673daa98a0473f8b252610a0565d7801",
+    "sha256": "008ab141cc39f60b2b68362e25fd8e9b3e186dca6005816b3419f3476cc4222e",
     "textBounds": "passed",
     "method": "Pillow deterministic diagram"
   },

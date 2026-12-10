@@ -1,0 +1,3199 @@
+[
+  {
+    "id": "GAME-01",
+    "file": "01-为什么一个全栈开发者要做单机ARPG.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/产品文档/01-产品定位与愿景.md"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "d9cb18953a37b199cf1fd249e6fcf4d0ea669111a927b3b0e8354672a0ef73de",
+        "kind": "text_diagram"
+      }
+    ]
+  },
+  {
+    "id": "GAME-02",
+    "file": "02-打宝成长和探索怎样变成验收标准.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/产品文档/03-核心循环与战斗系统.md",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "09ca7174b7789b782f300e95ffffae9c839c1efb1db13e95ec96ecb32a565b6a",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "291d82818650fecbdb5df4ef01fa584dd4174b7d172b68d4df3fc2378d4806a3",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-03",
+    "file": "03-首版到底不做什么.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/产品文档/01-产品定位与愿景.md"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "yaml",
+        "sha256": "d56207353300a2efa7b67ab1c51076a668508f0e33167c80171ac47cb73837b1",
+        "kind": "teaching_example"
+      }
+    ]
+  },
+  {
+    "id": "GAME-04",
+    "file": "04-Godot选型与工程第一天.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/产品文档/12-技术栈选型与工程准备.md",
+      "project.godot",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "a8b83ad773b71b889fb23c7cb7a67a172a35d0ae775fa92ea994072218f4f819",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "d1d68a7eb8212d7ec55c6110c980e00bc6e6f1ddf9098ccbd314e498ce6ff396",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      },
+      {
+        "index": 3,
+        "language": "ini",
+        "sha256": "67494de35630fa7983bfc40973325daeefb107a48df89135a2999a0c7c91dd34",
+        "kind": "source_excerpt",
+        "path": "project.godot",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 15,
+        "endLine": 30,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/project.godot#L15-L30",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      }
+    ]
+  },
+  {
+    "id": "GAME-05",
+    "file": "05-从最小闭环到M10里程碑怎样演变.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/工程文档/02-阶段开发计划与验收标准.md"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "aece6cb8dcc69cf4a0c53d4c787b5755ca5f407c228346eda10f7605594b4f4a",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "e846fed9f5e359098d287c13572e67336b0805de94e39a058c359f88eb206ad5",
+        "kind": "command_example",
+        "paths": []
+      }
+    ]
+  },
+  {
+    "id": "GAME-06",
+    "file": "06-与AI协作需求为什么要写成契约.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "AGENT.md",
+      "scripts/systems/sell_gear_policy.gd",
+      "autoload/game_state.gd"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "0c86a25bbe12777d3b5c959bc06bc3d5c99d5c761643de26dfb32883a6b36c62",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "080c6174f053c6df94e24c2f7b9adf4ea6d6b0ebfae97845f21184c5ba8bc09f",
+        "kind": "command_example",
+        "paths": [
+          "autoload/game_state.gd",
+          "scripts/systems/sell_gear_policy.gd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-07",
+    "file": "07-一份产品需求怎样拆成开发任务.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/工程文档/19-M6出行系统（免费步行与车夫直达）实施方案.md",
+      "autoload/map_service.gd"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "yaml",
+        "sha256": "a73165ff152c59d76c6229ffa5cfd2bf888bc54d53ac699575ad486f00209e9b",
+        "kind": "teaching_example"
+      }
+    ]
+  },
+  {
+    "id": "GAME-08",
+    "file": "08-什么时候该停下来做完整度审查.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/审阅报告/核心完整度审查/00-总体方法论.md",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "sh",
+        "sha256": "66fbcbe0e98efd627e33df32875a9f19730d4bf790402fe8a5aa54536840b6bf",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-09",
+    "file": "09-从网页状态走向游戏状态.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/inventory.gd",
+      "autoload/game_state.gd"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "b25c8b05e8fb9ffa0a447b7d87078bac2d9cea25357e8a5f6467ce62ec85bfd9",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "cf2cac1f8624dd500e3f1fac773de9c57d3ad93c806e677aac6b032635216e41",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/inventory.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 29,
+        "endLine": 36,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/inventory.gd#L29-L36",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "49a9935a4f699f2bd9e88cf440bb35171c3756330626f659f993d2f54f9f0a7c",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 813,
+        "endLine": 820,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L813-L820",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      }
+    ]
+  },
+  {
+    "id": "GAME-10",
+    "file": "10-模板实例和显示数据为什么分开.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/item_factory.gd",
+      "scripts/systems/equipment_math.gd"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "9018a804e80750a48ac25ec80adc3db832a9b973449392d3d8acc53ac30bbf25",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "4dc5676ab1015a7cbc913a4102e50285840f35f8093b184cf423920e93bec0e0",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/item_factory.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 132,
+        "endLine": 152,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/item_factory.gd#L132-L152",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "52522f392a899a8b17b6bf48b7357e2c340f033b275611a68df68d4db3a9d3ad",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment_math.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 48,
+        "endLine": 62,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment_math.gd#L48-L62",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      }
+    ]
+  },
+  {
+    "id": "GAME-11",
+    "file": "11-JSON越来越多怎样防止配错.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/data_loader.gd",
+      "tools/check_map_catalog.py",
+      "tools/check_monster_catalog.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "python",
+        "sha256": "a705640aca854b3245466c7fd9c06c01ec339c25196289f7a37e48b7affdb4ed",
+        "kind": "teaching_example"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "ef55b77191d0f2b4fcd8227e67a4fe60621f505d603edef72cb108bb401e961a",
+        "kind": "command_example",
+        "paths": [
+          "tools/check_map_catalog.py",
+          "tools/check_monster_catalog.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-12",
+    "file": "12-地图从总表拆成一图一目录.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "tools/map_catalog.py",
+      "tools/check_map_catalog.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "43b4e580b858167ddf5ca470f5330fa1f80cc855c3489a003556f9b011b63a61",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "da1269055bf48045ff6f5075959f497421b13c20f403bcf50c5a883be274fb6b",
+        "kind": "command_example",
+        "paths": [
+          "tools/check_map_catalog.py"
+        ]
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "93259b98a1f2e237149c416db81aaf78810dd5ec6ce29df24c34a3b0101df1d8",
+        "kind": "command_example",
+        "paths": [
+          "tools/check_map_catalog.py",
+          "tools/check_map_catalog.py"
+        ]
+      },
+      {
+        "index": 4,
+        "language": "python",
+        "sha256": "15b332f67cb55856b7dc6a8a345e0a111e60bdfa8204b38ff3c577c11af31a8b",
+        "kind": "teaching_example"
+      }
+    ]
+  },
+  {
+    "id": "GAME-13",
+    "file": "13-怪物按章组织能力不按身份分支.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/data_loader.gd",
+      "tools/monster_catalog.py",
+      "tools/check_monster_catalog.py",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "json",
+        "sha256": "09f14a790c78506671f8e63233d0fa5894c05b71215f9223b3b593edde952fd0",
+        "kind": "teaching_example"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "76d9b38557f10c917f3c7fd2a71f0a2cdd9f449028a795ef0d6a5e95c27228fa",
+        "kind": "command_example",
+        "paths": [
+          "tools/check_monster_catalog.py",
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-14",
+    "file": "14-为游戏做地图编辑器值不值.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "addons/camp_map_editor/camp_map_document.gd",
+      "tools/apply_camp_map_editor.py",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "ebe7412458d10e3838fe4e75a2cc93c95ba099e394b59db1605d6cd01398efbd",
+        "kind": "source_excerpt",
+        "path": "addons/camp_map_editor/camp_map_document.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 266,
+        "endLine": 275,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/addons/camp_map_editor/camp_map_document.gd#L266-L275",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "8b4d24eea2bf4bd5738af277326fba1416c900194bacca9763c0616a73be08c9",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-15",
+    "file": "15-地图编辑器离UGC平台有多远.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "addons/camp_map_editor/README.md",
+      "tools/apply_camp_map_editor.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "json",
+        "sha256": "2f527112c1a982875b2cc556897f3ea114af7844d42ae4ea069d96a667ed1725",
+        "kind": "teaching_example"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "c80a2a8d609cf1245b33f579ad633af1cd1cfc2723fb9dfac51f7cb25c40a813",
+        "kind": "command_example",
+        "paths": [
+          "tools/apply_camp_map_editor.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-16",
+    "file": "16-文件都在游戏为什么启动不了.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/工程文档/启动失败诊断（资源导入缓存未就绪引发脚本连锁编译失败）.md",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "c656b92df12cc3ad3952d5b394d8eaeca8e1e85f8f4ee8ee43e814903e7305d8",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "880fea8f112d0894b97ae84d5acb718ee9cc3c152df2c7773525cb7f0239053a",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "78d6e35d55918e8b0e6b29e0f8a802f8473b910a7e566db6bc1574a0fab402ef",
+        "kind": "command_example",
+        "paths": []
+      }
+    ]
+  },
+  {
+    "id": "GAME-17",
+    "file": "17-斜着看的世界坐标不能跟着乱.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/iso.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "4a26eaaae8dd3009cce6f63e29c291f6bf0e69c725bc6cd0890328f487985815",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/iso.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 22,
+        "endLine": 23,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/iso.gd#L22-L23",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "697f783ef7fe3b1c022f1020c6d4c4646566569e51cd22928fef00675e782053",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/iso.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 30,
+        "endLine": 33,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/iso.gd#L30-L33",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "f0cdeb122354550239bd856ffb0445b5d2607a21acfbf3d282c64ab71e19dae7",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/iso.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 63,
+        "endLine": 79,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/iso.gd#L63-L79",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "465c2f4eda46a289fd5937902e21bf36b39c75e538d9667a2bbdcd95cc3673af",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-18",
+    "file": "18-键盘鼠标和自动移动谁说了算.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/player.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "a5e488fc2ed24ca181256e6ed2f549b696f13bc02578845e7512ee91a011ad66",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/player.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 391,
+        "endLine": 392,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/player.gd#L391-L392",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "12eb07af00932666a983072ea7bd55aaa8165d6b711b813c06309bf9ef76a8a5",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-19",
+    "file": "19-看着能过的墙角为什么走不过去.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/world/cave_layout.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "a1911c12c8e0d89b084a4efd16686bd14672b027e5642f20214e6579cf336471",
+        "kind": "source_excerpt",
+        "path": "scripts/world/cave_layout.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 168,
+        "endLine": 174,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/world/cave_layout.gd#L168-L174",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "03f16bedb3ec827c1707eabc248dc167acf592299703ebcb2ff94dba3f1715f4",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-20",
+    "file": "20-门打开后哪些缓存应该作废.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/world/cave_layout.gd",
+      "scripts/world/cave_navigator.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "8f61715897e5ef3fc50952fc77158f53efc8e0b1aa20871c0702e7ce2da2ab1d",
+        "kind": "source_excerpt",
+        "path": "scripts/world/cave_layout.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 79,
+        "endLine": 82,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/world/cave_layout.gd#L79-L82",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "d4ff13e3e104c680a2aa0677b7a67769aa9a9ba1588ff34484f8ede01c3be30f",
+        "kind": "source_excerpt",
+        "path": "scripts/world/cave_navigator.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 20,
+        "endLine": 23,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/world/cave_navigator.gd#L20-L23",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "a5d87c266d0612d25facb67ff5a7f9c02dbe832149dc40c7fcbafc14522c72dd",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-21",
+    "file": "21-六百多个候选点需要逐个寻路吗.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/world/cave_layout.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "80b487c75b6018315c8fbe678845a9ebc6aecf7fe35300ab3f5e84206ab53b40",
+        "kind": "source_excerpt",
+        "path": "scripts/world/cave_layout.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 155,
+        "endLine": 157,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/world/cave_layout.gd#L155-L157",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "f0bd9538d071c290b642c06a4ed8110b9196cc3e90db445a0058415ecc333d3d",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-22",
+    "file": "22-自动战斗不是循环按攻击.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/auto_battle.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "103bdb80f2d64a27ed08a752ed1f4db9c39fc5617b820a016da099f169ebdffc",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/auto_battle.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 205,
+        "endLine": 241,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/auto_battle.gd#L205-L241",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "bc3951427e842607f14064aa5ddd8a2d54839a10af377ad59bd9703fe6d0c596",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-23",
+    "file": "23-自动找怪为什么要记住巡游进度.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/auto_roam_plan.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "e532d2de33233d16075f41b3717fd3ab614b12024632196d9f043ae467b094a1",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/auto_roam_plan.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 26,
+        "endLine": 34,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/auto_roam_plan.gd#L26-L34",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "478c3826dc03c50b299a453880863c05fb1429c718823838f326cce3376be61c",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-24",
+    "file": "24-Boss打到一半为什么换目标.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/auto_battle.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "9ef81477369b19373180c96d0955ea9f6eb856b654f3952b9a55233fdf103071",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/auto_battle.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 740,
+        "endLine": 744,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/auto_battle.gd#L740-L744",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "f8717c8480b9b1870b1a50d0fb3ef1df9618c282f848497831965cf57a9eaa57",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-25",
+    "file": "25-地图变大刷新怪物不能跟着变贵.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/world/spawner.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "1b0b7282a73b1106b8861ffe2f4470269d343e780196a9b2b42275204b9b613e",
+        "kind": "source_excerpt",
+        "path": "scripts/world/spawner.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 84,
+        "endLine": 175,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/world/spawner.gd#L84-L175",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "d1cc4140ec0af794c954b6edafe8c91c2397ebb47c0e209ddade3e47d6d92a36",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-26",
+    "file": "26-免费步行与付费车夫怎样各有价值.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/map_service.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "8d1e1315d681c0e47698122de9a68f5ca61711dac746414c90461ec4ae68b9a4",
+        "kind": "source_excerpt",
+        "path": "autoload/map_service.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 459,
+        "endLine": 461,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/map_service.gd#L459-L461",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "9835732cefb6c78e5714d40dca5a8d32bb5397b8711ce7df43c8369482ab5935",
+        "kind": "source_excerpt",
+        "path": "autoload/map_service.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 636,
+        "endLine": 659,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/map_service.gd#L636-L659",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "903c5c08ca6a5bda6eada4024b257c8e0143b737d6ca22d6c135f4ab4dbb4d31",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-27",
+    "file": "27-小地图显示整张图还是附近道路.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/map_canvas.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "a5f6376160ae79c9ac51746fbf234c611f9cb2cb34f241bf7997465215776842",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/map_canvas.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 197,
+        "endLine": 201,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/map_canvas.gd#L197-L201",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "24f7830c3e2fc95cc670a69ab54f4d5eb36f875c01ea9c72f55ac03fa199b03a",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-28",
+    "file": "28-迷雾任务标记和路线怎样共用世界.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/fog.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "4781f44dd855bbea9e3a62fdfd47960cc793c9a03361a4bb1b56369621464085",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/fog.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 38,
+        "endLine": 41,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/fog.gd#L38-L41",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "5767fc4fa5aa713cdab1f169d1dd330b406715ca3bc438d10a4aec5c4658e056",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-29",
+    "file": "29-一次攻击在哪一步算伤害.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/combat.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "8e7fbd7192f04c6cbe727eefc924aa94a58a08b6403da0a75ca774c94d8b1171",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/combat.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 48,
+        "endLine": 49,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/combat.gd#L48-L49",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "6f46bdf99a2cc8df758c12f8d4cca142d038fc7023416eefaf8715ba2ad27f27",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-30",
+    "file": "30-伤害公式为什么要能更换随机源.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/combat.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "8ef542f345e0656fb927aafa99276b5d2651c335c2a1e68ae76bde104d287a94",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/combat.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 38,
+        "endLine": 38,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/combat.gd#L38-L38",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "7b8df98c2558f33fa6480615cc17d0089b11481f8216e514c909486725f1757d",
+        "kind": "teaching_example"
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "9ec81a1273fb2413204ae320dce3f7480035f51567d5163b9897f36cd89dc52c",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-31",
+    "file": "31-怪物状态机还要管理死亡以后.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/monster.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "37d60462ccc952eba912ba2fda23f85f84db4cf27a2f98094e360a78e27ea8de",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/monster.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1083,
+        "endLine": 1088,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/monster.gd#L1083-L1088",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "c11d210f8a4568f54b6d585b0894b3663ce8739bc9038d89419e7bc1c40b0dd1",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-32",
+    "file": "32-Boss没有接战为什么已经放技能.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/monster.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "088ea59b87e5b6a1642837df92a39b277785d19ab8345387a242f9d472c53018",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/monster.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 456,
+        "endLine": 540,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/monster.gd#L456-L540",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "6ead18e249f9586fe0f03758e7acb39af6be3f716cbf340866544196d66d34e5",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-33",
+    "file": "33-技能不只是几个伤害系数.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/player.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "53efb7ae4c19f7365b061c5f65a7ab7c251c61902714357989d6daa6b297f722",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/player.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 693,
+        "endLine": 698,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/player.gd#L693-L698",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "a0f5a141ec40a86c7eb59455a9403e5d01d81da4e10915cc754d9bad528a46a2",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-34",
+    "file": "34-从武士扩到法师哪里容易写死.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/player_class.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "398725a17801d7e20d8a4e64e2aba7e9e3da9126b22102b561e7f52cd19b9286",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/player_class.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 15,
+        "endLine": 41,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/player_class.gd#L15-L41",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "9fd503035258c14e924a2462f2631c476654ec16a89704f8ab89274d96ef8bee",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-35",
+    "file": "35-被围住以后法师为什么不群攻.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/auto_battle.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "b4ed8be57aaeb560a6478fcf958d2866d76934fe62512d07c86b914bb6f08f13",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/auto_battle.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 337,
+        "endLine": 343,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/auto_battle.gd#L337-L343",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "675fa276554d8c228c45cc91bb0e404899e8f7fe14ca2e3288c3495bfa0bbd16",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-36",
+    "file": "36-自动喝药和魔法盾怎样形成资源玩法.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/consumable.gd",
+      "scripts/entities/player.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "9faec26a58ecd756a63a0832f2ebacecfe95fc2d9af6dfb2998f2a4dc483fdc8",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/consumable.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 45,
+        "endLine": 49,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/consumable.gd#L45-L49",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "82062fc0b0e73f6575d4e29baad46ad0db23c1adcb6787a231d88f9baaab6370",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/player.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 455,
+        "endLine": 462,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/player.gd#L455-L462",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "3c198967711abc64a4e1cff3b12cc377756c7c4be8d13b70d73beb97b2bf134d",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-37",
+    "file": "37-技能升阶怎样留下成长空间.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/skill_progression.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "d8ede253d7d06fcb8654c578cf0dff73386ed7428767b12c89fb0ea96e46d4a9",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/skill_progression.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 46,
+        "endLine": 59,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/skill_progression.gd#L46-L59",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "8210b154e59ccf0849843d0a4c7e2fbdffdc3a29cdb58e90da6223e130b518ee",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-38",
+    "file": "38-等级高了为什么打怪没慢多少.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/balance.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "python",
+        "sha256": "0b15f96bd93c134c0346040918e7af4880e3fb4e7b03b4d8b73b647ec7573aa4",
+        "kind": "teaching_example"
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "a7adbcdcb8ea0d555a67da27e25f5b173f5b1a88fb94bc7d1645ecd120290e0a",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-39",
+    "file": "39-装备跨级二十级缓冲怎样设计.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/equipment_gap.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "74099d226f9f28f25b3a242a1a2563e6d32b766f3b22fbec8f2ff169ebb21c3b",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "d3786268df461e2b90388149148cecbeec3b77db115d26d3bc469fd99cdf1da5",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment_gap.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 59,
+        "endLine": 63,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment_gap.gd#L59-L63",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "fd6f4d671a3a5ed49c4566a35ee010011935b8d8c1fcd3f20322831f71f39b32",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-40",
+    "file": "40-地上的攻击范围为什么必须是椭圆.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/iso.gd",
+      "scripts/entities/boss_action.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "c7022230d2f53ab4ad7f2f10f1472d6b594e2f824f6f10561916b6674d847429",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/iso.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 59,
+        "endLine": 68,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/iso.gd#L59-L68",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "d27614f69a8c2a54519f965fec87aeb15513c0af5bd40bdeb7c1e8c7ca091485",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/boss_action.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 262,
+        "endLine": 268,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/boss_action.gd#L262-L268",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "python",
+        "sha256": "9bbd7b47670dace36a7d1cc0f073738a4270fb9d5bec2f1d4bca31b0eb40032c",
+        "kind": "teaching_example"
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "21c246fdaf947167be4c38e56d1db3975ab06bf11d3fcc8bb99e857a365960cc",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-41",
+    "file": "41-等级品质星级分别解决什么.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/equipment_math.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "311cc8fcf178c6afee57ba8a8aec3dd99b4835ca611af94d1342826aa6768792",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment_math.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 13,
+        "endLine": 15,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment_math.gd#L13-L15",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "5404084bcc575e04ccde65718182dbce0a7f4aa1a363c38372444b5f6a99799d",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-42",
+    "file": "42-装备为什么需要稳定实例ID.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/equipment.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "d3ca391bd01e9f7b11aa87b8b8dc80eb7468e11709f7658ffc1bb860ec4dd27b",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 284,
+        "endLine": 287,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment.gd#L284-L287",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "9bbba86e5fc2a15c2aad78bb81ae1c04c3c9674439529eaa3d13182eedbb8721",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1613,
+        "endLine": 1615,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L1613-L1615",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "8c619e2a484ec39aca5c8c1a911aa440d1c07631e2bdec4445ab75a781bb090f",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-43",
+    "file": "43-左右两个槽怎样判断新装备更强.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/equipment.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "f326dfcb6f9e984f2d104dbc4e6d9926c37005f35b8bd0de5988fb3bca89e1e6",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 110,
+        "endLine": 112,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment.gd#L110-L112",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "8410a8f8b2d09d09422f30abf9b4cfc9df2dc0f7ffb04f93ad0d64288fb6c4bd",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 145,
+        "endLine": 148,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment.gd#L145-L148",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "06f40e4531fbcc9e59ae6864c1b80455bc5dee760e54012b1ea9365edf390cb1",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/equipment.gd",
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-44",
+    "file": "44-十级一套装备简化了什么.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/item_factory.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "13608fb5b8656c78475fff9d59300e093970d477de5ca3a5ea7780686b7d2bf4",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/item_factory.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 43,
+        "endLine": 48,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/item_factory.gd#L43-L48",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "f7c01e6eefc1fa042b1ed114071ec91811010ba49d8713510731e570c31f4476",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/item_factory.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-45",
+    "file": "45-升星与套装怎样互相放大.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/upgrade.gd",
+      "scripts/systems/set_bonus.gd",
+      "tools/run_isolated_tests.py",
+      "autoload/game_state.gd"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "762ae59eefa9fce3b5cb2d3175b32c9e3854c6c623045dc049bc1c33538ec2ac",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/upgrade.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 12,
+        "endLine": 14,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/upgrade.gd#L12-L14",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "abe98a4e7f8a6390d1f18df19b475398d8c77bb2d8828307bf39a14fee5ebb0e",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/set_bonus.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 116,
+        "endLine": 116,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/set_bonus.gd#L116-L116",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "2d4aaf535aa9bc361607df12d57d57856896b87af019b2de827737c2f28b6c34",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/set_bonus.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 181,
+        "endLine": 183,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/set_bonus.gd#L181-L183",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "91fda853f1a094ec2471f79b38f37167207ce08155bd226d7ffbc5a96dff1c99",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "autoload/game_state.gd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-46",
+    "file": "46-保星升级怎样保住玩家的投入.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/equipment_fusion.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "eed7939e8093d9951e73301045718802db7f6c0ee9a822f898580039754fb417",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/equipment_fusion.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 206,
+        "endLine": 207,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/equipment_fusion.gd#L206-L207",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "9447d1fa19f67922c3c49d81c8ece08b367793c55a3b8da3efa20dc78a3a298c",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/equipment_fusion.gd",
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-47",
+    "file": "47-战斗不停材料预选为什么老被清空.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/equipment_fusion_panel.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "37eb3926f4f8222e975dd86472a29df584ad8dd6ec15ac7456ba740a57f3552c",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/equipment_fusion_panel.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 499,
+        "endLine": 503,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/equipment_fusion_panel.gd#L499-L503",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "c4ad2c8eb83da0e38465e00f6a79dea044038bc49b32a242fb7b694ebf3cf544",
+        "kind": "command_example",
+        "paths": [
+          "scripts/ui/equipment_fusion_panel.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-48",
+    "file": "48-怎样锁定同一笔交易.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/equipment_fusion_panel.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "f816a840260efaf20fd8fd5f57b118e304e48bfdaa4dfe81458cedb962a8694d",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/equipment_fusion_panel.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 230,
+        "endLine": 232,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/equipment_fusion_panel.gd#L230-L232",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "73570a42b0362afc8c9bd3b0281e6f193a79eec7a526d2bb3ccdc2f6c592b20e",
+        "kind": "command_example",
+        "paths": [
+          "scripts/ui/equipment_fusion_panel.gd",
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-49",
+    "file": "49-四件合一随机应该落在哪里.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/gold_batch_fusion.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "77a59faecfa5d93857836934bd0a5e216294c0b0e07824983b19599dfd3b573d",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/gold_batch_fusion.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 39,
+        "endLine": 42,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/gold_batch_fusion.gd#L39-L42",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "793b95d11aee6c3fdad3e9726f2944ede3525c30ddd0992a5b27dfc3610be1da",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/gold_batch_fusion.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-50",
+    "file": "50-批量合成不能循环调用单次合成.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/gold_batch_work.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "f5ed7e58690c7e9b0615996b5dba05a9ddc75a2a0598ee3a9da5d81456129ac1",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/gold_batch_work.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 13,
+        "endLine": 17,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/gold_batch_work.gd#L13-L17",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "242203eb07640dba2fc5a2cc4d89c1eea18fc1538187c3df151269b394217dc2",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1570,
+        "endLine": 1579,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L1570-L1579",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "d58910456eda9dd9a6bbf513516a380788997caf8cdebd902213f0944d58b4dd",
+        "kind": "command_example",
+        "paths": [
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-51",
+    "file": "51-锁词条以后重铸规则怎样变.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/reforge.gd",
+      "scripts/systems/item_factory.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "d5139db6514ac539c7d79bd69c160790ee721ad7ec684e08e0b5d30d7a172406",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/reforge.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 69,
+        "endLine": 70,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/reforge.gd#L69-L70",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "5a840a4af9f10ce29deac338653aa476144375636bbfc1f8c572c3848dc182ef",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/reforge.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 52,
+        "endLine": 53,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/reforge.gd#L52-L53",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "9b664f5aedd4e0c4e56853f4988738b95a13c216b0d0da427dfbec2b8af2b6c3",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/reforge.gd",
+          "scripts/systems/item_factory.gd",
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-52",
+    "file": "52-第五词条怎样接进老装备.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/reforge_affixes.gd",
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "796c4c94e007c4900efc149616901ce36373ad7cc1c84eb3d261f105529b4622",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/reforge_affixes.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 4,
+        "endLine": 11,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/reforge_affixes.gd#L4-L11",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "626bf13d32eb633d14c9bb89b5e30ef5a15430ef920576fd65059f50e4bc6f31",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1900,
+        "endLine": 1906,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L1900-L1906",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "6a8087116c8dd485974c8882dcd06c04173e69a60eb056e2635223fcc4934e32",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/reforge_affixes.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-53",
+    "file": "53-掉落动画没飞完奖励归谁.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/ground_item.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "11d53f5a8060e12a90c36ecfb7250e460e7b3cd81a8ff07dd7ceba859d31c1db",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/ground_item.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 225,
+        "endLine": 292,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/ground_item.gd#L225-L292",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "36a1ff9c0219473ba2be226480c52932ebe999816adfebcf1ba63c4399b19340",
+        "kind": "command_example",
+        "paths": [
+          "scripts/entities/ground_item.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-54",
+    "file": "54-Boss死了换张图墓碑为什么没了.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/world/spawner.gd",
+      "autoload/game_state.gd",
+      "autoload/save_manager.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "b88beb27d2699c3ea8aaf846a3927527ebefbe95eb6d8b73b5d0a1d6e7a26e06",
+        "kind": "source_excerpt",
+        "path": "scripts/world/spawner.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 202,
+        "endLine": 207,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/world/spawner.gd#L202-L207",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "379b677ce6df7621450df226eb599e91b2eed86ae44ffe08ad70447c2e106759",
+        "kind": "command_example",
+        "paths": [
+          "scripts/world/spawner.gd",
+          "autoload/game_state.gd",
+          "autoload/save_manager.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-55",
+    "file": "55-满背包不是异常情况.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/ground_item.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "a9b2da4f4a084a4e4cb61799d5912bc3daf23abb84bae144bcb87323d0583c02",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/ground_item.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 648,
+        "endLine": 654,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/ground_item.gd#L648-L654",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "bce9360ea7bcb76295fe8b0a0c0935c2945c2a7e6cec17b404b9a1b59500ec39",
+        "kind": "command_example",
+        "paths": [
+          "scripts/entities/ground_item.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-56",
+    "file": "56-自动出售为什么只能接在拾取入口.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/game_state.gd",
+      "scripts/entities/ground_item.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "a70a0910dcc06183dabfe028ee9062e61c26192198f706ed2bc54c5f417f6148",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 680,
+        "endLine": 686,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L680-L686",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "03e4d09bdd5a7f3e0dae529fbe055fba5ef25063f386099a295e11c45fc4be24",
+        "kind": "command_example",
+        "paths": [
+          "autoload/game_state.gd",
+          "scripts/entities/ground_item.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-57",
+    "file": "57-预设和本次勾选不能是一份状态.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/game_state.gd",
+      "scripts/systems/sell_gear_policy.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "4d8161c3291aba9a16790de9562ceea9e543f832fe22ff05e34df4788568bdf9",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 833,
+        "endLine": 838,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L833-L838",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "4c50ee62bd42d33c8e28152eb5d78749c3268f4cef9e9db664139fb28c846c35",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 937,
+        "endLine": 940,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L937-L940",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "54cfab12d80a27179adcf92de79c8676b1239afebec713312d1c6a7ffa8a4771",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/sell_gear_policy.gd",
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-58",
+    "file": "58-金币封顶卖出去的物品怎么办.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/game_state.gd",
+      "scripts/systems/trade_service.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "27d5928408049f72e9221c6ba2bbe5cbb5c3f093c55c791f920663cd9011cc95",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 2377,
+        "endLine": 2378,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L2377-L2378",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "2daed5fcb5747443ce64803ebc86aff0c7392f533cc0199ec0584faa70071d5d",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/trade_service.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 79,
+        "endLine": 87,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/trade_service.gd#L79-L87",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "8c2eef7f1826f161cd21ae3644dcca0f12791afefa2b52c18e4224006661bac1",
+        "kind": "command_example",
+        "paths": [
+          "autoload/game_state.gd",
+          "scripts/systems/trade_service.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-59",
+    "file": "59-背包容量也是一个经济参数.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/warehouse.gd",
+      "scripts/systems/inventory.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "b3b848867986b1b36b5b3c2a345fe4a2dafef8e15ab9ffcc917326a10b6ea7e1",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/warehouse.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 29,
+        "endLine": 30,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/warehouse.gd#L29-L30",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "d6c74cab031daa067781fb38ce6ab0f222281b5c9f2a1828dd68051bd3cddaa4",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/inventory.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 65,
+        "endLine": 70,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/inventory.gd#L65-L70",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "d9a7997d6d91b23e3cdaad520c0866a67fdb721b8f53956907b8a9b5239bff21",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/inventory.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-60",
+    "file": "60-打金刷装单王挑战为何分地图.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/monster.gd",
+      "tools/check_map_catalog.py",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "31421fc5558d5d3a3ab84863d690dac694ffd975737467ca2ff92049cc716a57",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/monster.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1060,
+        "endLine": 1063,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/monster.gd#L1060-L1063",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "4c6d00deb4a72a8a6e110c1c576cc3574034b512c59c078a0980ad1c43d9e1f7",
+        "kind": "command_example",
+        "paths": [
+          "tools/check_map_catalog.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-61",
+    "file": "61-毕业材料越积越多怎么设计消耗出口.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/sacrifice.gd",
+      "autoload/game_state.gd",
+      "scripts/systems/gold_exchange.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "5c5eb2abccdd79c902917b6963a6b37161651b48b5d5ca5d7b70a6a19a35872a",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/sacrifice.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 46,
+        "endLine": 48,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/sacrifice.gd#L46-L48",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "766fdd92ec69865d4e44dc82a4492666f2a8b67c96b79e9b006ea446e6c18853",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1099,
+        "endLine": 1101,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L1099-L1101",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "86a26805188d41c691f95e42dc73084cfada1f129915dc59e6ebc6f73a890f7f",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/gold_exchange.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-62",
+    "file": "62-随身商店和铁匠怎样复用NPC服务.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/panel_router.gd",
+      "scripts/systems/shop.gd",
+      "scripts/systems/tool_reclaim.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "da8138d05c95fcc3a3653395db645abbe799aed59986d3da617ace55ffbc8fb6",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/panel_router.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 25,
+        "endLine": 77,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/panel_router.gd#L25-L77",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "803052ab33f40e09a2bf5e17eeb44fba68d9c94a4bb6fe5e6ccbe9cc66da23c0",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/shop.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 81,
+        "endLine": 81,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/shop.gd#L81-L81",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "8e4a30bf02ae0cd9760ffea85a92c6154acd1b972734e0518aff02547c7117c6",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/shop.gd",
+          "scripts/systems/tool_reclaim.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-63",
+    "file": "63-任务系统先画状态再填剧情.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/quest.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "ddfbdf2010c91cd0df75e731441399ba17e33f26cd228012bf5507f848e193d4",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/quest.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 65,
+        "endLine": 68,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/quest.gd#L65-L68",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "b2503aa989a31d302056e0d8800c67b21a62dc6a47b319b49ae63da4d62e3ba9",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/quest.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 293,
+        "endLine": 296,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/quest.gd#L293-L296",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "b0f1c696969924267963f3a1fcac0a76d7a3e0b85794986a239dfe0a61d16f5c",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/quest.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-64",
+    "file": "64-六章内容怎样避免任务和地图脱节.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/quest.gd",
+      "tools/check_map_catalog.py",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "be5c35c96b7a067d1ce9643a3dc50c62902c76f7df71ef6607f5751a8b7f65e8",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/quest.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 539,
+        "endLine": 544,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/quest.gd#L539-L544",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "d144293d736e6953d9d5adc2c228e36e0419bfdb51ba1b84f7245bed494941a9",
+        "kind": "command_example",
+        "paths": [
+          "tools/check_map_catalog.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-65",
+    "file": "65-打开面板挂机该不该停.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/game_state.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "9fffba536c153e79aab5cb7f84ff6723d0e8e08a44c6693f81a34f92ee3808cb",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 2291,
+        "endLine": 2296,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L2291-L2296",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "076706fb99620b0c24cdf6d86de9e66a9ef362ca4d12e286701407b05eecdda6",
+        "kind": "source_excerpt",
+        "path": "autoload/game_state.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 2300,
+        "endLine": 2305,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/game_state.gd#L2300-L2305",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "51ee64ade8bf676fc037aaae35bb579550d2255bb732c77305d42ad95a06895d",
+        "kind": "command_example",
+        "paths": [
+          "autoload/game_state.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-66",
+    "file": "66-拖拽交易为什么总和弹层打架.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/floating_window.gd",
+      "scripts/ui/fusion_material_grid.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "9a1ea6d91f703a9e5754c4713c4023ee43565a317c1b7069fbe6b38ac63b7f66",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/floating_window.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 92,
+        "endLine": 94,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/floating_window.gd#L92-L94",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "c67643822900273ec6f6c0b22c50b6ad7d5bdfb386011463c65d7faae7417a99",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/floating_window.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 296,
+        "endLine": 297,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/floating_window.gd#L296-L297",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "974dd3b78c0271ee8675b18a0a159de536592deb00e8939a7d35cfdc96b7eb46",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/fusion_material_grid.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 15,
+        "endLine": 18,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/fusion_material_grid.gd#L15-L18",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "94c8155792be764fbfafe353f5bb95acbf3555ec5d4b21a5a049303a9fdded97",
+        "kind": "command_example",
+        "paths": [
+          "scripts/ui/fusion_material_grid.gd",
+          "scripts/ui/floating_window.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-67",
+    "file": "67-高分屏不是把所有控件乘一个数.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/settings_runtime.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "41a57c15ab684541da9791c74a76f96394b4c479203fcb13214bcce1f5a0a9ca",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/settings_runtime.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 289,
+        "endLine": 289,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/settings_runtime.gd#L289-L289",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "0de101800e880071aafde508eaae7726d50a905498523d8fc6be6311b8de9ca9",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/settings_runtime.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 374,
+        "endLine": 374,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/settings_runtime.gd#L374-L374",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "f152e8b2161462f216012d5e60243d1eaf4103ec426b7388b423691b4c21de0d",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/settings_runtime.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 319,
+        "endLine": 321,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/settings_runtime.gd#L319-L321",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "171542ea4a04bad09e06beff8ac458a65170b0f8625a7c336cf9b728453db5f6",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/settings_runtime.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-68",
+    "file": "68-悬停数字为什么不跟血条更新.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/hud_status_bar.gd",
+      "scripts/ui/hud.gd",
+      "scripts/ui/hud_experience_bar.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "1b06c6847221c841a8df46482c12bb64e7b8828ec0b7cf616510d3d205970759",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/hud_status_bar.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 42,
+        "endLine": 45,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/hud_status_bar.gd#L42-L45",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "d1274c9f8e3475ca9e77757bde7e4eecff3aa513962063c2c73528d762da5c0e",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/hud_status_bar.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 49,
+        "endLine": 51,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/hud_status_bar.gd#L49-L51",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "84d71a11abf24606922e7e8626f3422774598a1f6d3ebe1f0087e9dc581585c7",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/hud.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 132,
+        "endLine": 132,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/hud.gd#L132-L132",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "7eda26a528fb9c0d74a106170aa8739e5c971b1298f1c88ca69b442083f88118",
+        "kind": "command_example",
+        "paths": [
+          "scripts/ui/hud_status_bar.gd",
+          "scripts/ui/hud_experience_bar.gd",
+          "scripts/ui/hud.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-69",
+    "file": "69-倍速一开镜头为什么越跟越晃.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/entities/stable_follow_camera.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "text",
+        "sha256": "e74a90c7494cd9b548fccd338d2afdd4009c19695e3a49ae2fe2ef1edb277180",
+        "kind": "text_diagram"
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "9f2eddf5eba8b0fd32b25094ea24527811a26b7442efd2169e44ad6629ee81d3",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/stable_follow_camera.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 21,
+        "endLine": 24,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/stable_follow_camera.gd#L21-L24",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "gdscript",
+        "sha256": "6da322d11df79871e32c1f0c59d750d6f731f51c199e985b8e02c25027971435",
+        "kind": "source_excerpt",
+        "path": "scripts/entities/stable_follow_camera.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 33,
+        "endLine": 35,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/entities/stable_follow_camera.gd#L33-L35",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 4,
+        "language": "sh",
+        "sha256": "dc2d00193a281bb7740a09c6e262cf7e27a0f14b3a3f6b5378b031e113e62489",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-70",
+    "file": "70-大地图为什么卡先测量再改架构.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "tests/map_performance_test.gd",
+      "scripts/ui/map_canvas.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "sh",
+        "sha256": "8e947f04b170983e3b59c21122c4391546fc912007c7445118565d73167b10d3",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "d94b107002c7b3c5e33936e0c53990b9d0da09864a7357d02bbacefd51bf02b0",
+        "kind": "source_excerpt",
+        "path": "tests/map_performance_test.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 29,
+        "endLine": 50,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/tests/map_performance_test.gd#L29-L50",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      }
+    ]
+  },
+  {
+    "id": "GAME-71",
+    "file": "71-2400件掉落先优化绘制还是寻路.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/ground_loot_visual_cache.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "5ea07ad5be2c87b554485e33bdeb7e2340337de14f9df733a6ae5670dc700b0c",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/ground_loot_visual_cache.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 37,
+        "endLine": 46,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/ground_loot_visual_cache.gd#L37-L46",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "4ecb4a89149fc9556252eaf689bd094e0dfddd7d5a220ff47c900a6e73c1df95",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-72",
+    "file": "72-静止物品为何还在每个物理步工作.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/ground_loot_idle.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "44ba6c3ce7387eb2de0c890c2fe80142badfc79876f100e1a7025ded0852cdfc",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/ground_loot_idle.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 31,
+        "endLine": 33,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/ground_loot_idle.gd#L31-L33",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "03c59f5960a0bfd3534f7f5c231b74815c3272866e934fb7069594e184d952fa",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/ground_loot_idle.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 40,
+        "endLine": 44,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/ground_loot_idle.gd#L40-L44",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "059f5e48cdc94c2093695214c2f408c5d58d1273562d574757e3d5ada4a0779a",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-73",
+    "file": "73-缓存有上限画面怎么还是消失了.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/systems/ground_fx.gd",
+      "scripts/systems/boss_skill_visual.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "4beaf1ef2fc31d1c7f6b56bbfd57bffdca06381528c9e202a7ab84c915443eb5",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/ground_fx.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 139,
+        "endLine": 141,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/ground_fx.gd#L139-L141",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "f649d3a4cd3a11e2776167507ed42a68c39df18452cd66f440407654d65b42e5",
+        "kind": "source_excerpt",
+        "path": "scripts/systems/ground_fx.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 236,
+        "endLine": 244,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/systems/ground_fx.gd#L236-L244",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "e23079caa0e2bd1c67262f9fa4fb1a3450d1f27c1093320c7ff7183e9663c210",
+        "kind": "command_example",
+        "paths": [
+          "scripts/systems/ground_fx.gd",
+          "scripts/systems/boss_skill_visual.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-74",
+    "file": "74-耐久只变一点为什么整个背包都刷新.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/inventory_panel.gd",
+      "scripts/ui/character_panel.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "05f7d0fd301321d796083ba4d9adb4426b43c0240991c911bb1b80d1f4fd2614",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/inventory_panel.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 358,
+        "endLine": 360,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/inventory_panel.gd#L358-L360",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "0677f70ac53c69eb06b0ff551d2561463945055d4a038d3aa1223eb8d6070a21",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/inventory_panel.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 373,
+        "endLine": 376,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/inventory_panel.gd#L373-L376",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "2147f30d3e917f5bb97b216ebcccb268b1604b4f21a196426cc794ff8c2e25ae",
+        "kind": "command_example",
+        "paths": [
+          "scripts/ui/inventory_panel.gd",
+          "scripts/ui/character_panel.gd",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-75",
+    "file": "75-挂机一晚还稳定应该测些什么.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "tests/auto_roam_soak_test.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "0dc091cafa92e6ec0493b2db616f143125ddbc91cad8e4f74335162af76ba8f0",
+        "kind": "source_excerpt",
+        "path": "tests/auto_roam_soak_test.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 68,
+        "endLine": 71,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/tests/auto_roam_soak_test.gd#L68-L71",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "32aa46ca9b56faee512813c04abfa9af1c0ed14e61c2c28c40f28f971a302683",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-76",
+    "file": "76-重铸闪退为什么第一轮解释错了.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "docs/审阅报告/重铸闪退第三轮：根因确证与修复.md",
+      "scripts/ui/frame_layout_scheduler.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "6333b172ed26e331f2679f48ee386100f0e30260977c030bc15bb10f864476a5",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/frame_layout_scheduler.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 33,
+        "endLine": 42,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/frame_layout_scheduler.gd#L33-L42",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "32344b71748a41ffc117f6a32fc6966fae4ac1f9f79b5c3fc49f0ebfeaafa9b8",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-77",
+    "file": "77-延迟调用也能把界面拖垮.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "scripts/ui/frame_layout_scheduler.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "d8545859de8b661ecd5c7325151b2b2a640760b6edecdcfa0d7eb87459608dcd",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/frame_layout_scheduler.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 19,
+        "endLine": 22,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/frame_layout_scheduler.gd#L19-L22",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "b3dad0034c7b998d67d4771488a2864fff5ef390d91f2e5666aa08efb74e480f",
+        "kind": "source_excerpt",
+        "path": "scripts/ui/frame_layout_scheduler.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 61,
+        "endLine": 67,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/scripts/ui/frame_layout_scheduler.gd#L61-L67",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "bf9f64959ef4d6ce4059bb8bd8567a53606a8a57776f6f757f770fe3dfb540e5",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-78",
+    "file": "78-本地存档怎样写坏了还能救回来.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/save_manager.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "644fc86e9a4ea19845a3483104161156d1ddade0cef728dc3ec4caaeae586c5d",
+        "kind": "source_excerpt",
+        "path": "autoload/save_manager.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1243,
+        "endLine": 1291,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/save_manager.gd#L1243-L1291",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "98cb9db3de8431f23463b9370c6e00b4b3cfbf656d3e14a0d5a4030290c9e3d7",
+        "kind": "source_excerpt",
+        "path": "autoload/save_manager.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 380,
+        "endLine": 382,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/save_manager.gd#L380-L382",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "b5e39a32a8b559bc483f7cdef754eb9e702d45e7d919639afe04dabb0568513a",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "autoload/save_manager.gd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-79",
+    "file": "79-旧存档究竟要兼容到哪一版.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "autoload/save_manager.gd",
+      "tools/run_isolated_tests.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "gdscript",
+        "sha256": "89e8c2e61c0242620b61b7c44f395bb2385eb30fe3d7023c8ebde8310ac16696",
+        "kind": "source_excerpt",
+        "path": "autoload/save_manager.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 26,
+        "endLine": 29,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/save_manager.gd#L26-L29",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "gdscript",
+        "sha256": "05d8cb35601461489208084614eae9bc4c6f5e000a25bddf23a944fed403f7ec",
+        "kind": "source_excerpt",
+        "path": "autoload/save_manager.gd",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 1316,
+        "endLine": 1317,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/autoload/save_manager.gd#L1316-L1317",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 3,
+        "language": "sh",
+        "sha256": "3300057e8e69d3084e168bd6380cce5b8c7b16a652d11645e8507c2e79a94e09",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "autoload/save_manager.gd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GAME-80",
+    "file": "80-测试说通过为什么游戏还可能坏着.md",
+    "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+    "repository": "https://github.com/fengcms/DegenerateAge",
+    "sources": [
+      "tools/run_isolated_tests.py",
+      "tools/verify_115_negative.py"
+    ],
+    "blocks": [
+      {
+        "index": 1,
+        "language": "python",
+        "sha256": "793b38d33a8c5e7295f2a1ba75ed3ac4f8a6b6704106d31e4a6e3e5435a36b52",
+        "kind": "source_excerpt",
+        "path": "tools/run_isolated_tests.py",
+        "commit": "6c7aa51b799a2ee168916eccff05301bb4b01d83",
+        "startLine": 294,
+        "endLine": 297,
+        "url": "https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/tools/run_isolated_tests.py#L294-L297",
+        "verification": "按语句顺序核对；忽略缩进、折行、注释；保留原稿节选范围",
+        "unmatchedLines": []
+      },
+      {
+        "index": 2,
+        "language": "sh",
+        "sha256": "fc85871f78d649965c7dd47372d8e9ff068d1493acb12b708c74410a425297ed",
+        "kind": "command_example",
+        "paths": [
+          "tools/run_isolated_tests.py",
+          "tools/run_isolated_tests.py",
+          "tools/verify_115_negative.py"
+        ]
+      }
+    ]
+  }
+]

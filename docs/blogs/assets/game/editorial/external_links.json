@@ -4,10 +4,16 @@
     "articles": [
       "GAME-01"
     ],
-    "checkedAt": "2026-11-10",
-    "method": "web.open",
-    "status": "unverified_tool_access_error",
-    "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。",
+    "previousOnlineCheck": {
+      "checkedAt": "2026-11-10",
+      "method": "web.open",
+      "status": "unverified_tool_access_error",
+      "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    }
   },
   {
     "url": "https://blog.csdn.net/fungleo/article/details/164121738",
@@ -15,22 +21,35 @@
       "GAME-01",
       "GAME-04"
     ],
-    "checkedAt": "2026-11-10",
-    "method": "web.open",
-    "status": "unverified_tool_access_error",
-    "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。",
+    "previousOnlineCheck": {
+      "checkedAt": "2026-11-10",
+      "method": "web.open",
+      "status": "unverified_tool_access_error",
+      "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    }
   },
   {
     "url": "https://blog.csdn.net/fungleo/article/details/164139553",
     "articles": [
       "GAME-01",
       "GAME-02",
-      "GAME-10"
+      "GAME-10",
+      "GAME-41"
     ],
-    "checkedAt": "2026-11-10",
-    "method": "web.open",
-    "status": "unverified_tool_access_error",
-    "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。",
+    "previousOnlineCheck": {
+      "checkedAt": "2026-11-10",
+      "method": "web.open",
+      "status": "unverified_tool_access_error",
+      "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    }
   },
   {
     "url": "https://blog.csdn.net/fungleo/article/details/164140515",
@@ -38,10 +57,16 @@
       "GAME-02",
       "GAME-06"
     ],
-    "checkedAt": "2026-11-10",
-    "method": "web.open",
-    "status": "unverified_tool_access_error",
-    "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。",
+    "previousOnlineCheck": {
+      "checkedAt": "2026-11-10",
+      "method": "web.open",
+      "status": "unverified_tool_access_error",
+      "note": "工具未能取得页面，未据此判定失效；保留原地址，线上发布前人工复核。"
+    }
   },
   {
     "url": "https://docs.godotengine.org/en/stable/classes/class_node.html",
@@ -62,5 +87,425 @@
     "method": "web.open",
     "status": "accessible",
     "note": "官方文档可访问，支持 WeakRef 与 Node 生命周期的区分。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171612152",
+    "articles": [
+      "GAME-01",
+      "GAME-02"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/168539429",
+    "articles": [
+      "GAME-03"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171612178",
+    "articles": [
+      "GAME-04"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171872339",
+    "articles": [
+      "GAME-05"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170872409",
+    "articles": [
+      "GAME-06",
+      "GAME-12"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170288351",
+    "articles": [
+      "GAME-07",
+      "GAME-33"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171822862",
+    "articles": [
+      "GAME-08",
+      "GAME-24",
+      "GAME-76"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170566676",
+    "articles": [
+      "GAME-09",
+      "GAME-28",
+      "GAME-57"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171822822",
+    "articles": [
+      "GAME-11",
+      "GAME-37",
+      "GAME-52"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/169152334",
+    "articles": [
+      "GAME-13",
+      "GAME-34",
+      "GAME-56",
+      "GAME-62"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171728699",
+    "articles": [
+      "GAME-14",
+      "GAME-29",
+      "GAME-46"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171872335",
+    "articles": [
+      "GAME-15"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170344873",
+    "articles": [
+      "GAME-16"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171728666",
+    "articles": [
+      "GAME-17",
+      "GAME-27",
+      "GAME-40",
+      "GAME-67"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171728679",
+    "articles": [
+      "GAME-18",
+      "GAME-66"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171670428",
+    "articles": [
+      "GAME-19"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170566697",
+    "articles": [
+      "GAME-20",
+      "GAME-55"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171966749",
+    "articles": [
+      "GAME-21"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171670441",
+    "articles": [
+      "GAME-22",
+      "GAME-35"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/172004044",
+    "articles": [
+      "GAME-23",
+      "GAME-32",
+      "GAME-50"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/165445806",
+    "articles": [
+      "GAME-25"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/169828318",
+    "articles": [
+      "GAME-26"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171670412",
+    "articles": [
+      "GAME-30",
+      "GAME-49",
+      "GAME-51"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171728693",
+    "articles": [
+      "GAME-31",
+      "GAME-53",
+      "GAME-68"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171822837",
+    "articles": [
+      "GAME-36",
+      "GAME-65",
+      "GAME-69",
+      "GAME-72"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171378413",
+    "articles": [
+      "GAME-38",
+      "GAME-70"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+    "articles": [
+      "GAME-39",
+      "GAME-43",
+      "GAME-45",
+      "GAME-59",
+      "GAME-75",
+      "GAME-80"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171775616",
+    "articles": [
+      "GAME-42",
+      "GAME-61"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170344705",
+    "articles": [
+      "GAME-44",
+      "GAME-79"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171256345",
+    "articles": [
+      "GAME-47"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170345077",
+    "articles": [
+      "GAME-48",
+      "GAME-58"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/171775575",
+    "articles": [
+      "GAME-54",
+      "GAME-78"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/169251790",
+    "articles": [
+      "GAME-60",
+      "GAME-71"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/169545792",
+    "articles": [
+      "GAME-63"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170822232",
+    "articles": [
+      "GAME-64"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/168746266",
+    "articles": [
+      "GAME-73"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/172004071",
+    "articles": [
+      "GAME-74"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
+  },
+  {
+    "url": "https://blog.csdn.net/fungleo/article/details/170237491",
+    "articles": [
+      "GAME-77"
+    ],
+    "checkedAt": "2026-12-10",
+    "method": "local published index and metadata",
+    "status": "confirmed_in_local_published_archive",
+    "note": "已核对本地已发布列表及元数据中的真实 URL；本轮未重新访问线上页面。"
   }
 ]

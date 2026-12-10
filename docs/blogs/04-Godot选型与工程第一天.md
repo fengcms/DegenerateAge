@@ -1,10 +1,10 @@
-# 末法纪元·游戏开发04：选了Godot以后，工程第一天要准备什么
+# Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么
 
-> 本文回顾《末法纪元》的开发过程，技术描述以 2026 年 11 月 5 日审阅快照为准。封面为主题插画，内文图为机制示意。
+> 本文回顾《末法纪元》的开发过程，技术描述以 2026 年 11 月 5 日审阅快照为准。封面为主题插画，内文图为机制示意。 [项目仓库](https://github.com/fengcms/DegenerateAge) · [本文技术基线 `6c7aa51b`](https://github.com/fengcms/DegenerateAge/tree/6c7aa51b799a2ee168916eccff05301bb4b01d83)
 
 ### 前言
 
-各位看官，第03篇《想做的越来越多，首版到底不做什么》把首版范围收住了，这一篇聊工具和起步。
+首版范围收住以后，接下来要选工具，并让工程能够重复启动。
 
 引擎选哪个，很容易聊成一场技术辩论。能讨论的点太多：功能、生态、语言、编辑器、跨平台，随便展开一项都够聊半天。
 
@@ -47,7 +47,7 @@ assets/     运行时使用的资源
 
 一个怪物属于场景里的运行实体；一张怪物模板表描述它怎么生成；伤害计算可以独立成规则。先把这些边界分开，后面改掉落时，就不至于顺手把怪物移动也改了。
 
-第01篇《一个全栈开发者，开始做自己的单机ARPG》聊过全栈经验的迁移，目录和职责就是一个很直接的落点。
+第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》聊过全栈经验的迁移，目录和职责就是一个很直接的落点。
 
 ![GAME-04 工程各层分别负责什么（机制示意图）](./assets/game/GAME-04/工程分工.png)
 
@@ -133,6 +133,8 @@ DataLoader="*res://autoload/data_loader.gd"
 SaveManager="*res://autoload/save_manager.gd"
 ```
 
+源码依据：[project.godot](https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/project.godot#L15-L30)（固定版本节选；依赖所在函数、类及项目上下文）。
+
 这段能告诉我们工程实际接了哪些入口，但不是一份拿到任何项目都能照抄的完整配置。新增服务是否依赖别的服务，初始化顺序是否成立，仍然要读实现。
 
 同样，运行时可能会根据显示设置调整相机和界面策略。看到项目文件中的初始值，不能就断言所有玩家始终采用同一套窗口表现。配置、初始化和运行时应用要放在一起理解。
@@ -151,7 +153,20 @@ Godot的选择，要结合这个项目的2D、单机、桌面平台和文本协�
 
 下一篇沿着仓库历史，看看从最小闭环到后续扩展，里程碑是怎样一步步变化的。
 
+### 实现与版本依据
+
+以下入口对应本文的历史审阅版本；仓库后续实现可能继续演进。命令是复核入口，本文不据此新增运行结果。
+
+- [docs/产品文档/12-技术栈选型与工程准备.md](https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/docs/%E4%BA%A7%E5%93%81%E6%96%87%E6%A1%A3/12-%E6%8A%80%E6%9C%AF%E6%A0%88%E9%80%89%E5%9E%8B%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%87%86%E5%A4%87.md)
+- [project.godot](https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/project.godot)
+- [tools/run_isolated_tests.py](https://github.com/fengcms/DegenerateAge/blob/6c7aa51b799a2ee168916eccff05301bb4b01d83/tools/run_isolated_tests.py)
+
 ### 相关内容
 
-- 第03篇《想做的越来越多，首版到底不做什么》——工具选择要服务当前范围。
+- [Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责](https://blog.csdn.net/fungleo/article/details/171612178)——对照原生桌面项目的框架职责划分，理解选型如何落实到工程边界。
+- 第03篇《Godot 游戏开发·末法纪元 03·想做的越来越多，首版到底不做什么》——工具选择要服务当前范围。
 - [成为全栈·产品篇·技术选型不是投票](https://blog.csdn.net/fungleo/article/details/164121738)——从目标和约束出发评估技术。
+
+你的工程第一天会留下哪些可复现的检查？欢迎在评论区交流。如果这篇文章对你有帮助，也请点赞、收藏并关注，后续继续分享 Godot 游戏开发中的具体实现。
+
+> **本文由 FungLeo 主导，Deepseek 优化校阅，归档在 https://fungleo.com ，转发请注明首发地址，谢谢大家！**

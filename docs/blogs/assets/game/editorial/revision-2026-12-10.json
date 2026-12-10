@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "GAME-01",
+    "file": "01-为什么一个全栈开发者要做单机ARPG.md",
+    "oldTitle": "末法纪元·游戏开发01：一个全栈开发者，开始做自己的单机ARPG",
+    "title": "Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG",
+    "beforeSha256": "b7217138e64506cf85566aeb99508c8bc06722156d27b43a7f7e5cd1efc9b267",
+    "afterSha256": "2bbecc5d6ebcd1962d3e347fa5c3519b6277e3d2e0ab7aef9768f5fc039b77b4",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171612152",
+      "title": "Swift macOS 开发实战 01｜用 Swift 开发空当接龙，如何定义范围与验收",
+      "url": "https://blog.csdn.net/fungleo/article/details/171612152",
+      "reason": "另一个小游戏怎样定义首版范围与验收，适合对照项目起点。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-02",
+    "file": "02-打宝成长和探索怎样变成验收标准.md",
+    "oldTitle": "末法纪元·游戏开发02：打宝、成长、探索，怎样变成能验收的目标",
+    "title": "Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标",
+    "beforeSha256": "08182cbbdffc17c2aea76aa6e3aa9a2dfe9150cc2467bb44cc908870d4bec8c1",
+    "afterSha256": "c28fb6a7db131fccb9bd7c3b071a23e98c088e970cc50022b9306d0ba3a3f2da",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171612152",
+      "title": "Swift macOS 开发实战 01｜用 Swift 开发空当接龙，如何定义范围与验收",
+      "url": "https://blog.csdn.net/fungleo/article/details/171612152",
+      "reason": "把“做出来”拆成可以检查的行为，比较两种游戏的验收目标。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-03",
+    "file": "03-首版到底不做什么.md",
+    "oldTitle": "末法纪元·游戏开发03：想做的越来越多，首版到底不做什么",
+    "title": "Godot 游戏开发·末法纪元 03·想做的越来越多，首版到底不做什么",
+    "beforeSha256": "6d45ffdb35db3af3600f4b1324a6ba132e81c0401c5aba99e8e83d69fb51a176",
+    "afterSha256": "24383dc4fa0c2a58ea586a798a95a0c1179e2aa9245755e29f2d30f22040f91e",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "168539429",
+      "title": "成为全栈·Taro 小程序篇·小程序与 App 的能力取舍：相同需求为什么需要不同实现",
+      "url": "https://blog.csdn.net/fungleo/article/details/168539429",
+      "reason": "相同需求在不同平台上需要重新取舍，可以对照首版范围的判断。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-04",
+    "file": "04-Godot选型与工程第一天.md",
+    "oldTitle": "末法纪元·游戏开发04：选了Godot以后，工程第一天要准备什么",
+    "title": "Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么",
+    "beforeSha256": "e4c9d8a96ed335570182488031f2d9b8ebaadb61ef2898795c3ede5fe79ee4ad",
+    "afterSha256": "63030f95477bb8f15cea9956220f474d1f7af18555ab15c4124f5d8179cae538",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171612178",
+      "title": "Swift macOS 开发实战 02｜SwiftUI 与 AppKit 混合开发，如何划分职责",
+      "url": "https://blog.csdn.net/fungleo/article/details/171612178",
+      "reason": "对照原生桌面项目的框架职责划分，理解选型如何落实到工程边界。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-05",
+    "file": "05-从最小闭环到M10里程碑怎样演变.md",
+    "oldTitle": "末法纪元·游戏开发05：从最小闭环到M10，里程碑怎样一步步长出来",
+    "title": "Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来",
+    "beforeSha256": "7a85cf3c583ce5bddfcd251ec3f749af3c6d29643d14662cb4e4ea76a25009c5",
+    "afterSha256": "130caed3e04c404c5fd558be332bf261e4be624e3d23584ef768e2baff91e4b5",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171872339",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 20｜Swift macOS 项目复盘，从规则实现到桌面产品",
+      "url": "https://blog.csdn.net/fungleo/article/details/171872339",
+      "reason": "从规则实现回顾完整桌面产品，比较阶段交付与功能清单的区别。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-06",
+    "file": "06-与AI协作需求为什么要写成契约.md",
+    "oldTitle": "末法纪元·游戏开发06：和AI一起做游戏，需求为什么要写成契约",
+    "title": "Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约",
+    "beforeSha256": "4edaae4ce271437e76bcffb2c5710e40c235da0c0271d42b7e6e82fc84a6d79a",
+    "afterSha256": "2a68df71db00b9ad5636142079fb221cf37244b0091f0cf6119143aeaadafaf5",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170872409",
+      "title": "FengCMS·PHP+MySQL升级实录 · 给AI 定规矩：一份AGENTS.md 维护约定怎么写，216 次提交才不跑偏",
+      "url": "https://blog.csdn.net/fungleo/article/details/170872409",
+      "reason": "另一份真实项目的 AI 维护约定，继续看跨轮次约束怎样落档。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-07",
+    "file": "07-一份产品需求怎样拆成开发任务.md",
+    "oldTitle": "末法纪元·游戏开发07：从产品文档到代码，中间那一步怎么拆",
+    "title": "Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆",
+    "beforeSha256": "790afcf7cb007fd73e8565a604fe0e6d0b109a146276606dfa5a9cbc6b837a77",
+    "afterSha256": "4346b46eb3c79242255cf2965c0f17490660c245f2b1d739b38dcdfef6d2d930",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170288351",
+      "title": "成为全栈·基础补充·API 契约与兼容性：接口文档怎样约束前后端",
+      "url": "https://blog.csdn.net/fungleo/article/details/170288351",
+      "reason": "从接口契约看需求怎样变成各方可以共同检查的约定。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-08",
+    "file": "08-什么时候该停下来做完整度审查.md",
+    "oldTitle": "末法纪元·游戏开发08：功能越来越齐，什么时候该停下来审查一次",
+    "title": "Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次",
+    "beforeSha256": "e983052d49edc4c1d90cf345b90c58e1d74ab82f3cdc7a7c538d4cee0718bed0",
+    "afterSha256": "4cce4b945c358ea98a609f851e6cb2b7340b14a7b111e7d62389eaa1d2a988b3",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822862",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 18｜Swift 代码审查，如何复现问题与验证修复",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822862",
+      "reason": "复现、取证和修复验证的方法，可以用来组织完整度审查。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-09",
+    "file": "09-从网页状态走向游戏状态.md",
+    "oldTitle": "末法纪元·游戏开发09：从网页状态走到游戏状态，职责该怎么分",
+    "title": "Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分",
+    "beforeSha256": "dd4f0a9aac130bc62bfe5dd852095b189d841b4fbe7078f2a127b112ec88c176",
+    "afterSha256": "9258ac23b35c3a389b04d577a7918f827f8f3ad5d18c2ac0c3b5642146f07876",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "170566676",
+      "title": "成为全栈·Vue 管理后台篇·Pinia 与 Zustand：客户端状态应该保存什么",
+      "url": "https://blog.csdn.net/fungleo/article/details/170566676",
+      "reason": "客户端状态的归属与生命周期，也适用于判断游戏状态该放在哪里。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-10",
+    "file": "10-模板实例和显示数据为什么分开.md",
+    "oldTitle": "末法纪元·游戏开发10：同一种武器，为什么不能共用一份装备数据",
+    "title": "Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据",
+    "beforeSha256": "79debac2b7c9ba460ab6a08af43c13b8316143a38bfeb346999436b30ee90360",
+    "afterSha256": "86837354b4e6e5c49bb59faa119967147d2179f6c77519a93c1d5157c2d0eb65",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "164139553",
+      "title": "成为全栈·产品篇·领域建模：一个文章系统有哪些实体、什么关系",
+      "url": "https://blog.csdn.net/fungleo/article/details/164139553",
+      "reason": "从实体与关系出发，对照模板、具体实例和派生显示数据的分工。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-11",
+    "file": "11-JSON越来越多怎样防止配错.md",
+    "oldTitle": "末法纪元·游戏开发11：JSON越写越多，怎样把配置错误拦在进游戏之前",
+    "title": "Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前",
+    "beforeSha256": "b78ddc362afdc140fbe2457ba38e08b912c565ddaef1f5eddcfd77b15b9d3d00",
+    "afterSha256": "0f4738c851ba0a8604fa80745548d703efbc24d0ea840ec0ce53ac55271be77f",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822822",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822822",
+      "reason": "外部 JSON 的检查与恢复，补充“解析成功之后还要检查什么”。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-12",
+    "file": "12-地图从总表拆成一图一目录.md",
+    "oldTitle": "末法纪元·游戏开发12：地图越来越多，为什么拆成一图一目录",
+    "title": "Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录",
+    "beforeSha256": "39ec905c3bccb4a11f520e2e7cccab60f214422efbde0e88779241b5bed4d08a",
+    "afterSha256": "e81dd6f855984651a4696b900908acf68666a119810b2d02474caa95776129b1",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170872409",
+      "title": "FengCMS·PHP+MySQL升级实录 · 给AI 定规矩：一份AGENTS.md 维护约定怎么写，216 次提交才不跑偏",
+      "url": "https://blog.csdn.net/fungleo/article/details/170872409",
+      "reason": "目录约定怎样变成可持续执行的维护规则，适合对照配置与说明同步。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-13",
+    "file": "13-怪物按章组织能力不按身份分支.md",
+    "oldTitle": "末法纪元·游戏开发13：怪物可以按章分，招式为什么不能跟着名字写死",
+    "title": "Godot 游戏开发·末法纪元 13·怪物可以按章分，招式为什么不能跟着名字写死",
+    "beforeSha256": "1b59d0da86e79c5244ea54754e8ce087fdb082d5a978e61b1fcc5ebf85b44654",
+    "afterSha256": "cf9c9657e220e819291e9a15d9243d3326bbfb931cc89aed0befcf8ce07dffad",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169152334",
+      "title": "成为全栈·Go 后端篇·用 Go 重写分层架构：领域包、装配根与最小抽象",
+      "url": "https://blog.csdn.net/fungleo/article/details/169152334",
+      "reason": "从领域职责与最小抽象看复用边界，避免把对象身份写进通用行为。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-14",
+    "file": "14-为游戏做地图编辑器值不值.md",
+    "oldTitle": "末法纪元·游戏开发14：游戏还没做完，值得先做一个地图编辑器吗",
+    "title": "Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗",
+    "beforeSha256": "349f927a8c1d4069068528a8b94162dbd1991ebd71f5408d4ef0d1efde85e846",
+    "afterSha256": "97df8f72d6f676b1b8b08118da4a602b27f5468f19a7888c039f6892a07dad25",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "171728699",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 10｜使用 Swift 实现撤销、重做与历史事务",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728699",
+      "reason": "撤销、重做与操作事务，可作为编辑工具保存和应用边界的对照。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-15",
+    "file": "15-地图编辑器离UGC平台有多远.md",
+    "oldTitle": "末法纪元·游戏开发15：能编辑营地以后，离网友帮我做地图还有多远",
+    "title": "Godot 游戏开发·末法纪元 15·能编辑营地以后，离网友帮我做地图还有多远",
+    "beforeSha256": "29264156774b4c04cae68ca2d9b2fb9b2fb1d0172f4addc63bb3ddd69b1edae8",
+    "afterSha256": "28ccf7c78d377345cb5a0a84734ce70dc34be4c2dd1a91b5e2f9032081669502",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171872335",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 19｜Swift 应用如何打包为 macOS App、DMG 和 ZIP",
+      "url": "https://blog.csdn.net/fungleo/article/details/171872335",
+      "reason": "桌面应用打包暴露的依赖与运行环境问题，也适用于内部工具独立化。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-16",
+    "file": "16-文件都在游戏为什么启动不了.md",
+    "oldTitle": "末法纪元·游戏开发16：资源文件明明在，为什么游戏还是起不来",
+    "title": "Godot 游戏开发·末法纪元 16·资源文件明明在，为什么游戏还是起不来",
+    "beforeSha256": "f4c2da9a0d20d7b6ef8904fbaa7b61c6ef5b55c691af278e4de4767faecf3dc6",
+    "afterSha256": "2bffb1e2747f99eca710f94c8cdd89fbfd782ea260b511d745ef50ee39d0a362",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "170344873",
+      "title": "成为全栈·基础补充·配置与运行观测：服务怎样安全启动和排障",
+      "url": "https://blog.csdn.net/fungleo/article/details/170344873",
+      "reason": "从启动条件与运行观测入手，补充保留现场、定位最早错误的方法。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-17",
+    "file": "17-斜着看的世界坐标不能跟着乱.md",
+    "oldTitle": "末法纪元·游戏开发17：斜着看的世界，坐标不能跟着乱",
+    "title": "Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱",
+    "beforeSha256": "b0fe04308de7acf726906a18c1172a8a6bbb52f41a6b7f904962d20f78d96a9c",
+    "afterSha256": "17c07a7fbe9a4f0576b6856e862a3f9e89a5e1a9380a0a94f049d633ff8a1f5a",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728666",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728666",
+      "reason": "布局与命中区域怎样使用一致的坐标依据，可与等距投影对照。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-18",
+    "file": "18-键盘鼠标和自动移动谁说了算.md",
+    "oldTitle": "末法纪元·游戏开发18：键盘、鼠标和自动移动，到底谁说了算",
+    "title": "Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算",
+    "beforeSha256": "252814d26a4ee994fea985bb40c3c14a684b397edfdca82b3a934a74f15c07b4",
+    "afterSha256": "e203e7c5cdc9b61d0f8776db6266315612e3d32438ee9199778ed0fed9a11dd4",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728679",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 08｜AppKit 鼠标事件处理，解决单击、双击与拖动冲突",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728679",
+      "reason": "单击、双击和拖动的事件归属，可以对照手动与自动控制的交接。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-19",
+    "file": "19-看着能过的墙角为什么走不过去.md",
+    "oldTitle": "末法纪元·游戏开发19：看着能过的墙角，为什么角色走不过去",
+    "title": "Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去",
+    "beforeSha256": "39b9160cd3b4c0c4286eb812447445da8630fae112e9a28e9540090ca913f7da",
+    "afterSha256": "6d5581298863f21bd6c547d1a0241a17e4c213548c65a103d7a20042b3031ddb",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171670428",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 04｜空当接龙整组移动的容量计算与递归实现",
+      "url": "https://blog.csdn.net/fungleo/article/details/171670428",
+      "reason": "规则的前提需要落实到每一步操作，可对照路径可达与实际可走的区别。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-20",
+    "file": "20-门打开后哪些缓存应该作废.md",
+    "oldTitle": "末法纪元·游戏开发20：一扇门打开以后，哪些缓存应该作废",
+    "title": "Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废",
+    "beforeSha256": "70559951d74282644047098c71e63e95d387602a47b768af10137121620a78cd",
+    "afterSha256": "a2dca92f141a4e630eef73df94b31656e7f9ebc9c80c55fcfb8dcd4c9dac4641",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170566697",
+      "title": "成为全栈·Vue 管理后台篇·Vue Query：服务端数据缓存、query key与变更失效",
+      "url": "https://blog.csdn.net/fungleo/article/details/170566697",
+      "reason": "缓存键与变更失效的关系，可对照导航修订号如何传播。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-21",
+    "file": "21-六百多个候选点需要逐个寻路吗.md",
+    "oldTitle": "末法纪元·游戏开发21：624个候选点，需要跑624次完整寻路吗",
+    "title": "Godot 游戏开发·末法纪元 21·624个候选点，需要跑624次完整寻路吗",
+    "beforeSha256": "dd6b3ca4d063f1b26ecfb07603925426c391e47b8947dcac83ff656cd0bc6a68",
+    "afterSha256": "83a892a8c6a1e10c4cc7fdf611b8bdf69bc1f7ab93ed77414ec475ef09887c53",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171966749",
+      "title": "Swift macOS 游戏开发实战｜扫雷 06｜Swift 回溯求解器：约束传播、分支与剪枝",
+      "url": "https://blog.csdn.net/fungleo/article/details/171966749",
+      "reason": "从搜索与剪枝看避免无效计算的方法；具体可达性前提仍以本文为准。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-22",
+    "file": "22-自动战斗不是循环按攻击.md",
+    "oldTitle": "末法纪元·游戏开发22：自动战斗，不是写一个循环替玩家按攻击",
+    "title": "Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击",
+    "beforeSha256": "5e89680d7a6b39baa46d741a2abbf521108818fffc8714e82d7c6294a5c22769",
+    "afterSha256": "bce8caef94e6be454077f01c577eb416071004559b488c8087e7a81611543193",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171670441",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 05｜使用 Swift 实现自动移牌、安全收牌与提示",
+      "url": "https://blog.csdn.net/fungleo/article/details/171670441",
+      "reason": "自动行为沿既有规则执行的另一种案例，适合比较决策与执行的分工。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-23",
+    "file": "23-自动找怪为什么要记住巡游进度.md",
+    "oldTitle": "末法纪元·游戏开发23：自动找怪，为什么要记住上次走到哪里",
+    "title": "Godot 游戏开发·末法纪元 23·自动找怪，为什么要记住上次走到哪里",
+    "beforeSha256": "2b0b848f2b5d707acee34b0e8a4e83cfb1a9f155c168b3feb2594a9b2792f0b4",
+    "afterSha256": "dcd2757a1092878a05cff272915a52ca743d91f7c9a48298929d3f65224a94dc",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "172004044",
+      "title": "Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "url": "https://blog.csdn.net/fungleo/article/details/172004044",
+      "reason": "后台工作取消后隔离旧结果，可对照巡游规划中断与会话失效。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-24",
+    "file": "24-Boss打到一半为什么换目标.md",
+    "oldTitle": "末法纪元·游戏开发24：Boss还剩血，角色为什么跑去打旁边那只",
+    "title": "Godot 游戏开发·末法纪元 24·Boss还剩血，角色为什么跑去打旁边那只",
+    "beforeSha256": "9127fd1af4273cffa7fb75b65a1ed4171729f0915e212841d6c098f8678915a0",
+    "afterSha256": "f97cee5a6d1804d2bb496815329f1fa3e07813f62b8f83a876c8d22b3615b88c",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822862",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 18｜Swift 代码审查，如何复现问题与验证修复",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822862",
+      "reason": "用复现和反证区分现象与根因，避免先改看起来可疑的策略。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-25",
+    "file": "25-地图变大刷新怪物不能跟着变贵.md",
+    "oldTitle": "末法纪元·游戏开发25：地图变大了，刷新怪物不能跟着越来越贵",
+    "title": "Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵",
+    "beforeSha256": "d8a54786e2170305a81e2744460f19bee2bb9a48edcc7aa2dfc95600dd53eb17",
+    "afterSha256": "0cd1c1d0324874789f035daae9ca7d125a395c2bca19d53bbc05701e0a647e6d",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "165445806",
+      "title": "成为全栈·Node 后端篇·数据建模手艺：状态机、冗余计数与适配层的心法清单",
+      "url": "https://blog.csdn.net/fungleo/article/details/165445806",
+      "reason": "冗余计数与状态模型的维护，适合对照活动怪物预算。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-26",
+    "file": "26-免费步行与付费车夫怎样各有价值.md",
+    "oldTitle": "末法纪元·游戏开发26：免费步行和付费车夫，怎样各自有用",
+    "title": "Godot 游戏开发·末法纪元 26·免费步行和付费车夫，怎样各自有用",
+    "beforeSha256": "1aae6b7b02af9ab7c43f49666747ee18d49fa639d0d7266a9b04ae45cabe2836",
+    "afterSha256": "53cf1a776c80941082dc34bbf6fdfff6c2d4d3349c67599e77514779c79e0924",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169828318",
+      "title": "成为全栈·Go 后端篇·文件与数据库没有共同事务：共享附件怎样补偿",
+      "url": "https://blog.csdn.net/fungleo/article/details/169828318",
+      "reason": "多个动作不能天然共享事务时，怎样定义失败后的补偿。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-27",
+    "file": "27-小地图显示整张图还是附近道路.md",
+    "oldTitle": "末法纪元·游戏开发27：右上角的小地图，该装下整个世界吗",
+    "title": "Godot 游戏开发·末法纪元 27·右上角的小地图，该装下整个世界吗",
+    "beforeSha256": "059a51344e545d8d513abb4451b6cfcc6744016d039422e68bcf3791f710f2d5",
+    "afterSha256": "356a67922c84f27d44b17e0fbbf2c1fd9310df9e7c4e779bf273f7b508b53f84",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728666",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728666",
+      "reason": "从稳定布局和命中区域看投影、视野与交互如何共用参数。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-28",
+    "file": "28-迷雾任务标记和路线怎样共用世界.md",
+    "oldTitle": "末法纪元·游戏开发28：迷雾、任务标记和路线，怎样讲清同一个世界",
+    "title": "Godot 游戏开发·末法纪元 28·迷雾、任务标记和路线，怎样讲清同一个世界",
+    "beforeSha256": "743e9c9bc3d023d4d28b014252c15ff9e0fde8e73a6be45acbe8c246c29ce9dd",
+    "afterSha256": "69e660be45cb233677e418a81341cc262ccfb3752ffa4d4641f42cf77c1aec1d",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170566676",
+      "title": "成为全栈·Vue 管理后台篇·Pinia 与 Zustand：客户端状态应该保存什么",
+      "url": "https://blog.csdn.net/fungleo/article/details/170566676",
+      "reason": "区分事实状态与界面状态，避免把地图显示结果当成探索记录。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-29",
+    "file": "29-一次攻击在哪一步算伤害.md",
+    "oldTitle": "末法纪元·游戏开发29：一次攻击，到底在哪一步算伤害",
+    "title": "Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害",
+    "beforeSha256": "89bacb521a9708d1507bb8d42ce359b56417816864474bd6476c54c2c2d0d91c",
+    "afterSha256": "3c3cdc41616f1ae6773c4ac231c8c9bfa7eb3708c8263d827964a7de35510211",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728699",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 10｜使用 Swift 实现撤销、重做与历史事务",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728699",
+      "reason": "明确一次操作的提交边界，可以对照一次攻击为何只能结算一次。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-30",
+    "file": "30-伤害公式为什么要能更换随机源.md",
+    "oldTitle": "末法纪元·游戏开发30：伤害里有随机，出了问题怎样重来一遍",
+    "title": "Godot 游戏开发·末法纪元 30·伤害里有随机，出了问题怎样重来一遍",
+    "beforeSha256": "11c0c6ee989e631a3cf37d425df6db78085762f4bca4fd20784b97ec9b69b1e1",
+    "afterSha256": "b40bf95391a5d92bb15fee5cc59f8ded626aa44031e5556334a8e0e04bff8910",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171670412",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 03｜使用 Swift 实现可复现的洗牌算法",
+      "url": "https://blog.csdn.net/fungleo/article/details/171670412",
+      "reason": "可复现洗牌的种子与调用顺序，可对照战斗随机源的测试设计。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-31",
+    "file": "31-怪物状态机还要管理死亡以后.md",
+    "oldTitle": "末法纪元·游戏开发31：怪物死了以后，状态机还没下班",
+    "title": "Godot 游戏开发·末法纪元 31·怪物死了以后，状态机还没下班",
+    "beforeSha256": "7ea70f083abb4203145753583cfb3e2e195c02baaebddcff1ec1a94f1363e587",
+    "afterSha256": "fdec9d19afe57f19d07cb954c406b7cb89d9508307f6b4ed54d6d2c13b8d888a",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728693",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728693",
+      "reason": "逻辑状态与动画生命周期分开，适合对照死亡清理和奖励归属。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-32",
+    "file": "32-Boss没有接战为什么已经放技能.md",
+    "oldTitle": "末法纪元·游戏开发32：Boss还没接战，怎么已经开始放技能了",
+    "title": "Godot 游戏开发·末法纪元 32·Boss还没接战，怎么已经开始放技能了",
+    "beforeSha256": "0eec095a73aa12a522a2778d5328327e4c14ada7aeca080f7981e23debb7bcbf",
+    "afterSha256": "f8ca78b15b76d53b9d11156341b5ba0ef8cbba88fc5550c82acecab04d5a0629",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "172004044",
+      "title": "Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "url": "https://blog.csdn.net/fungleo/article/details/172004044",
+      "reason": "动作排队后条件仍可能失效，比较执行时复核与取消旧任务的思路。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-33",
+    "file": "33-技能不只是几个伤害系数.md",
+    "oldTitle": "末法纪元·游戏开发33：加一项技能，远不止填一个伤害系数",
+    "title": "Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数",
+    "beforeSha256": "6a3a98bdd68199e9b3470c402b473241190bafd6fc05f981595ba4b983ae40e7",
+    "afterSha256": "553ed29a832e7571c7838e406a7fb030766294ebb32ad180338e57c595bf9a09",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170288351",
+      "title": "成为全栈·基础补充·API 契约与兼容性：接口文档怎样约束前后端",
+      "url": "https://blog.csdn.net/fungleo/article/details/170288351",
+      "reason": "先写清输入、输出与失败行为，再扩展能力，适合对照技能契约。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-34",
+    "file": "34-从武士扩到法师哪里容易写死.md",
+    "oldTitle": "末法纪元·游戏开发34：从武士扩到法师，原来只有一个职业也会留下这么多假设",
+    "title": "Godot 游戏开发·末法纪元 34·从武士扩到法师，原来只有一个职业也会留下这么多假设",
+    "beforeSha256": "ee7c9178e5e1d1eaf09a4dac51b9b2632c00d1870e255354fd813d1defe8472d",
+    "afterSha256": "303974c55c8f74b15108a8544dd3697f195a5979f02988eaf447d26a30dc0765",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169152334",
+      "title": "成为全栈·Go 后端篇·用 Go 重写分层架构：领域包、装配根与最小抽象",
+      "url": "https://blog.csdn.net/fungleo/article/details/169152334",
+      "reason": "通过职责和最小抽象承接变化，可对照新增职业时暴露的隐含假设。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-35",
+    "file": "35-被围住以后法师为什么不群攻.md",
+    "oldTitle": "末法纪元·游戏开发35：怪都围上来了，法师为什么还不放群攻",
+    "title": "Godot 游戏开发·末法纪元 35·怪都围上来了，法师为什么还不放群攻",
+    "beforeSha256": "c668493497fa47e8f58ecede719d35ca645aed00fd40f5d1b5919b15963ed7a4",
+    "afterSha256": "de1f64f15da59dee8febf51b18a4823a0868de8c2ef277c9a431bd2e7373e5fa",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171670441",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 05｜使用 Swift 实现自动移牌、安全收牌与提示",
+      "url": "https://blog.csdn.net/fungleo/article/details/171670441",
+      "reason": "自动决策为何需要额外策略，可与手动可用和自动愿意选择的差异对照。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-36",
+    "file": "36-自动喝药和魔法盾怎样形成资源玩法.md",
+    "oldTitle": "末法纪元·游戏开发36：蓝条变长以后，自动喝药和魔法盾才刚开始算账",
+    "title": "Godot 游戏开发·末法纪元 36·蓝条变长以后，自动喝药和魔法盾才刚开始算账",
+    "beforeSha256": "e5b997f8d5359880289065479a2295d270962f524e46864133f522d7a88df9fa",
+    "afterSha256": "7b3a7d2b85c485556e6b8260f475403cf6701014071f6dfc6e71fb96102948ed",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822837",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 16｜Swift 游戏计时，处理暂停、自然日与时区",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822837",
+      "reason": "不同时间口径会改变统计结果，适合对照倍速下的恢复与消耗。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-37",
+    "file": "37-技能升阶怎样留下成长空间.md",
+    "oldTitle": "末法纪元·游戏开发37：技能能升级以后，怎样留下成长又不把数值推翻",
+    "title": "Godot 游戏开发·末法纪元 37·技能能升级以后，怎样留下成长又不把数值推翻",
+    "beforeSha256": "eb7328e7d11127044d0e166e81f83d71dfa13b545a215dbfa69c571a8d3a6539",
+    "afterSha256": "297670090a9a63747df179927596a6d1cf3e690af183c7d76a070645da35fc90",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822822",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822822",
+      "reason": "历史数据与新规则的衔接，可对照技能阶数保存和默认值处理。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-38",
+    "file": "38-等级高了为什么打怪没慢多少.md",
+    "oldTitle": "末法纪元·游戏开发38：差了几十级装备，为什么打怪还没明显变慢",
+    "title": "Godot 游戏开发·末法纪元 38·差了几十级装备，为什么打怪还没明显变慢",
+    "beforeSha256": "14c6df402a34971ce9ba6bcdbf19e67eae1a0cb61a529064bb01186f483e7784",
+    "afterSha256": "5b4d80cfb8fece2b12112f2d7819cc80791253d3c986a63cf64b5d11162f078b",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171378413",
+      "title": "FengCMS ·PHP+MySQL 升级实录 · 性能测量方法论：先建基线、再判定，以及为什么暂缓 UNION 改写",
+      "url": "https://blog.csdn.net/fungleo/article/details/171378413",
+      "reason": "先建立公平基线再解释性能差异，同样适用于数值诊断的对照设计。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-39",
+    "file": "39-装备跨级二十级缓冲怎样设计.md",
+    "oldTitle": "末法纪元·游戏开发39：装备落后二十级，怎样有缓冲又有换装压力",
+    "title": "Godot 游戏开发·末法纪元 39·装备落后二十级，怎样有缓冲又有换装压力",
+    "beforeSha256": "dea8794a8a42f1b3bfc3b5446d3f2906a91b11c88dc6e7b660815b6fa0f09956",
+    "afterSha256": "8a7b94f3cb7498b75ce8aa8274dbfe3437ebcad79b5f390e78b21f57eeb08a8b",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822849",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+      "reason": "边界和组合场景的测试方法，可对照装备缓冲区与衰减接线。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-40",
+    "file": "40-地上的攻击范围为什么必须是椭圆.md",
+    "oldTitle": "末法纪元·游戏开发40：地上的攻击范围，为什么不能直接画个圆",
+    "title": "Godot 游戏开发·末法纪元 40·地上的攻击范围，为什么不能直接画个圆",
+    "beforeSha256": "5d897d07db45ea46ab9c76124cf0178de4c2e1bb3154a76aa36f6bae489924db",
+    "afterSha256": "72ef2a1da4bb4d20c2ce768c02acedf19aa1a50ab69f214425d6ce3b892be5e3",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728666",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728666",
+      "reason": "显示与命中区域共用几何依据，可对照等距预警的画与判。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-41",
+    "file": "41-等级品质星级分别解决什么.md",
+    "oldTitle": "末法纪元·游戏开发41：装备等级、品质和星级，为什么要分三条轴",
+    "title": "Godot 游戏开发·末法纪元 41·装备等级、品质和星级，为什么要分三条轴",
+    "beforeSha256": "cafb19b591a07c9aabab502018ac7049f5ef14aefce994a02c166f0095b03860",
+    "afterSha256": "06c5b8704c5a5129b50be3a5f00cdf1e4f232922fcf12963652954b334494744",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "164139553",
+      "title": "成为全栈·产品篇·领域建模：一个文章系统有哪些实体、什么关系",
+      "url": "https://blog.csdn.net/fungleo/article/details/164139553",
+      "reason": "领域建模中的独立属性与关系，可对照等级、品质和星级的职责。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-42",
+    "file": "42-装备为什么需要稳定实例ID.md",
+    "oldTitle": "末法纪元·游戏开发42：背包整理以后，程序怎么认出原来那件装备",
+    "title": "Godot 游戏开发·末法纪元 42·背包整理以后，程序怎么认出原来那件装备",
+    "beforeSha256": "df4ea8e973d92c613282f9d1131567c8e8761dc9404e5632fe5ff87e11cf3c9b",
+    "afterSha256": "973d230286e907b328fdfdb629f16dd62b5ea4c878ff183f8e6c16310055e9b7",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171775616",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 14｜使用 Swift 建模牌局身份与游戏统计口径",
+      "url": "https://blog.csdn.net/fungleo/article/details/171775616",
+      "reason": "身份与统计口径的建模，可对照实例 ID 和容器位置的区别。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-43",
+    "file": "43-左右两个槽怎样判断新装备更强.md",
+    "oldTitle": "末法纪元·游戏开发43：左右两个槽，怎样判断新装备更强",
+    "title": "Godot 游戏开发·末法纪元 43·左右两个槽，怎样判断新装备更强",
+    "beforeSha256": "73830c54a379235cb6d573bc101a2c9ed13d25a1327ebae5656c5b7bb47e8092",
+    "afterSha256": "885b9fdb20f58b4e9fc8e6eff9199852ff5f5ee45e612ab7c050bb18fcb71083",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822849",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+      "reason": "用反例与边界组合验证规则，适合对照双槽替换的优先级。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-44",
+    "file": "44-十级一套装备简化了什么.md",
+    "oldTitle": "末法纪元·游戏开发44：十级一套装备，简化了什么",
+    "title": "Godot 游戏开发·末法纪元 44·十级一套装备，简化了什么",
+    "beforeSha256": "ba5d432d7e82dac20fdd621fa8b0856f02c3078f3ad2c58974d3a49667cd8018",
+    "afterSha256": "7a99964d7ce930898e7c33fdbfafe723ae38436611cce0e5c0936920e290ee37",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170344705",
+      "title": "成为全栈·基础补充·数据库迁移与事务：数据结构怎样安全演进",
+      "url": "https://blog.csdn.net/fungleo/article/details/170344705",
+      "reason": "数据结构演进怎样兼容历史记录，可对照新档位规则与旧装备保留。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-45",
+    "file": "45-升星与套装怎样互相放大.md",
+    "oldTitle": "末法纪元·游戏开发45：升星与套装，怎样互相放大",
+    "title": "Godot 游戏开发·末法纪元 45·升星与套装，怎样互相放大",
+    "beforeSha256": "c86c8d331b762df3e84deaa980aca85534a044afc30f9fb62db94e2fe77525e1",
+    "afterSha256": "d85a750e7d036cb231560b8a4aa0fc6bd17797d48f05b4e4d79811393c587872",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822849",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+      "reason": "组合测试的思路，可用来检查单件强化与套装加成是否重复计算。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-46",
+    "file": "46-保星升级怎样保住玩家的投入.md",
+    "oldTitle": "末法纪元·游戏开发46：保星升级，怎样保住玩家的投入",
+    "title": "Godot 游戏开发·末法纪元 46·保星升级，怎样保住玩家的投入",
+    "beforeSha256": "1af55f5b9b0052cf84e8b909338076e54dfebc18d96d8f07e84d12880f5d5fba",
+    "afterSha256": "f7fa401c9c7ff294b8cbda8a9f5655e15602ea183fe0a1b722ba5f599caefec4",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728699",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 10｜使用 Swift 实现撤销、重做与历史事务",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728699",
+      "reason": "以一次完整操作为单位提交状态，可对照保星的消耗与产物落位。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-47",
+    "file": "47-战斗不停材料预选为什么老被清空.md",
+    "oldTitle": "末法纪元·游戏开发47：战斗不停，材料预选为什么老被清空",
+    "title": "Godot 游戏开发·末法纪元 47·战斗不停，材料预选为什么老被清空",
+    "beforeSha256": "438ad936a9bdffa70f2cb6d5d56f842299b08633df353702d4880536bf48458e",
+    "afterSha256": "1ea3f4c355ca56efabfc1041078e8f8a33eadfeb464501029398afd9e702a139",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171256345",
+      "title": "FengCMS ·PHP+MySQL 升级实录· 设置发布与模板缓存：数据库与配置文件如何避免旧表单覆盖",
+      "url": "https://blog.csdn.net/fungleo/article/details/171256345",
+      "reason": "旧表单覆盖新状态的问题，可对照预选快照应允许哪些变化。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-48",
+    "file": "48-怎样锁定同一笔交易.md",
+    "oldTitle": "末法纪元·游戏开发48：点了确认还得重来，怎样锁定同一笔交易",
+    "title": "Godot 游戏开发·末法纪元 48·点了确认还得重来，怎样锁定同一笔交易",
+    "beforeSha256": "96ffc322363cd71a6b20acc32ed3fe1a3d56ab38855786ce9427b02719dddbcf",
+    "afterSha256": "fddacc66cf7e11b6c68f9d9a62b1a155fadeede8be310115c4be5439eb0f6466",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170345077",
+      "title": "成为全栈·基础补充·并发幂等与重复请求：怎样避免业务状态被改坏",
+      "url": "https://blog.csdn.net/fungleo/article/details/170345077",
+      "reason": "重复请求与业务一致性，可对照二次确认如何绑定同一笔交易。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-49",
+    "file": "49-四件合一随机应该落在哪里.md",
+    "oldTitle": "末法纪元·游戏开发49：四件合一，随机应该落在哪里",
+    "title": "Godot 游戏开发·末法纪元 49·四件合一，随机应该落在哪里",
+    "beforeSha256": "48b2c4aa327dd54a12162849b2605578882abe3218a034828c9f4284970ab73f",
+    "afterSha256": "0aba97813807bbef15ba917ba6bc90b15aa5d4cf5cb99203a3ee733c9e9dc2c2",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171670412",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 03｜使用 Swift 实现可复现的洗牌算法",
+      "url": "https://blog.csdn.net/fungleo/article/details/171670412",
+      "reason": "把随机输入与调用顺序说清楚，可对照确定分组与随机产出的分工。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-50",
+    "file": "50-批量合成不能循环调用单次合成.md",
+    "oldTitle": "末法纪元·游戏开发50：批量合成，不能循环调用单次合成",
+    "title": "Godot 游戏开发·末法纪元 50·批量合成，不能循环调用单次合成",
+    "beforeSha256": "fda0ee625d46265ac78357931e9b8f1c3086e09f1784173cf97c0962cfd5485a",
+    "afterSha256": "740af5f9a698a298d6af34541e6ceeb309c1ee2e9b3a1d7153cb92f6c6d30efc",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "172004044",
+      "title": "Swift macOS 游戏开发实战｜扫雷 08｜Swift 后台计算：取消任务后怎样隔离过期结果",
+      "url": "https://blog.csdn.net/fungleo/article/details/172004044",
+      "reason": "取消后隔离过期工作，适合对照批量准备与最终提交之间的会话检查。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-51",
+    "file": "51-锁词条以后重铸规则怎样变.md",
+    "oldTitle": "末法纪元·游戏开发51：锁词条以后，重铸规则怎样变",
+    "title": "Godot 游戏开发·末法纪元 51·锁词条以后，重铸规则怎样变",
+    "beforeSha256": "055de3dcdfad824eb306228dd8620ff6375097fcc05b15b6c5e942093c5d3e84",
+    "afterSha256": "9af4316b716e9178c3b997cacd94f17768b944bf5288ebfaafb137f2961c106f",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171670412",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 03｜使用 Swift 实现可复现的洗牌算法",
+      "url": "https://blog.csdn.net/fungleo/article/details/171670412",
+      "reason": "随机序列的可复现性，可对照锁词条以后抽样顺序怎样变化。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-52",
+    "file": "52-第五词条怎样接进老装备.md",
+    "oldTitle": "末法纪元·游戏开发52：第五词条，怎样接进老装备",
+    "title": "Godot 游戏开发·末法纪元 52·第五词条，怎样接进老装备",
+    "beforeSha256": "3aac28f8ba96b70f442f31749f1af953ff24ddc307676005e4c5984b22f41a01",
+    "afterSha256": "17c75bdd32f9b5ab5c285bb17e465efa81700163ddfda6b472d50273861c0f36",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822822",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 15｜使用 Swift 处理 JSON 统计导入、冲突与恢复",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822822",
+      "reason": "兼容历史数据与严格检查新形态，可对照第五词条的渐进扩展。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-53",
+    "file": "53-掉落动画没飞完奖励归谁.md",
+    "oldTitle": "末法纪元·游戏开发53：掉落动画没飞完，奖励归谁",
+    "title": "Godot 游戏开发·末法纪元 53·掉落动画没飞完，奖励归谁",
+    "beforeSha256": "2a410efd54b1ce48c8e1a0b8fcfaf3962697b7839c88712044c330423f73b7f9",
+    "afterSha256": "9423e07c74fcbfa5b864d8a983348e8f1dd0622137ec9456ae31e713098791e5",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728693",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728693",
+      "reason": "动画展示与游戏状态分离，直接对照奖励到账与飞行动画两个时刻。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-54",
+    "file": "54-Boss死了换张图墓碑为什么没了.md",
+    "oldTitle": "末法纪元·游戏开发54：Boss死了换张图，墓碑为什么没了",
+    "title": "Godot 游戏开发·末法纪元 54·Boss死了换张图，墓碑为什么没了",
+    "beforeSha256": "cbfa34b5a40d426c9458678a671f65d0ab4933c6b3ecc1b8135e84185b3604ab",
+    "afterSha256": "00239d755abc7be0f18db3c32633f7b9c3151c35caec6f9fe029747b13bffb39",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171775575",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 11｜使用 Swift Actor 实现自动存档与坏档保护",
+      "url": "https://blog.csdn.net/fungleo/article/details/171775575",
+      "reason": "保存事实与恢复运行态的区别，可对照跨图墓碑和未领取奖励。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-55",
+    "file": "55-满背包不是异常情况.md",
+    "oldTitle": "末法纪元·游戏开发55：满背包，不是异常情况",
+    "title": "Godot 游戏开发·末法纪元 55·满背包，不是异常情况",
+    "beforeSha256": "88469a4b5bc2d7b21651fdac20257e85eb773300db26fff7090d5a3dea657a6e",
+    "afterSha256": "05d37c19f85212cae9a492f3b3d18cc7dc3220ab5f6045df4e7306d625d89d44",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170566697",
+      "title": "成为全栈·Vue 管理后台篇·Vue Query：服务端数据缓存、query key与变更失效",
+      "url": "https://blog.csdn.net/fungleo/article/details/170566697",
+      "reason": "失败结果也依赖条件版本，可对照满包重试何时需要失效。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-56",
+    "file": "56-自动出售为什么只能接在拾取入口.md",
+    "oldTitle": "末法纪元·游戏开发56：自动出售，为什么只能接在拾取入口",
+    "title": "Godot 游戏开发·末法纪元 56·自动出售，为什么只能接在拾取入口",
+    "beforeSha256": "56ad5c0ef3e8716c9db46429c9c2307761faa9aee67bbd1b9324c225029629cf",
+    "afterSha256": "97ac480f07105c615bfb14d635ecb860453cb39755002fb8813c9a733b70678d",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169152334",
+      "title": "成为全栈·Go 后端篇·用 Go 重写分层架构：领域包、装配根与最小抽象",
+      "url": "https://blog.csdn.net/fungleo/article/details/169152334",
+      "reason": "业务入口和底层能力的职责分离，可对照自动出售为什么不能下沉到容器。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-57",
+    "file": "57-预设和本次勾选不能是一份状态.md",
+    "oldTitle": "末法纪元·游戏开发57：预设和本次勾选，不能是一份状态",
+    "title": "Godot 游戏开发·末法纪元 57·预设和本次勾选，不能是一份状态",
+    "beforeSha256": "de3a0c1b57b944fc25794aa420bd64bddaba196cdc76f7a85472ae2bc6ad1e06",
+    "afterSha256": "a7c995d21c1a210803baa163b247926a8bf513c87d566f40bd1f3a8bc7211c81",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170566676",
+      "title": "成为全栈·Vue 管理后台篇·Pinia 与 Zustand：客户端状态应该保存什么",
+      "url": "https://blog.csdn.net/fungleo/article/details/170566676",
+      "reason": "长期状态与临时界面选择分开，可对照预设和本次勾选的生命周期。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-58",
+    "file": "58-金币封顶卖出去的物品怎么办.md",
+    "oldTitle": "末法纪元·游戏开发58：金币封顶，卖出去的物品怎么办",
+    "title": "Godot 游戏开发·末法纪元 58·金币封顶，卖出去的物品怎么办",
+    "beforeSha256": "2389703b432f4f650361ce52cf3050c90bf33d92d158a698400eaed873bf6451",
+    "afterSha256": "7d00c009403127a148515f8771c7e1c9351a44ace7613607280a7285794de474",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170345077",
+      "title": "成为全栈·基础补充·并发幂等与重复请求：怎样避免业务状态被改坏",
+      "url": "https://blog.csdn.net/fungleo/article/details/170345077",
+      "reason": "幂等与提交顺序的讨论，可对照封顶成交和奖励重复结算。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-59",
+    "file": "59-背包容量也是一个经济参数.md",
+    "oldTitle": "末法纪元·游戏开发59：背包容量，也是一个经济参数",
+    "title": "Godot 游戏开发·末法纪元 59·背包容量，也是一个经济参数",
+    "beforeSha256": "c771aaabc0e70408dcc772f6217a595629649056317b3de7184c6be48773f4c2",
+    "afterSha256": "f3092bfad998d4db56fd7f3bcfe8473f80bfb5226a59c743a83f3dea929cda49",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822849",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+      "reason": "正常边界也需要系统验证，可对照满包、堆叠与扩容的一致性。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-60",
+    "file": "60-打金刷装单王挑战为何分地图.md",
+    "oldTitle": "末法纪元·游戏开发60：打金、刷装、单王挑战，为何分地图",
+    "title": "Godot 游戏开发·末法纪元 60·打金、刷装、单王挑战，为何分地图",
+    "beforeSha256": "e0481e10a6cbf4d853d47bc671aca5f4fb69b1943f01b6277afd3fb6080d4c36",
+    "afterSha256": "826233d7edc7f9d0e7c59001c62cd2fb9170f87e124ed6eae3657859cf02e7e0",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169251790",
+      "title": "成为全栈·Go 后端篇·同一套接口的性能对比：先把实验做公平",
+      "url": "https://blog.csdn.net/fungleo/article/details/169251790",
+      "reason": "让对照实验具备相同条件，适合比较不同循环图的真实收益。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-61",
+    "file": "61-毕业材料越积越多怎么设计消耗出口.md",
+    "oldTitle": "末法纪元·游戏开发61：毕业材料越积越多，怎么设计消耗出口",
+    "title": "Godot 游戏开发·末法纪元 61·毕业材料越积越多，怎么设计消耗出口",
+    "beforeSha256": "a6e011da713f00d382b68bbd5de2c261b0be4178571e6a621b0d1575dab581a4",
+    "afterSha256": "a932f4acd4489ae82e0d40df36d7e61cd32fef511d6e11fd4a68bec1c14ac2ef",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171775616",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 14｜使用 Swift 建模牌局身份与游戏统计口径",
+      "url": "https://blog.csdn.net/fungleo/article/details/171775616",
+      "reason": "先明确统计口径，再解释数值变化，可对照材料净积累与消耗出口。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-62",
+    "file": "62-随身商店和铁匠怎样复用NPC服务.md",
+    "oldTitle": "末法纪元·游戏开发62：随身商店和铁匠，怎样复用NPC服务",
+    "title": "Godot 游戏开发·末法纪元 62·随身商店和铁匠，怎样复用NPC服务",
+    "beforeSha256": "9827923235263a9c98f2ee197cafd0b1e12383e94f1027d6a568b008c660c96e",
+    "afterSha256": "79d8c4a94299794a30ec461db6319c1f025769096c502e10c4fd67101b85a645",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169152334",
+      "title": "成为全栈·Go 后端篇·用 Go 重写分层架构：领域包、装配根与最小抽象",
+      "url": "https://blog.csdn.net/fungleo/article/details/169152334",
+      "reason": "复用业务能力而保留入口差异，可对照随身服务与 NPC 服务。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-63",
+    "file": "63-任务系统先画状态再填剧情.md",
+    "oldTitle": "末法纪元·游戏开发63：任务系统，先画状态再填剧情",
+    "title": "Godot 游戏开发·末法纪元 63·任务系统，先画状态再填剧情",
+    "beforeSha256": "000e3e39be134e083fdb7e3e5e329d340de3468046a835c22ce6cee23e7f3956",
+    "afterSha256": "009d9ae369041d666441929f59aaf1bd6527fe1197f752aa5bbc0e121f1aab04",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "169545792",
+      "title": "成为全栈·Go 后端篇·文章状态机与审核通知：事务该由谁持有",
+      "url": "https://blog.csdn.net/fungleo/article/details/169545792",
+      "reason": "状态机与事务所有权，可对照任务完成和奖励领取的边界。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-64",
+    "file": "64-六章内容怎样避免任务和地图脱节.md",
+    "oldTitle": "末法纪元·游戏开发64：六章内容，怎样避免任务和地图脱节",
+    "title": "Godot 游戏开发·末法纪元 64·六章内容，怎样避免任务和地图脱节",
+    "beforeSha256": "2fa80b19212154747b7b9a95ef364910df48e1689e9fb88556d95b52be2a9e61",
+    "afterSha256": "8e2a881d8a01d9dc889d9cc7383cc663cef0db2b273a1f1a33b1229e42ca5cc1",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170822232",
+      "title": "成为全栈·Vue 管理后台篇·Vue 后台测试怎么分层：从纯函数到真实页面路径",
+      "url": "https://blog.csdn.net/fungleo/article/details/170822232",
+      "reason": "从纯逻辑到真实页面路径的分层验证，可对照章节整链验收。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-65",
+    "file": "65-打开面板挂机该不该停.md",
+    "oldTitle": "末法纪元·游戏开发65：打开面板，挂机该不该停",
+    "title": "Godot 游戏开发·末法纪元 65·打开面板，挂机该不该停",
+    "beforeSha256": "748ac24036b2a35d94dacb8b2a263c29d2f0569af21bde98e430b5dbfa33f454",
+    "afterSha256": "deaa6e7395cd507fb05c2c74900402e837267da2e6b9fc4f14c2e4cacfb29b2a",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822837",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 16｜Swift 游戏计时，处理暂停、自然日与时区",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822837",
+      "reason": "暂停与计时口径分开，可对照面板可见、输入阻断和世界暂停。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-66",
+    "file": "66-拖拽交易为什么总和弹层打架.md",
+    "oldTitle": "末法纪元·游戏开发66：拖拽交易，为什么总和弹层打架",
+    "title": "Godot 游戏开发·末法纪元 66·拖拽交易，为什么总和弹层打架",
+    "beforeSha256": "732fd865644ce53a354ebc4b75e1fb9e3206634bdcc7c55da6c7ddf841d83b96",
+    "afterSha256": "f8170444b9439375188f7332e196143b3702384e419948020627f3cbd2a2fadb",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728679",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 08｜AppKit 鼠标事件处理，解决单击、双击与拖动冲突",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728679",
+      "reason": "鼠标事件消费与拖动冲突，可对照浮窗置前和投放命中。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-67",
+    "file": "67-高分屏不是把所有控件乘一个数.md",
+    "oldTitle": "末法纪元·游戏开发67：高分屏，不是把所有控件乘一个数",
+    "title": "Godot 游戏开发·末法纪元 67·高分屏，不是把所有控件乘一个数",
+    "beforeSha256": "87f60b123c26bf130187dd5876818c87804d10311319636caa8a1c48f6e031a3",
+    "afterSha256": "efce3ab896ef4a28b672fcbee9ebf4ed9e8e8dc072d6282c2a09ee099580afe6",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728666",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 07｜使用 Swift 计算稳定牌桌布局与命中区域",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728666",
+      "reason": "稳定布局与命中区域的关系，可对照高分屏下多种倍率的组合。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-68",
+    "file": "68-悬停数字为什么不跟血条更新.md",
+    "oldTitle": "末法纪元·游戏开发68：悬停数字，为什么不跟血条更新",
+    "title": "Godot 游戏开发·末法纪元 68·悬停数字，为什么不跟血条更新",
+    "beforeSha256": "03ce6c11c59ab496879d2761a3ef6009be476ff1c5aa45b86f58e7545c0cd20b",
+    "afterSha256": "6069da8465bc41eb6186646c596ed42644533545103352b5d41cde41e30db226",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171728693",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 09｜SwiftUI 与 AppKit 动画，如何分离显示与游戏状态",
+      "url": "https://blog.csdn.net/fungleo/article/details/171728693",
+      "reason": "状态与显示对象的更新时机，可对照持续悬停提示的刷新。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-69",
+    "file": "69-倍速一开镜头为什么越跟越晃.md",
+    "oldTitle": "末法纪元·游戏开发69：倍速一开，镜头为什么越跟越晃",
+    "title": "Godot 游戏开发·末法纪元 69·倍速一开，镜头为什么越跟越晃",
+    "beforeSha256": "6bdf3eef2aebedd9f9c4cbfedc97a1d1c7c441c15cce1eab2639e8ea2a3055c0",
+    "afterSha256": "a2f3e713229a3242f56bdf2bd4b2948c5cb9d52911865ada7f3568534c4e479f",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822837",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 16｜Swift 游戏计时，处理暂停、自然日与时区",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822837",
+      "reason": "真实时间与游戏时间的区分，可对照镜头为何不应直接跟着玩法倍速。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-70",
+    "file": "70-大地图为什么卡先测量再改架构.md",
+    "oldTitle": "末法纪元·游戏开发70：大地图为什么卡，先测量再改架构",
+    "title": "Godot 游戏开发·末法纪元 70·大地图为什么卡，先测量再改架构",
+    "beforeSha256": "65566c56b102fe449e325c97642ec783125fb971dfe3a8e29d8e552134b469cd",
+    "afterSha256": "de44185c5aee69fc974b1c1f0fcece35e4b4a978fba27a3a1d48df951a449948",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "171378413",
+      "title": "FengCMS ·PHP+MySQL 升级实录 · 性能测量方法论：先建基线、再判定，以及为什么暂缓 UNION 改写",
+      "url": "https://blog.csdn.net/fungleo/article/details/171378413",
+      "reason": "性能优化先建基线、控制变量，再判断是否值得改架构。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-71",
+    "file": "71-2400件掉落先优化绘制还是寻路.md",
+    "oldTitle": "末法纪元·游戏开发71：2400件掉落，先优化绘制还是寻路",
+    "title": "Godot 游戏开发·末法纪元 71·2400件掉落，先优化绘制还是寻路",
+    "beforeSha256": "78c3ddb87e51be1413ed3c9b143b79c05f8b09b34212f8719557dcafd5c33196",
+    "afterSha256": "ca1d94a2bf9562da65dc67ec7899220e60585e5a6080d41443e4a2f12d00afb3",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "169251790",
+      "title": "成为全栈·Go 后端篇·同一套接口的性能对比：先把实验做公平",
+      "url": "https://blog.csdn.net/fungleo/article/details/169251790",
+      "reason": "对照实验需要一致负载，适合检查单模板与混合掉落的性能结论。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-72",
+    "file": "72-静止物品为何还在每个物理步工作.md",
+    "oldTitle": "末法纪元·游戏开发72：静止物品，为何还在每个物理步工作",
+    "title": "Godot 游戏开发·末法纪元 72·静止物品，为何还在每个物理步工作",
+    "beforeSha256": "e129f3c94b93b73efdc968db8a98a1b993b61f89be9f9875173ab843692ec2c5",
+    "afterSha256": "50062ed17f6c405949b59af5493a941dc234b4cf14e3d2dda40a1c6e58da9b18",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822837",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 16｜Swift 游戏计时，处理暂停、自然日与时区",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822837",
+      "reason": "多个时间口径不能混用，可对照静止与唤醒时的时间补偿。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-73",
+    "file": "73-缓存有上限画面怎么还是消失了.md",
+    "oldTitle": "末法纪元·游戏开发73：缓存有上限，画面怎么还是消失了",
+    "title": "Godot 游戏开发·末法纪元 73·缓存有上限，画面怎么还是消失了",
+    "beforeSha256": "e28d9675b85dad185e2a0777994b26499dc315af15574975cc4e2d161b53005f",
+    "afterSha256": "dab871a03423761b1f65161aa44dc8150c70e913b176bdd4ef13668d780f9e5f",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "168746266",
+      "title": "成为全栈·Taro 小程序篇·有界缓存：页面返回怎样快起来，又不串账号",
+      "url": "https://blog.csdn.net/fungleo/article/details/168746266",
+      "reason": "有界缓存还要考虑生命周期与失效，可对照绘制资源的持有关系。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-74",
+    "file": "74-耐久只变一点为什么整个背包都刷新.md",
+    "oldTitle": "末法纪元·游戏开发74：耐久只变一点，为什么整个背包都刷新",
+    "title": "Godot 游戏开发·末法纪元 74·耐久只变一点，为什么整个背包都刷新",
+    "beforeSha256": "ba8b97a873e23c25609405bfc291ffa9de2e4663030354d3a3d5ef4b9fdb7255",
+    "afterSha256": "2a54d2648a92499e03fd6a9acdccbfd993adbc398c75d5a98413fbfceaf69094",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "172004071",
+      "title": "Swift macOS 游戏开发实战｜扫雷 10｜SwiftUI Canvas 绘制扫雷棋盘与按需动画",
+      "url": "https://blog.csdn.net/fungleo/article/details/172004071",
+      "reason": "按需绘制与动画更新的思路，可对照背包怎样只刷新受影响部分。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-75",
+    "file": "75-挂机一晚还稳定应该测些什么.md",
+    "oldTitle": "末法纪元·游戏开发75：挂机一晚还稳定，应该测些什么",
+    "title": "Godot 游戏开发·末法纪元 75·挂机一晚还稳定，应该测些什么",
+    "beforeSha256": "6053a952d9930a57675fbb61590e458dbe6ae7d057a10735544000647af3b066",
+    "afterSha256": "990cac35c0e35df75c73a6257f855e2f6d2096a9c16d9fd421cdbfe5bf936bce",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822849",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+      "reason": "规则、交互与持久化分层验证，可对照长时间测试究竟覆盖了什么。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-76",
+    "file": "76-重铸闪退为什么第一轮解释错了.md",
+    "oldTitle": "末法纪元·游戏开发76：重铸闪退，为什么第一轮解释错了",
+    "title": "Godot 游戏开发·末法纪元 76·重铸闪退，为什么第一轮解释错了",
+    "beforeSha256": "591db94f32cfca872f6f48d739b78ba9f7da6671285d00020c0d9b7de506c4c5",
+    "afterSha256": "2ae644b81d5983890b4c5c1eca1929f0acb47b8d7b0aab50bb1fc2b4947832cd",
+    "newCodeBlocks": 1,
+    "reading": {
+      "id": "171822862",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 18｜Swift 代码审查，如何复现问题与验证修复",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822862",
+      "reason": "先复现再验证修复，适合对照被新证据推翻的首轮根因判断。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-77",
+    "file": "77-延迟调用也能把界面拖垮.md",
+    "oldTitle": "末法纪元·游戏开发77：延迟调用，也能把界面拖垮",
+    "title": "Godot 游戏开发·末法纪元 77·延迟调用，也能把界面拖垮",
+    "beforeSha256": "2346286e83e78c7deaeeaa95d90b734fba7b4fdd1887cfbd1755843e1af97004",
+    "afterSha256": "4df4a765aa4428b20f5a882417fd510abcadb4ec424d09cfe517a51780f5d8d5",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170237491",
+      "title": "成为全栈·基础补充·Node.js 运行时：事件循环与异步",
+      "url": "https://blog.csdn.net/fungleo/article/details/170237491",
+      "reason": "事件循环与异步执行时机，可对照延迟排队为何不等于按帧限流。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-78",
+    "file": "78-本地存档怎样写坏了还能救回来.md",
+    "oldTitle": "末法纪元·游戏开发78：本地存档，怎样写坏了还能救回来",
+    "title": "Godot 游戏开发·末法纪元 78·本地存档，怎样写坏了还能救回来",
+    "beforeSha256": "5eada2993cd33c37f1aac4ce4cc23f5926d5fa1b818a7230fae1b076dda12fae",
+    "afterSha256": "81fb8a9b3814e2481aeb66c7976d1cef373ed6ef88af21ec9497c82389fac9f2",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171775575",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 11｜使用 Swift Actor 实现自动存档与坏档保护",
+      "url": "https://blog.csdn.net/fungleo/article/details/171775575",
+      "reason": "另一个游戏的自动存档与坏档保护，适合比较恢复失败时的处理。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-79",
+    "file": "79-旧存档究竟要兼容到哪一版.md",
+    "oldTitle": "末法纪元·游戏开发79：旧存档，究竟要兼容到哪一版",
+    "title": "Godot 游戏开发·末法纪元 79·旧存档，究竟要兼容到哪一版",
+    "beforeSha256": "bacaa9c80322167f88a487cdf3d46a6f09300d288d540d5d787629017c34de4e",
+    "afterSha256": "e1a24aa522c665a465a15556ab478679b84737d95c57a9c4df862b7f6862edd0",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "170344705",
+      "title": "成为全栈·基础补充·数据库迁移与事务：数据结构怎样安全演进",
+      "url": "https://blog.csdn.net/fungleo/article/details/170344705",
+      "reason": "结构演进与版本边界，可对照旧档迁移和最低可读版本的区别。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  },
+  {
+    "id": "GAME-80",
+    "file": "80-测试说通过为什么游戏还可能坏着.md",
+    "oldTitle": "末法纪元·游戏开发80：测试说通过，为什么游戏还可能坏着",
+    "title": "Godot 游戏开发·末法纪元 80·测试说通过，为什么游戏还可能坏着",
+    "beforeSha256": "07814988a246a6bd57a680aee2c82c7b689756b02f0ca3438a431ec73cecb179",
+    "afterSha256": "d285a0a721674a9cd678e89111003384b8907ce8a0cd07ebba2b71e93806fb85",
+    "newCodeBlocks": 0,
+    "reading": {
+      "id": "171822849",
+      "title": "Swift macOS 游戏开发实战｜空当接龙 17｜Swift 游戏测试，验证规则、交互与存档边界",
+      "url": "https://blog.csdn.net/fungleo/article/details/171822849",
+      "reason": "分层检查规则、交互和存档边界，继续判断测试通过的实际覆盖范围。"
+    },
+    "review": "开场、主题代码出处、历史版本、相关阅读、互动结尾与署名逐篇整理；未重新运行游戏"
+  }
+]

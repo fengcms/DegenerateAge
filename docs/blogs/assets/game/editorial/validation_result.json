@@ -1,5 +1,7 @@
 {
-  "date": "2026-11-10",
+  "date": "2026-12-10",
+  "executedAt": "2026-12-10T10:56:31.927934+08:00",
+  "historicalAuditDate": "2026-11-05",
   "passed": true,
   "errors": [],
   "scope": "本地文章/发布配置/配图静态检查；不代表线上发布或游戏测试通过",
@@ -9,20 +11,20 @@
   "imageCount": 240,
   "codeBlocks": {
     "text": 11,
-    "sh": 76,
+    "sh": 77,
     "yaml": 2,
     "ini": 1,
-    "gdscript": 95,
+    "gdscript": 101,
     "python": 5,
     "json": 2
   },
-  "seriesReferences": 443,
+  "seriesReferences": 433,
   "articles": [
     {
       "id": "GAME-01",
       "file": "01-为什么一个全栈开发者要做单机ARPG.md",
       "beforeChineseCharacters": 2323,
-      "afterChineseCharacters": 2323,
+      "afterChineseCharacters": 2364,
       "images": [
         {
           "path": "assets/game/GAME-01/封面.png",
@@ -46,13 +48,13 @@
       "codeBlocks": 1,
       "seriesReferences": 0,
       "ready": true,
-      "sha256": "b7217138e64506cf85566aeb99508c8bc06722156d27b43a7f7e5cd1efc9b267"
+      "sha256": "2bbecc5d6ebcd1962d3e347fa5c3519b6277e3d2e0ab7aef9768f5fc039b77b4"
     },
     {
       "id": "GAME-02",
       "file": "02-打宝成长和探索怎样变成验收标准.md",
       "beforeChineseCharacters": 2632,
-      "afterChineseCharacters": 2639,
+      "afterChineseCharacters": 2667,
       "images": [
         {
           "path": "assets/game/GAME-02/封面.png",
@@ -74,15 +76,15 @@
         }
       ],
       "codeBlocks": 2,
-      "seriesReferences": 2,
+      "seriesReferences": 1,
       "ready": true,
-      "sha256": "08182cbbdffc17c2aea76aa6e3aa9a2dfe9150cc2467bb44cc908870d4bec8c1"
+      "sha256": "c28fb6a7db131fccb9bd7c3b071a23e98c088e970cc50022b9306d0ba3a3f2da"
     },
     {
       "id": "GAME-03",
       "file": "03-首版到底不做什么.md",
       "beforeChineseCharacters": 2252,
-      "afterChineseCharacters": 2281,
+      "afterChineseCharacters": 2307,
       "images": [
         {
           "path": "assets/game/GAME-03/封面.png",
@@ -104,15 +106,15 @@
         }
       ],
       "codeBlocks": 1,
-      "seriesReferences": 4,
+      "seriesReferences": 3,
       "ready": true,
-      "sha256": "6d45ffdb35db3af3600f4b1324a6ba132e81c0401c5aba99e8e83d69fb51a176"
+      "sha256": "24383dc4fa0c2a58ea586a798a95a0c1179e2aa9245755e29f2d30f22040f91e"
     },
     {
       "id": "GAME-04",
       "file": "04-Godot选型与工程第一天.md",
       "beforeChineseCharacters": 2255,
-      "afterChineseCharacters": 2283,
+      "afterChineseCharacters": 2360,
       "images": [
         {
           "path": "assets/game/GAME-04/封面.png",
@@ -134,15 +136,15 @@
         }
       ],
       "codeBlocks": 3,
-      "seriesReferences": 3,
+      "seriesReferences": 2,
       "ready": true,
-      "sha256": "e4c9d8a96ed335570182488031f2d9b8ebaadb61ef2898795c3ede5fe79ee4ad"
+      "sha256": "63030f95477bb8f15cea9956220f474d1f7af18555ab15c4124f5d8179cae538"
     },
     {
       "id": "GAME-05",
       "file": "05-从最小闭环到M10里程碑怎样演变.md",
       "beforeChineseCharacters": 2384,
-      "afterChineseCharacters": 2412,
+      "afterChineseCharacters": 2472,
       "images": [
         {
           "path": "assets/game/GAME-05/封面.png",
@@ -164,15 +166,15 @@
         }
       ],
       "codeBlocks": 2,
-      "seriesReferences": 4,
+      "seriesReferences": 3,
       "ready": true,
-      "sha256": "7a85cf3c583ce5bddfcd251ec3f749af3c6d29643d14662cb4e4ea76a25009c5"
+      "sha256": "130caed3e04c404c5fd558be332bf261e4be624e3d23584ef768e2baff91e4b5"
     },
     {
       "id": "GAME-06",
       "file": "06-与AI协作需求为什么要写成契约.md",
       "beforeChineseCharacters": 2259,
-      "afterChineseCharacters": 2288,
+      "afterChineseCharacters": 2351,
       "images": [
         {
           "path": "assets/game/GAME-06/封面.png",
@@ -196,13 +198,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "4edaae4ce271437e76bcffb2c5710e40c235da0c0271d42b7e6e82fc84a6d79a"
+      "sha256": "2a68df71db00b9ad5636142079fb221cf37244b0091f0cf6119143aeaadafaf5"
     },
     {
       "id": "GAME-07",
       "file": "07-一份产品需求怎样拆成开发任务.md",
       "beforeChineseCharacters": 2295,
-      "afterChineseCharacters": 2326,
+      "afterChineseCharacters": 2362,
       "images": [
         {
           "path": "assets/game/GAME-07/封面.png",
@@ -224,15 +226,15 @@
         }
       ],
       "codeBlocks": 1,
-      "seriesReferences": 4,
+      "seriesReferences": 3,
       "ready": true,
-      "sha256": "790afcf7cb007fd73e8565a604fe0e6d0b109a146276606dfa5a9cbc6b837a77"
+      "sha256": "4346b46eb3c79242255cf2965c0f17490660c245f2b1d739b38dcdfef6d2d930"
     },
     {
       "id": "GAME-08",
       "file": "08-什么时候该停下来做完整度审查.md",
       "beforeChineseCharacters": 2381,
-      "afterChineseCharacters": 2417,
+      "afterChineseCharacters": 2486,
       "images": [
         {
           "path": "assets/game/GAME-08/封面.png",
@@ -256,13 +258,13 @@
       "codeBlocks": 1,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "e983052d49edc4c1d90cf345b90c58e1d74ab82f3cdc7a7c538d4cee0718bed0"
+      "sha256": "4cce4b945c358ea98a609f851e6cb2b7340b14a7b111e7d62389eaa1d2a988b3"
     },
     {
       "id": "GAME-09",
       "file": "09-从网页状态走向游戏状态.md",
       "beforeChineseCharacters": 2267,
-      "afterChineseCharacters": 2297,
+      "afterChineseCharacters": 2511,
       "images": [
         {
           "path": "assets/game/GAME-09/封面.png",
@@ -283,16 +285,16 @@
           "sha256": "3dbeeeec8b5ff8cf82d8443705a46615cd9853f820b897f43a1b477bc18b30d8"
         }
       ],
-      "codeBlocks": 2,
+      "codeBlocks": 3,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "dd4f0a9aac130bc62bfe5dd852095b189d841b4fbe7078f2a127b112ec88c176"
+      "sha256": "9258ac23b35c3a389b04d577a7918f827f8f3ad5d18c2ac0c3b5642146f07876"
     },
     {
       "id": "GAME-10",
       "file": "10-模板实例和显示数据为什么分开.md",
       "beforeChineseCharacters": 2229,
-      "afterChineseCharacters": 2262,
+      "afterChineseCharacters": 2460,
       "images": [
         {
           "path": "assets/game/GAME-10/封面.png",
@@ -313,16 +315,16 @@
           "sha256": "86378cfff267b4c8bd34e537b45717d93ebb24c6d22afd59c673219269ca9f20"
         }
       ],
-      "codeBlocks": 2,
-      "seriesReferences": 3,
+      "codeBlocks": 3,
+      "seriesReferences": 2,
       "ready": true,
-      "sha256": "79debac2b7c9ba460ab6a08af43c13b8316143a38bfeb346999436b30ee90360"
+      "sha256": "86837354b4e6e5c49bb59faa119967147d2179f6c77519a93c1d5157c2d0eb65"
     },
     {
       "id": "GAME-11",
       "file": "11-JSON越来越多怎样防止配错.md",
       "beforeChineseCharacters": 2343,
-      "afterChineseCharacters": 2375,
+      "afterChineseCharacters": 2432,
       "images": [
         {
           "path": "assets/game/GAME-11/封面.png",
@@ -346,13 +348,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "b78ddc362afdc140fbe2457ba38e08b912c565ddaef1f5eddcfd77b15b9d3d00"
+      "sha256": "0f4738c851ba0a8604fa80745548d703efbc24d0ea840ec0ce53ac55271be77f"
     },
     {
       "id": "GAME-12",
       "file": "12-地图从总表拆成一图一目录.md",
       "beforeChineseCharacters": 2273,
-      "afterChineseCharacters": 2305,
+      "afterChineseCharacters": 2359,
       "images": [
         {
           "path": "assets/game/GAME-12/封面.png",
@@ -376,13 +378,13 @@
       "codeBlocks": 4,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "39ec905c3bccb4a11f520e2e7cccab60f214422efbde0e88779241b5bed4d08a"
+      "sha256": "e81dd6f855984651a4696b900908acf68666a119810b2d02474caa95776129b1"
     },
     {
       "id": "GAME-13",
       "file": "13-怪物按章组织能力不按身份分支.md",
       "beforeChineseCharacters": 2232,
-      "afterChineseCharacters": 2268,
+      "afterChineseCharacters": 2303,
       "images": [
         {
           "path": "assets/game/GAME-13/封面.png",
@@ -404,15 +406,15 @@
         }
       ],
       "codeBlocks": 2,
-      "seriesReferences": 4,
+      "seriesReferences": 3,
       "ready": true,
-      "sha256": "1b59d0da86e79c5244ea54754e8ce087fdb082d5a978e61b1fcc5ebf85b44654"
+      "sha256": "cf9c9657e220e819291e9a15d9243d3326bbfb931cc89aed0befcf8ce07dffad"
     },
     {
       "id": "GAME-14",
       "file": "14-为游戏做地图编辑器值不值.md",
       "beforeChineseCharacters": 2309,
-      "afterChineseCharacters": 2339,
+      "afterChineseCharacters": 2524,
       "images": [
         {
           "path": "assets/game/GAME-14/封面.png",
@@ -433,16 +435,16 @@
           "sha256": "5ac6a8fee91b1307edfb7df2d099053e5c45abf4fdf0a96077b62da9de22351f"
         }
       ],
-      "codeBlocks": 1,
+      "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "349f927a8c1d4069068528a8b94162dbd1991ebd71f5408d4ef0d1efde85e846"
+      "sha256": "97df8f72d6f676b1b8b08118da4a602b27f5468f19a7888c039f6892a07dad25"
     },
     {
       "id": "GAME-15",
       "file": "15-地图编辑器离UGC平台有多远.md",
       "beforeChineseCharacters": 2316,
-      "afterChineseCharacters": 2360,
+      "afterChineseCharacters": 2425,
       "images": [
         {
           "path": "assets/game/GAME-15/封面.png",
@@ -464,15 +466,15 @@
         }
       ],
       "codeBlocks": 2,
-      "seriesReferences": 5,
+      "seriesReferences": 4,
       "ready": true,
-      "sha256": "29264156774b4c04cae68ca2d9b2fb9b2fb1d0172f4addc63bb3ddd69b1edae8"
+      "sha256": "28ccf7c78d377345cb5a0a84734ce70dc34be4c2dd1a91b5e2f9032081669502"
     },
     {
       "id": "GAME-16",
       "file": "16-文件都在游戏为什么启动不了.md",
       "beforeChineseCharacters": 2393,
-      "afterChineseCharacters": 2424,
+      "afterChineseCharacters": 2680,
       "images": [
         {
           "path": "assets/game/GAME-16/封面.png",
@@ -493,16 +495,16 @@
           "sha256": "0d14bb0fd0734cc66357659320d5f2e76ba9d3288edb1adfe13082b2a7627d5a"
         }
       ],
-      "codeBlocks": 2,
+      "codeBlocks": 3,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "f4c2da9a0d20d7b6ef8904fbaa7b61c6ef5b55c691af278e4de4767faecf3dc6"
+      "sha256": "2bffb1e2747f99eca710f94c8cdd89fbfd782ea260b511d745ef50ee39d0a362"
     },
     {
       "id": "GAME-17",
       "file": "17-斜着看的世界坐标不能跟着乱.md",
       "beforeChineseCharacters": 2249,
-      "afterChineseCharacters": 2279,
+      "afterChineseCharacters": 2405,
       "images": [
         {
           "path": "assets/game/GAME-17/封面.png",
@@ -526,13 +528,13 @@
       "codeBlocks": 4,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "b0fe04308de7acf726906a18c1172a8a6bbb52f41a6b7f904962d20f78d96a9c"
+      "sha256": "17c07a7fbe9a4f0576b6856e862a3f9e89a5e1a9380a0a94f049d633ff8a1f5a"
     },
     {
       "id": "GAME-18",
       "file": "18-键盘鼠标和自动移动谁说了算.md",
       "beforeChineseCharacters": 2220,
-      "afterChineseCharacters": 2236,
+      "afterChineseCharacters": 2305,
       "images": [
         {
           "path": "assets/game/GAME-18/封面.png",
@@ -556,13 +558,13 @@
       "codeBlocks": 2,
       "seriesReferences": 3,
       "ready": true,
-      "sha256": "252814d26a4ee994fea985bb40c3c14a684b397edfdca82b3a934a74f15c07b4"
+      "sha256": "e203e7c5cdc9b61d0f8776db6266315612e3d32438ee9199778ed0fed9a11dd4"
     },
     {
       "id": "GAME-19",
       "file": "19-看着能过的墙角为什么走不过去.md",
       "beforeChineseCharacters": 2214,
-      "afterChineseCharacters": 2243,
+      "afterChineseCharacters": 2320,
       "images": [
         {
           "path": "assets/game/GAME-19/封面.png",
@@ -586,13 +588,13 @@
       "codeBlocks": 2,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "39b9160cd3b4c0c4286eb812447445da8630fae112e9a28e9540090ca913f7da"
+      "sha256": "6d5581298863f21bd6c547d1a0241a17e4c213548c65a103d7a20042b3031ddb"
     },
     {
       "id": "GAME-20",
       "file": "20-门打开后哪些缓存应该作废.md",
       "beforeChineseCharacters": 2212,
-      "afterChineseCharacters": 2226,
+      "afterChineseCharacters": 2318,
       "images": [
         {
           "path": "assets/game/GAME-20/封面.png",
@@ -616,13 +618,13 @@
       "codeBlocks": 3,
       "seriesReferences": 3,
       "ready": true,
-      "sha256": "70559951d74282644047098c71e63e95d387602a47b768af10137121620a78cd"
+      "sha256": "a2dca92f141a4e630eef73df94b31656e7f9ebc9c80c55fcfb8dcd4c9dac4641"
     },
     {
       "id": "GAME-21",
       "file": "21-六百多个候选点需要逐个寻路吗.md",
       "beforeChineseCharacters": 2231,
-      "afterChineseCharacters": 2258,
+      "afterChineseCharacters": 2335,
       "images": [
         {
           "path": "assets/game/GAME-21/封面.png",
@@ -646,13 +648,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "dd6b3ca4d063f1b26ecfb07603925426c391e47b8947dcac83ff656cd0bc6a68"
+      "sha256": "83a892a8c6a1e10c4cc7fdf611b8bdf69bc1f7ab93ed77414ec475ef09887c53"
     },
     {
       "id": "GAME-22",
       "file": "22-自动战斗不是循环按攻击.md",
       "beforeChineseCharacters": 2250,
-      "afterChineseCharacters": 2273,
+      "afterChineseCharacters": 2350,
       "images": [
         {
           "path": "assets/game/GAME-22/封面.png",
@@ -676,13 +678,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "5e89680d7a6b39baa46d741a2abbf521108818fffc8714e82d7c6294a5c22769"
+      "sha256": "bce8caef94e6be454077f01c577eb416071004559b488c8087e7a81611543193"
     },
     {
       "id": "GAME-23",
       "file": "23-自动找怪为什么要记住巡游进度.md",
       "beforeChineseCharacters": 2226,
-      "afterChineseCharacters": 2262,
+      "afterChineseCharacters": 2347,
       "images": [
         {
           "path": "assets/game/GAME-23/封面.png",
@@ -706,13 +708,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "2b0b848f2b5d707acee34b0e8a4e83cfb1a9f155c168b3feb2594a9b2792f0b4"
+      "sha256": "dcd2757a1092878a05cff272915a52ca743d91f7c9a48298929d3f65224a94dc"
     },
     {
       "id": "GAME-24",
       "file": "24-Boss打到一半为什么换目标.md",
       "beforeChineseCharacters": 2212,
-      "afterChineseCharacters": 2239,
+      "afterChineseCharacters": 2316,
       "images": [
         {
           "path": "assets/game/GAME-24/封面.png",
@@ -736,13 +738,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "9127fd1af4273cffa7fb75b65a1ed4171729f0915e212841d6c098f8678915a0"
+      "sha256": "f97cee5a6d1804d2bb496815329f1fa3e07813f62b8f83a876c8d22b3615b88c"
     },
     {
       "id": "GAME-25",
       "file": "25-地图变大刷新怪物不能跟着变贵.md",
       "beforeChineseCharacters": 2223,
-      "afterChineseCharacters": 2265,
+      "afterChineseCharacters": 2350,
       "images": [
         {
           "path": "assets/game/GAME-25/封面.png",
@@ -766,13 +768,13 @@
       "codeBlocks": 2,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "d8a54786e2170305a81e2744460f19bee2bb9a48edcc7aa2dfc95600dd53eb17"
+      "sha256": "0cd1c1d0324874789f035daae9ca7d125a395c2bca19d53bbc05701e0a647e6d"
     },
     {
       "id": "GAME-26",
       "file": "26-免费步行与付费车夫怎样各有价值.md",
       "beforeChineseCharacters": 2241,
-      "afterChineseCharacters": 2300,
+      "afterChineseCharacters": 2416,
       "images": [
         {
           "path": "assets/game/GAME-26/封面.png",
@@ -796,13 +798,13 @@
       "codeBlocks": 3,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "1aae6b7b02af9ab7c43f49666747ee18d49fa639d0d7266a9b04ae45cabe2836"
+      "sha256": "53cf1a776c80941082dc34bbf6fdfff6c2d4d3349c67599e77514779c79e0924"
     },
     {
       "id": "GAME-27",
       "file": "27-小地图显示整张图还是附近道路.md",
       "beforeChineseCharacters": 2254,
-      "afterChineseCharacters": 2290,
+      "afterChineseCharacters": 2375,
       "images": [
         {
           "path": "assets/game/GAME-27/封面.png",
@@ -826,13 +828,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "059a51344e545d8d513abb4451b6cfcc6744016d039422e68bcf3791f710f2d5"
+      "sha256": "356a67922c84f27d44b17e0fbbf2c1fd9310df9e7c4e779bf273f7b508b53f84"
     },
     {
       "id": "GAME-28",
       "file": "28-迷雾任务标记和路线怎样共用世界.md",
       "beforeChineseCharacters": 2257,
-      "afterChineseCharacters": 2325,
+      "afterChineseCharacters": 2429,
       "images": [
         {
           "path": "assets/game/GAME-28/封面.png",
@@ -856,13 +858,13 @@
       "codeBlocks": 2,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "743e9c9bc3d023d4d28b014252c15ff9e0fde8e73a6be45acbe8c246c29ce9dd"
+      "sha256": "69e660be45cb233677e418a81341cc262ccfb3752ffa4d4641f42cf77c1aec1d"
     },
     {
       "id": "GAME-29",
       "file": "29-一次攻击在哪一步算伤害.md",
       "beforeChineseCharacters": 2392,
-      "afterChineseCharacters": 2423,
+      "afterChineseCharacters": 2493,
       "images": [
         {
           "path": "assets/game/GAME-29/封面.png",
@@ -886,13 +888,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "89bacb521a9708d1507bb8d42ce359b56417816864474bd6476c54c2c2d0d91c"
+      "sha256": "3c3cdc41616f1ae6773c4ac231c8c9bfa7eb3708c8263d827964a7de35510211"
     },
     {
       "id": "GAME-30",
       "file": "30-伤害公式为什么要能更换随机源.md",
       "beforeChineseCharacters": 2250,
-      "afterChineseCharacters": 2279,
+      "afterChineseCharacters": 2343,
       "images": [
         {
           "path": "assets/game/GAME-30/封面.png",
@@ -914,15 +916,15 @@
         }
       ],
       "codeBlocks": 3,
-      "seriesReferences": 4,
+      "seriesReferences": 3,
       "ready": true,
-      "sha256": "11c0c6ee989e631a3cf37d425df6db78085762f4bca4fd20784b97ec9b69b1e1"
+      "sha256": "b40bf95391a5d92bb15fee5cc59f8ded626aa44031e5556334a8e0e04bff8910"
     },
     {
       "id": "GAME-31",
       "file": "31-怪物状态机还要管理死亡以后.md",
       "beforeChineseCharacters": 2238,
-      "afterChineseCharacters": 2295,
+      "afterChineseCharacters": 2388,
       "images": [
         {
           "path": "assets/game/GAME-31/封面.png",
@@ -946,13 +948,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "7ea70f083abb4203145753583cfb3e2e195c02baaebddcff1ec1a94f1363e587"
+      "sha256": "fdec9d19afe57f19d07cb954c406b7cb89d9508307f6b4ed54d6d2c13b8d888a"
     },
     {
       "id": "GAME-32",
       "file": "32-Boss没有接战为什么已经放技能.md",
       "beforeChineseCharacters": 2222,
-      "afterChineseCharacters": 2263,
+      "afterChineseCharacters": 2348,
       "images": [
         {
           "path": "assets/game/GAME-32/封面.png",
@@ -976,13 +978,13 @@
       "codeBlocks": 2,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "0eec095a73aa12a522a2778d5328327e4c14ada7aeca080f7981e23debb7bcbf"
+      "sha256": "f8ca78b15b76d53b9d11156341b5ba0ef8cbba88fc5550c82acecab04d5a0629"
     },
     {
       "id": "GAME-33",
       "file": "33-技能不只是几个伤害系数.md",
       "beforeChineseCharacters": 2257,
-      "afterChineseCharacters": 2295,
+      "afterChineseCharacters": 2380,
       "images": [
         {
           "path": "assets/game/GAME-33/封面.png",
@@ -1006,13 +1008,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "6a3a98bdd68199e9b3470c402b473241190bafd6fc05f981595ba4b983ae40e7"
+      "sha256": "553ed29a832e7571c7838e406a7fb030766294ebb32ad180338e57c595bf9a09"
     },
     {
       "id": "GAME-34",
       "file": "34-从武士扩到法师哪里容易写死.md",
       "beforeChineseCharacters": 2222,
-      "afterChineseCharacters": 2286,
+      "afterChineseCharacters": 2379,
       "images": [
         {
           "path": "assets/game/GAME-34/封面.png",
@@ -1036,13 +1038,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "ee7c9178e5e1d1eaf09a4dac51b9b2632c00d1870e255354fd813d1defe8472d"
+      "sha256": "303974c55c8f74b15108a8544dd3697f195a5979f02988eaf447d26a30dc0765"
     },
     {
       "id": "GAME-35",
       "file": "35-被围住以后法师为什么不群攻.md",
       "beforeChineseCharacters": 2223,
-      "afterChineseCharacters": 2272,
+      "afterChineseCharacters": 2365,
       "images": [
         {
           "path": "assets/game/GAME-35/封面.png",
@@ -1066,13 +1068,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "c668493497fa47e8f58ecede719d35ca645aed00fd40f5d1b5919b15963ed7a4"
+      "sha256": "de1f64f15da59dee8febf51b18a4823a0868de8c2ef277c9a431bd2e7373e5fa"
     },
     {
       "id": "GAME-36",
       "file": "36-自动喝药和魔法盾怎样形成资源玩法.md",
       "beforeChineseCharacters": 2238,
-      "afterChineseCharacters": 2289,
+      "afterChineseCharacters": 2397,
       "images": [
         {
           "path": "assets/game/GAME-36/封面.png",
@@ -1096,13 +1098,13 @@
       "codeBlocks": 3,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "e5b997f8d5359880289065479a2295d270962f524e46864133f522d7a88df9fa"
+      "sha256": "7b3a7d2b85c485556e6b8260f475403cf6701014071f6dfc6e71fb96102948ed"
     },
     {
       "id": "GAME-37",
       "file": "37-技能升阶怎样留下成长空间.md",
       "beforeChineseCharacters": 2222,
-      "afterChineseCharacters": 2281,
+      "afterChineseCharacters": 2374,
       "images": [
         {
           "path": "assets/game/GAME-37/封面.png",
@@ -1126,13 +1128,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "eb7328e7d11127044d0e166e81f83d71dfa13b545a215dbfa69c571a8d3a6539"
+      "sha256": "297670090a9a63747df179927596a6d1cf3e690af183c7d76a070645da35fc90"
     },
     {
       "id": "GAME-38",
       "file": "38-等级高了为什么打怪没慢多少.md",
       "beforeChineseCharacters": 2235,
-      "afterChineseCharacters": 2289,
+      "afterChineseCharacters": 2359,
       "images": [
         {
           "path": "assets/game/GAME-38/封面.png",
@@ -1156,13 +1158,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "14c6df402a34971ce9ba6bcdbf19e67eae1a0cb61a529064bb01186f483e7784"
+      "sha256": "5b4d80cfb8fece2b12112f2d7819cc80791253d3c986a63cf64b5d11162f078b"
     },
     {
       "id": "GAME-39",
       "file": "39-装备跨级二十级缓冲怎样设计.md",
       "beforeChineseCharacters": 2208,
-      "afterChineseCharacters": 2277,
+      "afterChineseCharacters": 2368,
       "images": [
         {
           "path": "assets/game/GAME-39/封面.png",
@@ -1184,15 +1186,15 @@
         }
       ],
       "codeBlocks": 3,
-      "seriesReferences": 8,
+      "seriesReferences": 7,
       "ready": true,
-      "sha256": "dea8794a8a42f1b3bfc3b5446d3f2906a91b11c88dc6e7b660815b6fa0f09956"
+      "sha256": "8a7b94f3cb7498b75ce8aa8274dbfe3437ebcad79b5f390e78b21f57eeb08a8b"
     },
     {
       "id": "GAME-40",
       "file": "40-地上的攻击范围为什么必须是椭圆.md",
       "beforeChineseCharacters": 2221,
-      "afterChineseCharacters": 2255,
+      "afterChineseCharacters": 2362,
       "images": [
         {
           "path": "assets/game/GAME-40/封面.png",
@@ -1216,13 +1218,13 @@
       "codeBlocks": 4,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "5d897d07db45ea46ab9c76124cf0178de4c2e1bb3154a76aa36f6bae489924db"
+      "sha256": "72ef2a1da4bb4d20c2ce768c02acedf19aa1a50ab69f214425d6ce3b892be5e3"
     },
     {
       "id": "GAME-41",
       "file": "41-等级品质星级分别解决什么.md",
       "beforeChineseCharacters": 2212,
-      "afterChineseCharacters": 2260,
+      "afterChineseCharacters": 2361,
       "images": [
         {
           "path": "assets/game/GAME-41/封面.png",
@@ -1246,13 +1248,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "cafb19b591a07c9aabab502018ac7049f5ef14aefce994a02c166f0095b03860"
+      "sha256": "06c5b8704c5a5129b50be3a5f00cdf1e4f232922fcf12963652954b334494744"
     },
     {
       "id": "GAME-42",
       "file": "42-装备为什么需要稳定实例ID.md",
       "beforeChineseCharacters": 2215,
-      "afterChineseCharacters": 2263,
+      "afterChineseCharacters": 2374,
       "images": [
         {
           "path": "assets/game/GAME-42/封面.png",
@@ -1276,13 +1278,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "df4ea8e973d92c613282f9d1131567c8e8761dc9404e5632fe5ff87e11cf3c9b"
+      "sha256": "973d230286e907b328fdfdb629f16dd62b5ea4c878ff183f8e6c16310055e9b7"
     },
     {
       "id": "GAME-43",
       "file": "43-左右两个槽怎样判断新装备更强.md",
       "beforeChineseCharacters": 2235,
-      "afterChineseCharacters": 2264,
+      "afterChineseCharacters": 2367,
       "images": [
         {
           "path": "assets/game/GAME-43/封面.png",
@@ -1306,13 +1308,13 @@
       "codeBlocks": 3,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "73830c54a379235cb6d573bc101a2c9ed13d25a1327ebae5656c5b7bb47e8092"
+      "sha256": "885b9fdb20f58b4e9fc8e6eff9199852ff5f5ee45e612ab7c050bb18fcb71083"
     },
     {
       "id": "GAME-44",
       "file": "44-十级一套装备简化了什么.md",
       "beforeChineseCharacters": 2238,
-      "afterChineseCharacters": 2278,
+      "afterChineseCharacters": 2366,
       "images": [
         {
           "path": "assets/game/GAME-44/封面.png",
@@ -1336,13 +1338,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "ba5d432d7e82dac20fdd621fa8b0856f02c3078f3ad2c58974d3a49667cd8018"
+      "sha256": "7a99964d7ce930898e7c33fdbfafe723ae38436611cce0e5c0936920e290ee37"
     },
     {
       "id": "GAME-45",
       "file": "45-升星与套装怎样互相放大.md",
       "beforeChineseCharacters": 2224,
-      "afterChineseCharacters": 2253,
+      "afterChineseCharacters": 2379,
       "images": [
         {
           "path": "assets/game/GAME-45/封面.png",
@@ -1366,13 +1368,13 @@
       "codeBlocks": 4,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "c86c8d331b762df3e84deaa980aca85534a044afc30f9fb62db94e2fe77525e1"
+      "sha256": "d85a750e7d036cb231560b8a4aa0fc6bd17797d48f05b4e4d79811393c587872"
     },
     {
       "id": "GAME-46",
       "file": "46-保星升级怎样保住玩家的投入.md",
       "beforeChineseCharacters": 2231,
-      "afterChineseCharacters": 2279,
+      "afterChineseCharacters": 2375,
       "images": [
         {
           "path": "assets/game/GAME-46/封面.png",
@@ -1396,13 +1398,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "1af55f5b9b0052cf84e8b909338076e54dfebc18d96d8f07e84d12880f5d5fba"
+      "sha256": "f7fa401c9c7ff294b8cbda8a9f5655e15602ea183fe0a1b722ba5f599caefec4"
     },
     {
       "id": "GAME-47",
       "file": "47-战斗不停材料预选为什么老被清空.md",
       "beforeChineseCharacters": 2241,
-      "afterChineseCharacters": 2266,
+      "afterChineseCharacters": 2346,
       "images": [
         {
           "path": "assets/game/GAME-47/封面.png",
@@ -1426,13 +1428,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "438ad936a9bdffa70f2cb6d5d56f842299b08633df353702d4880536bf48458e"
+      "sha256": "1ea3f4c355ca56efabfc1041078e8f8a33eadfeb464501029398afd9e702a139"
     },
     {
       "id": "GAME-48",
       "file": "48-怎样锁定同一笔交易.md",
       "beforeChineseCharacters": 2244,
-      "afterChineseCharacters": 2281,
+      "afterChineseCharacters": 2369,
       "images": [
         {
           "path": "assets/game/GAME-48/封面.png",
@@ -1456,13 +1458,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "96ffc322363cd71a6b20acc32ed3fe1a3d56ab38855786ce9427b02719dddbcf"
+      "sha256": "fddacc66cf7e11b6c68f9d9a62b1a155fadeede8be310115c4be5439eb0f6466"
     },
     {
       "id": "GAME-49",
       "file": "49-四件合一随机应该落在哪里.md",
       "beforeChineseCharacters": 2221,
-      "afterChineseCharacters": 2272,
+      "afterChineseCharacters": 2368,
       "images": [
         {
           "path": "assets/game/GAME-49/封面.png",
@@ -1486,13 +1488,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "48b2c4aa327dd54a12162849b2605578882abe3218a034828c9f4284970ab73f"
+      "sha256": "0aba97813807bbef15ba917ba6bc90b15aa5d4cf5cb99203a3ee733c9e9dc2c2"
     },
     {
       "id": "GAME-50",
       "file": "50-批量合成不能循环调用单次合成.md",
       "beforeChineseCharacters": 2242,
-      "afterChineseCharacters": 2279,
+      "afterChineseCharacters": 2390,
       "images": [
         {
           "path": "assets/game/GAME-50/封面.png",
@@ -1516,13 +1518,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "fda0ee625d46265ac78357931e9b8f1c3086e09f1784173cf97c0962cfd5485a"
+      "sha256": "740af5f9a698a298d6af34541e6ceeb309c1ee2e9b3a1d7153cb92f6c6d30efc"
     },
     {
       "id": "GAME-51",
       "file": "51-锁词条以后重铸规则怎样变.md",
       "beforeChineseCharacters": 2217,
-      "afterChineseCharacters": 2267,
+      "afterChineseCharacters": 2386,
       "images": [
         {
           "path": "assets/game/GAME-51/封面.png",
@@ -1546,13 +1548,13 @@
       "codeBlocks": 3,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "055de3dcdfad824eb306228dd8620ff6375097fcc05b15b6c5e942093c5d3e84"
+      "sha256": "9af4316b716e9178c3b997cacd94f17768b944bf5288ebfaafb137f2961c106f"
     },
     {
       "id": "GAME-52",
       "file": "52-第五词条怎样接进老装备.md",
       "beforeChineseCharacters": 2368,
-      "afterChineseCharacters": 2401,
+      "afterChineseCharacters": 2512,
       "images": [
         {
           "path": "assets/game/GAME-52/封面.png",
@@ -1576,13 +1578,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "3aac28f8ba96b70f442f31749f1af953ff24ddc307676005e4c5984b22f41a01"
+      "sha256": "17c75bdd32f9b5ab5c285bb17e465efa81700163ddfda6b472d50273861c0f36"
     },
     {
       "id": "GAME-53",
       "file": "53-掉落动画没飞完奖励归谁.md",
       "beforeChineseCharacters": 2254,
-      "afterChineseCharacters": 2269,
+      "afterChineseCharacters": 2341,
       "images": [
         {
           "path": "assets/game/GAME-53/封面.png",
@@ -1606,13 +1608,13 @@
       "codeBlocks": 2,
       "seriesReferences": 3,
       "ready": true,
-      "sha256": "2a410efd54b1ce48c8e1a0b8fcfaf3962697b7839c88712044c330423f73b7f9"
+      "sha256": "9423e07c74fcbfa5b864d8a983348e8f1dd0622137ec9456ae31e713098791e5"
     },
     {
       "id": "GAME-54",
       "file": "54-Boss死了换张图墓碑为什么没了.md",
       "beforeChineseCharacters": 2238,
-      "afterChineseCharacters": 2261,
+      "afterChineseCharacters": 2341,
       "images": [
         {
           "path": "assets/game/GAME-54/封面.png",
@@ -1636,13 +1638,13 @@
       "codeBlocks": 2,
       "seriesReferences": 4,
       "ready": true,
-      "sha256": "cbfa34b5a40d426c9458678a671f65d0ab4933c6b3ecc1b8135e84185b3604ab"
+      "sha256": "00239d755abc7be0f18db3c32633f7b9c3151c35caec6f9fe029747b13bffb39"
     },
     {
       "id": "GAME-55",
       "file": "55-满背包不是异常情况.md",
       "beforeChineseCharacters": 2245,
-      "afterChineseCharacters": 2276,
+      "afterChineseCharacters": 2364,
       "images": [
         {
           "path": "assets/game/GAME-55/封面.png",
@@ -1666,13 +1668,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "88469a4b5bc2d7b21651fdac20257e85eb773300db26fff7090d5a3dea657a6e"
+      "sha256": "05d37c19f85212cae9a492f3b3d18cc7dc3220ab5f6045df4e7306d625d89d44"
     },
     {
       "id": "GAME-56",
       "file": "56-自动出售为什么只能接在拾取入口.md",
       "beforeChineseCharacters": 2239,
-      "afterChineseCharacters": 2280,
+      "afterChineseCharacters": 2376,
       "images": [
         {
           "path": "assets/game/GAME-56/封面.png",
@@ -1696,13 +1698,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "56ad5c0ef3e8716c9db46429c9c2307761faa9aee67bbd1b9324c225029629cf"
+      "sha256": "97ac480f07105c615bfb14d635ecb860453cb39755002fb8813c9a733b70678d"
     },
     {
       "id": "GAME-57",
       "file": "57-预设和本次勾选不能是一份状态.md",
       "beforeChineseCharacters": 2241,
-      "afterChineseCharacters": 2280,
+      "afterChineseCharacters": 2391,
       "images": [
         {
           "path": "assets/game/GAME-57/封面.png",
@@ -1726,13 +1728,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "de3a0c1b57b944fc25794aa420bd64bddaba196cdc76f7a85472ae2bc6ad1e06"
+      "sha256": "a7c995d21c1a210803baa163b247926a8bf513c87d566f40bd1f3a8bc7211c81"
     },
     {
       "id": "GAME-58",
       "file": "58-金币封顶卖出去的物品怎么办.md",
       "beforeChineseCharacters": 2203,
-      "afterChineseCharacters": 2238,
+      "afterChineseCharacters": 2349,
       "images": [
         {
           "path": "assets/game/GAME-58/封面.png",
@@ -1756,13 +1758,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "2389703b432f4f650361ce52cf3050c90bf33d92d158a698400eaed873bf6451"
+      "sha256": "7d00c009403127a148515f8771c7e1c9351a44ace7613607280a7285794de474"
     },
     {
       "id": "GAME-59",
       "file": "59-背包容量也是一个经济参数.md",
       "beforeChineseCharacters": 2254,
-      "afterChineseCharacters": 2292,
+      "afterChineseCharacters": 2403,
       "images": [
         {
           "path": "assets/game/GAME-59/封面.png",
@@ -1786,13 +1788,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "c771aaabc0e70408dcc772f6217a595629649056317b3de7184c6be48773f4c2"
+      "sha256": "f3092bfad998d4db56fd7f3bcfe8473f80bfb5226a59c743a83f3dea929cda49"
     },
     {
       "id": "GAME-60",
       "file": "60-打金刷装单王挑战为何分地图.md",
       "beforeChineseCharacters": 2352,
-      "afterChineseCharacters": 2376,
+      "afterChineseCharacters": 2464,
       "images": [
         {
           "path": "assets/game/GAME-60/封面.png",
@@ -1816,13 +1818,13 @@
       "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "e0481e10a6cbf4d853d47bc671aca5f4fb69b1943f01b6277afd3fb6080d4c36"
+      "sha256": "826233d7edc7f9d0e7c59001c62cd2fb9170f87e124ed6eae3657859cf02e7e0"
     },
     {
       "id": "GAME-61",
       "file": "61-毕业材料越积越多怎么设计消耗出口.md",
       "beforeChineseCharacters": 2265,
-      "afterChineseCharacters": 2307,
+      "afterChineseCharacters": 2426,
       "images": [
         {
           "path": "assets/game/GAME-61/封面.png",
@@ -1846,13 +1848,13 @@
       "codeBlocks": 3,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "a6e011da713f00d382b68bbd5de2c261b0be4178571e6a621b0d1575dab581a4"
+      "sha256": "a932f4acd4489ae82e0d40df36d7e61cd32fef511d6e11fd4a68bec1c14ac2ef"
     },
     {
       "id": "GAME-62",
       "file": "62-随身商店和铁匠怎样复用NPC服务.md",
       "beforeChineseCharacters": 2303,
-      "afterChineseCharacters": 2367,
+      "afterChineseCharacters": 2494,
       "images": [
         {
           "path": "assets/game/GAME-62/封面.png",
@@ -1876,13 +1878,13 @@
       "codeBlocks": 3,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "9827923235263a9c98f2ee197cafd0b1e12383e94f1027d6a568b008c660c96e"
+      "sha256": "79d8c4a94299794a30ec461db6319c1f025769096c502e10c4fd67101b85a645"
     },
     {
       "id": "GAME-63",
       "file": "63-任务系统先画状态再填剧情.md",
       "beforeChineseCharacters": 2320,
-      "afterChineseCharacters": 2366,
+      "afterChineseCharacters": 2485,
       "images": [
         {
           "path": "assets/game/GAME-63/封面.png",
@@ -1906,13 +1908,13 @@
       "codeBlocks": 3,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "000e3e39be134e083fdb7e3e5e329d340de3468046a835c22ce6cee23e7f3956"
+      "sha256": "009d9ae369041d666441929f59aaf1bd6527fe1197f752aa5bbc0e121f1aab04"
     },
     {
       "id": "GAME-64",
       "file": "64-六章内容怎样避免任务和地图脱节.md",
       "beforeChineseCharacters": 2474,
-      "afterChineseCharacters": 2517,
+      "afterChineseCharacters": 2613,
       "images": [
         {
           "path": "assets/game/GAME-64/封面.png",
@@ -1936,13 +1938,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "2fa80b19212154747b7b9a95ef364910df48e1689e9fb88556d95b52be2a9e61"
+      "sha256": "8e2a881d8a01d9dc889d9cc7383cc663cef0db2b273a1f1a33b1229e42ca5cc1"
     },
     {
       "id": "GAME-65",
       "file": "65-打开面板挂机该不该停.md",
       "beforeChineseCharacters": 2239,
-      "afterChineseCharacters": 2274,
+      "afterChineseCharacters": 2385,
       "images": [
         {
           "path": "assets/game/GAME-65/封面.png",
@@ -1966,13 +1968,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "748ac24036b2a35d94dacb8b2a263c29d2f0569af21bde98e430b5dbfa33f454"
+      "sha256": "deaa6e7395cd507fb05c2c74900402e837267da2e6b9fc4f14c2e4cacfb29b2a"
     },
     {
       "id": "GAME-66",
       "file": "66-拖拽交易为什么总和弹层打架.md",
       "beforeChineseCharacters": 2230,
-      "afterChineseCharacters": 2275,
+      "afterChineseCharacters": 2417,
       "images": [
         {
           "path": "assets/game/GAME-66/封面.png",
@@ -1996,13 +1998,13 @@
       "codeBlocks": 4,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "732fd865644ce53a354ebc4b75e1fb9e3206634bdcc7c55da6c7ddf841d83b96"
+      "sha256": "f8170444b9439375188f7332e196143b3702384e419948020627f3cbd2a2fadb"
     },
     {
       "id": "GAME-67",
       "file": "67-高分屏不是把所有控件乘一个数.md",
       "beforeChineseCharacters": 2282,
-      "afterChineseCharacters": 2307,
+      "afterChineseCharacters": 2433,
       "images": [
         {
           "path": "assets/game/GAME-67/封面.png",
@@ -2026,13 +2028,13 @@
       "codeBlocks": 4,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "87f60b123c26bf130187dd5876818c87804d10311319636caa8a1c48f6e031a3"
+      "sha256": "efce3ab896ef4a28b672fcbee9ebf4ed9e8e8dc072d6282c2a09ee099580afe6"
     },
     {
       "id": "GAME-68",
       "file": "68-悬停数字为什么不跟血条更新.md",
       "beforeChineseCharacters": 2477,
-      "afterChineseCharacters": 2525,
+      "afterChineseCharacters": 2675,
       "images": [
         {
           "path": "assets/game/GAME-68/封面.png",
@@ -2056,13 +2058,13 @@
       "codeBlocks": 4,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "03ce6c11c59ab496879d2761a3ef6009be476ff1c5aa45b86f58e7545c0cd20b"
+      "sha256": "6069da8465bc41eb6186646c596ed42644533545103352b5d41cde41e30db226"
     },
     {
       "id": "GAME-69",
       "file": "69-倍速一开镜头为什么越跟越晃.md",
       "beforeChineseCharacters": 2335,
-      "afterChineseCharacters": 2367,
+      "afterChineseCharacters": 2478,
       "images": [
         {
           "path": "assets/game/GAME-69/封面.png",
@@ -2086,13 +2088,13 @@
       "codeBlocks": 4,
       "seriesReferences": 5,
       "ready": true,
-      "sha256": "6bdf3eef2aebedd9f9c4cbfedc97a1d1c7c441c15cce1eab2639e8ea2a3055c0"
+      "sha256": "a2f3e713229a3242f56bdf2bd4b2948c5cb9d52911865ada7f3568534c4e479f"
     },
     {
       "id": "GAME-70",
       "file": "70-大地图为什么卡先测量再改架构.md",
       "beforeChineseCharacters": 2253,
-      "afterChineseCharacters": 2285,
+      "afterChineseCharacters": 2495,
       "images": [
         {
           "path": "assets/game/GAME-70/封面.png",
@@ -2113,16 +2115,16 @@
           "sha256": "062ba338564117158026c53c2bff6014e94f9c9e63ac2dc2e41f6228c75e62e5"
         }
       ],
-      "codeBlocks": 1,
+      "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "65566c56b102fe449e325c97642ec783125fb971dfe3a8e29d8e552134b469cd"
+      "sha256": "de44185c5aee69fc974b1c1f0fcece35e4b4a978fba27a3a1d48df951a449948"
     },
     {
       "id": "GAME-71",
       "file": "71-2400件掉落先优化绘制还是寻路.md",
       "beforeChineseCharacters": 2288,
-      "afterChineseCharacters": 2329,
+      "afterChineseCharacters": 2544,
       "images": [
         {
           "path": "assets/game/GAME-71/封面.png",
@@ -2143,16 +2145,16 @@
           "sha256": "e02a7c4e6f9ecf6be2fd6f8e6dea8959bf1183980c182eca2e9a597aa60a524f"
         }
       ],
-      "codeBlocks": 1,
+      "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "78c3ddb87e51be1413ed3c9b143b79c05f8b09b34212f8719557dcafd5c33196"
+      "sha256": "ca1d94a2bf9562da65dc67ec7899220e60585e5a6080d41443e4a2f12d00afb3"
     },
     {
       "id": "GAME-72",
       "file": "72-静止物品为何还在每个物理步工作.md",
       "beforeChineseCharacters": 2246,
-      "afterChineseCharacters": 2279,
+      "afterChineseCharacters": 2398,
       "images": [
         {
           "path": "assets/game/GAME-72/封面.png",
@@ -2176,13 +2178,13 @@
       "codeBlocks": 3,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "e129f3c94b93b73efdc968db8a98a1b993b61f89be9f9875173ab843692ec2c5"
+      "sha256": "50062ed17f6c405949b59af5493a941dc234b4cf14e3d2dda40a1c6e58da9b18"
     },
     {
       "id": "GAME-73",
       "file": "73-缓存有上限画面怎么还是消失了.md",
       "beforeChineseCharacters": 2215,
-      "afterChineseCharacters": 2251,
+      "afterChineseCharacters": 2362,
       "images": [
         {
           "path": "assets/game/GAME-73/封面.png",
@@ -2206,13 +2208,13 @@
       "codeBlocks": 3,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "e28d9675b85dad185e2a0777994b26499dc315af15574975cc4e2d161b53005f"
+      "sha256": "dab871a03423761b1f65161aa44dc8150c70e913b176bdd4ef13668d780f9e5f"
     },
     {
       "id": "GAME-74",
       "file": "74-耐久只变一点为什么整个背包都刷新.md",
       "beforeChineseCharacters": 2238,
-      "afterChineseCharacters": 2301,
+      "afterChineseCharacters": 2428,
       "images": [
         {
           "path": "assets/game/GAME-74/封面.png",
@@ -2236,13 +2238,13 @@
       "codeBlocks": 3,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "ba8b97a873e23c25609405bfc291ffa9de2e4663030354d3a3d5ef4b9fdb7255"
+      "sha256": "2a54d2648a92499e03fd6a9acdccbfd993adbc398c75d5a98413fbfceaf69094"
     },
     {
       "id": "GAME-75",
       "file": "75-挂机一晚还稳定应该测些什么.md",
       "beforeChineseCharacters": 2251,
-      "afterChineseCharacters": 2293,
+      "afterChineseCharacters": 2389,
       "images": [
         {
           "path": "assets/game/GAME-75/封面.png",
@@ -2266,13 +2268,13 @@
       "codeBlocks": 2,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "6053a952d9930a57675fbb61590e458dbe6ae7d057a10735544000647af3b066"
+      "sha256": "990cac35c0e35df75c73a6257f855e2f6d2096a9c16d9fd421cdbfe5bf936bce"
     },
     {
       "id": "GAME-76",
       "file": "76-重铸闪退为什么第一轮解释错了.md",
       "beforeChineseCharacters": 2264,
-      "afterChineseCharacters": 2295,
+      "afterChineseCharacters": 2512,
       "images": [
         {
           "path": "assets/game/GAME-76/封面.png",
@@ -2293,16 +2295,16 @@
           "sha256": "7c34a4b6d62ba9a96f5487a3a031a4982d56297f809a35eae8b641879a94ee89"
         }
       ],
-      "codeBlocks": 1,
+      "codeBlocks": 2,
       "seriesReferences": 6,
       "ready": true,
-      "sha256": "591db94f32cfca872f6f48d739b78ba9f7da6671285d00020c0d9b7de506c4c5"
+      "sha256": "2ae644b81d5983890b4c5c1eca1929f0acb47b8d7b0aab50bb1fc2b4947832cd"
     },
     {
       "id": "GAME-77",
       "file": "77-延迟调用也能把界面拖垮.md",
       "beforeChineseCharacters": 2224,
-      "afterChineseCharacters": 2282,
+      "afterChineseCharacters": 2409,
       "images": [
         {
           "path": "assets/game/GAME-77/封面.png",
@@ -2326,13 +2328,13 @@
       "codeBlocks": 3,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "2346286e83e78c7deaeeaa95d90b734fba7b4fdd1887cfbd1755843e1af97004"
+      "sha256": "4df4a765aa4428b20f5a882417fd510abcadb4ec424d09cfe517a51780f5d8d5"
     },
     {
       "id": "GAME-78",
       "file": "78-本地存档怎样写坏了还能救回来.md",
       "beforeChineseCharacters": 2240,
-      "afterChineseCharacters": 2283,
+      "afterChineseCharacters": 2402,
       "images": [
         {
           "path": "assets/game/GAME-78/封面.png",
@@ -2350,19 +2352,19 @@
           "path": "assets/game/GAME-78/恢复与保全.png",
           "width": 1500,
           "height": 1000,
-          "sha256": "bb05ca05b164f008408ee4da71058bd3673daa98a0473f8b252610a0565d7801"
+          "sha256": "008ab141cc39f60b2b68362e25fd8e9b3e186dca6005816b3419f3476cc4222e"
         }
       ],
       "codeBlocks": 3,
       "seriesReferences": 7,
       "ready": true,
-      "sha256": "5eada2993cd33c37f1aac4ce4cc23f5926d5fa1b818a7230fae1b076dda12fae"
+      "sha256": "81fb8a9b3814e2481aeb66c7976d1cef373ed6ef88af21ec9497c82389fac9f2"
     },
     {
       "id": "GAME-79",
       "file": "79-旧存档究竟要兼容到哪一版.md",
       "beforeChineseCharacters": 2377,
-      "afterChineseCharacters": 2430,
+      "afterChineseCharacters": 2557,
       "images": [
         {
           "path": "assets/game/GAME-79/封面.png",
@@ -2386,13 +2388,13 @@
       "codeBlocks": 3,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "bacaa9c80322167f88a487cdf3d46a6f09300d288d540d5d787629017c34de4e"
+      "sha256": "e1a24aa522c665a465a15556ab478679b84737d95c57a9c4df862b7f6862edd0"
     },
     {
       "id": "GAME-80",
       "file": "80-测试说通过为什么游戏还可能坏着.md",
       "beforeChineseCharacters": 2456,
-      "afterChineseCharacters": 2509,
+      "afterChineseCharacters": 2610,
       "images": [
         {
           "path": "assets/game/GAME-80/封面.png",
@@ -2416,7 +2418,7 @@
       "codeBlocks": 2,
       "seriesReferences": 8,
       "ready": true,
-      "sha256": "07814988a246a6bd57a680aee2c82c7b689756b02f0ca3438a431ec73cecb179"
+      "sha256": "d285a0a721674a9cd678e89111003384b8907ce8a0cd07ebba2b71e93806fb85"
     }
   ]
 }
