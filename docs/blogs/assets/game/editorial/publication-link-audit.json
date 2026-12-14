@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "changes": [
+    {
+      "id": "GAME-02",
+      "file": "02-打宝成长和探索怎样变成验收标准.md",
+      "beforeSha256": "c28fb6a7db131fccb9bd7c3b071a23e98c088e970cc50022b9306d0ba3a3f2da",
+      "afterSha256": "9e8e4676a680bb706f5631dafdf1356789d4ea9ec4ef79b6563bc144f3d226b8",
+      "replacements": [
+        {
+          "from": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+          "to": "[第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》](https://blog.csdn.net/FungLeo/article/details/172192837)",
+          "targetId": "GAME-01"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "GAME-03",
+      "file": "03-首版到底不做什么.md",
+      "beforeSha256": "24383dc4fa0c2a58ea586a798a95a0c1179e2aa9245755e29f2d30f22040f91e",
+      "afterSha256": "3cb1966c8879275ea01d5e31ea436baa87944903474d59e12b338a13cf76bedc",
+      "replacements": [
+        {
+          "from": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+          "to": "[第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》](https://blog.csdn.net/FungLeo/article/details/172192837)",
+          "targetId": "GAME-01"
+        },
+        {
+          "from": "第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》",
+          "to": "[第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》](https://blog.csdn.net/FungLeo/article/details/172192856)",
+          "targetId": "GAME-02"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "GAME-04",
+      "file": "04-Godot选型与工程第一天.md",
+      "beforeSha256": "63030f95477bb8f15cea9956220f474d1f7af18555ab15c4124f5d8179cae538",
+      "afterSha256": "051e93c98b52b270205aad7702347c4c5a34dff5fdcd62b8be3adac8ec00286b",
+      "replacements": [
+        {
+          "from": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+          "to": "[第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》](https://blog.csdn.net/FungLeo/article/details/172192837)",
+          "targetId": "GAME-01"
+        },
+        {
+          "from": "第03篇《Godot 游戏开发·末法纪元 03·想做的越来越多，首版到底不做什么》",
+          "to": "[第03篇《Godot 游戏开发·末法纪元 03·想做的越来越多，首版到底不做什么》](https://blog.csdn.net/FungLeo/article/details/172192865)",
+          "targetId": "GAME-03"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "GAME-05",
+      "file": "05-从最小闭环到M10里程碑怎样演变.md",
+      "beforeSha256": "130caed3e04c404c5fd558be332bf261e4be624e3d23584ef768e2baff91e4b5",
+      "afterSha256": "ff5ca862948117786d0d681ab50dfafc94ac056dcbcfb124ea9189d8b4f8eb46",
+      "replacements": [
+        {
+          "from": "第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》",
+          "to": "[第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》](https://blog.csdn.net/FungLeo/article/details/172192856)",
+          "targetId": "GAME-02"
+        },
+        {
+          "from": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+          "to": "[第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》](https://blog.csdn.net/FungLeo/article/details/172192874)",
+          "targetId": "GAME-04"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "GAME-06",
+      "file": "06-与AI协作需求为什么要写成契约.md",
+      "beforeSha256": "2a68df71db00b9ad5636142079fb221cf37244b0091f0cf6119143aeaadafaf5",
+      "afterSha256": "2f754add021fc8fe32c11ed978744af74c3c5f48e1cb6a2d6a9682fc29144f88",
+      "replacements": [
+        {
+          "from": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+          "to": "[第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》](https://blog.csdn.net/FungLeo/article/details/172192874)",
+          "targetId": "GAME-04"
+        },
+        {
+          "from": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+          "to": "[第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》](https://blog.csdn.net/FungLeo/article/details/172264245)",
+          "targetId": "GAME-05"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "GAME-07",
+      "file": "07-一份产品需求怎样拆成开发任务.md",
+      "beforeSha256": "4346b46eb3c79242255cf2965c0f17490660c245f2b1d739b38dcdfef6d2d930",
+      "afterSha256": "52caeac47c78913970a4ed273be74e061ff6107deb9299d8500b70169b8d2302",
+      "replacements": [
+        {
+          "from": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+          "to": "[第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》](https://blog.csdn.net/FungLeo/article/details/172264245)",
+          "targetId": "GAME-05"
+        },
+        {
+          "from": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+          "to": "[第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》](https://blog.csdn.net/FungLeo/article/details/172264256)",
+          "targetId": "GAME-06"
+        }
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "id": "GAME-08",
+      "file": "08-什么时候该停下来做完整度审查.md",
+      "beforeSha256": "4cce4b945c358ea98a609f851e6cb2b7340b14a7b111e7d62389eaa1d2a988b3",
+      "afterSha256": "cf07669dd2b250d614b42f52f4ee0fe3535ebc8bf5657be7d1c8c9d9e6f2ebc4",
+      "replacements": [
+        {
+          "from": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+          "to": "[第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》](https://blog.csdn.net/FungLeo/article/details/172264245)",
+          "targetId": "GAME-05"
+        },
+        {
+          "from": "第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》",
+          "to": "[第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》](https://blog.csdn.net/FungLeo/article/details/172322336)",
+          "targetId": "GAME-07"
+        },
+        {
+          "from": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+          "to": "[第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》](https://blog.csdn.net/FungLeo/article/details/172264256)",
+          "targetId": "GAME-06"
+        }
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "id": "GAME-09",
+      "file": "09-从网页状态走向游戏状态.md",
+      "beforeSha256": "9258ac23b35c3a389b04d577a7918f827f8f3ad5d18c2ac0c3b5642146f07876",
+      "afterSha256": "7ff1121df974eec6e5ba981fd1aef027628c0ec4de8e94beaa86f29f1ad5be6b",
+      "replacements": [
+        {
+          "from": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
+          "to": "[第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》](https://blog.csdn.net/FungLeo/article/details/172322358)",
+          "targetId": "GAME-08"
+        },
+        {
+          "from": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+          "to": "[第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》](https://blog.csdn.net/FungLeo/article/details/172192874)",
+          "targetId": "GAME-04"
+        }
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "GAME-10",
+      "file": "10-模板实例和显示数据为什么分开.md",
+      "beforeSha256": "86837354b4e6e5c49bb59faa119967147d2179f6c77519a93c1d5157c2d0eb65",
+      "afterSha256": "304f785d6c3f939f0ac40355482f863f36975a3472e660ff20ebd66c92255af7",
+      "replacements": [
+        {
+          "from": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
+          "to": "[第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》](https://blog.csdn.net/FungLeo/article/details/172322358)",
+          "targetId": "GAME-08"
+        },
+        {
+          "from": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+          "to": "[第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》](https://blog.csdn.net/FungLeo/article/details/172380139)",
+          "targetId": "GAME-09"
+        }
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "GAME-11",
+      "file": "11-JSON越来越多怎样防止配错.md",
+      "beforeSha256": "0f4738c851ba0a8604fa80745548d703efbc24d0ea840ec0ce53ac55271be77f",
+      "afterSha256": "54b6b4f3778b4462de7c8fbaf30d83fd84d92ecb58dc909ded48bba51c03d8f4",
+      "replacements": [
+        {
+          "from": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
+          "to": "[第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》](https://blog.csdn.net/FungLeo/article/details/172380163)",
+          "targetId": "GAME-10"
+        },
+        {
+          "from": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+          "to": "[第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》](https://blog.csdn.net/FungLeo/article/details/172264256)",
+          "targetId": "GAME-06"
+        }
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "GAME-12",
+      "file": "12-地图从总表拆成一图一目录.md",
+      "beforeSha256": "e81dd6f855984651a4696b900908acf68666a119810b2d02474caa95776129b1",
+      "afterSha256": "076ee443e4d15efc98f6884bcff56ef90b8dc033188fe2d2130859b74f2dc454",
+      "replacements": [
+        {
+          "from": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+          "to": "[第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》](https://blog.csdn.net/FungLeo/article/details/172380139)",
+          "targetId": "GAME-09"
+        },
+        {
+          "from": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+          "to": "[第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》](https://blog.csdn.net/FungLeo/article/details/172380173)",
+          "targetId": "GAME-11"
+        }
+      ],
+      "date": "2026-12-14"
+    }
+  ]
+}

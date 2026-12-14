@@ -10,156 +10,907 @@
       "title": "Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG",
       "file": "01-为什么一个全栈开发者要做单机ARPG.md",
       "config": "01-为什么一个全栈开发者要做单机ARPG.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172192837",
+      "submittedAt": "2026-12-11T00:14:01+08:00",
+      "lastVerifiedAt": "2026-12-11T00:18:32+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172192837",
+      "imageMappings": {
+        "./assets/game/GAME-01/封面.png": "https://i-blog.csdnimg.cn/direct/71e1fc1c22c549f59d7fab52047e787a.png#pic_center",
+        "./assets/game/GAME-01/经验迁移.png": "https://i-blog.csdnimg.cn/direct/420f083f51454ab283f56963755b94eb.png#pic_center",
+        "./assets/game/GAME-01/持续运行.png": "https://i-blog.csdnimg.cn/direct/ee52270efba746a89b5fae17890cd072.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/85287c49c8114f269c472fa5a761c024.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "一个全栈开发者开始做自己的单机ARPG，会遇到哪些熟悉又陌生的问题？本文介绍《末法纪元》的产品定位，聊聊建模、状态管理和交易一致性等经验怎样迁移到游戏，以及持续战斗、自动行为和密集掉落带来的新功课，开启这套真实项目开发记录。",
+        "tags": [
+          "godot",
+          "单机游戏",
+          "ARPG",
+          "独立游戏开发",
+          "全栈开发"
+        ]
+      },
+      "validation": {
+        "codes": 1,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/71e1fc1c22c549f59d7fab52047e787a.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/420f083f51454ab283f56963755b94eb.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/ee52270efba746a89b5fae17890cd072.png#pic_center"
+          }
+        ],
+        "refs": [],
+        "signature": true
+      }
     },
     {
       "id": "GAME-02",
       "title": "Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标",
       "file": "02-打宝成长和探索怎样变成验收标准.md",
       "config": "02-打宝成长和探索怎样变成验收标准.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172192856",
+      "submittedAt": "2026-12-11T00:15:31+08:00",
+      "lastVerifiedAt": "2026-12-11T00:18:32+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172192856",
+      "imageMappings": {
+        "./assets/game/GAME-02/封面.png": "https://i-blog.csdnimg.cn/direct/a534c8febf0e47f8a7d54f0f0904e8c1.png#pic_center",
+        "./assets/game/GAME-02/核心循环.png": "https://i-blog.csdnimg.cn/direct/9416a70af905472eacf609d91ecc91a3.png#pic_center",
+        "./assets/game/GAME-02/目标到验收.png": "https://i-blog.csdnimg.cn/direct/52a87ca251994503801437ed3183153f.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/8eeefe055d194b13968611b04a7d4e73.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "“打宝要爽、成长明显、地图有探索感”怎样变成程序能实现、开发能验收的目标？本文以《末法纪元》为例，从玩家行动拆解核心循环，区分掉落功能与奖励期待、面板增长与战斗变化、地图面积与探索价值，并说明自动检查与实际试玩如何共同验证体验。",
+        "tags": [
+          "游戏开发",
+          "产品设计",
+          "验收标准",
+          "核心循环",
+          "ARPG"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/a534c8febf0e47f8a7d54f0f0904e8c1.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/9416a70af905472eacf609d91ecc91a3.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/52a87ca251994503801437ed3183153f.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192837"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-03",
       "title": "Godot 游戏开发·末法纪元 03·想做的越来越多，首版到底不做什么",
       "file": "03-首版到底不做什么.md",
       "config": "03-首版到底不做什么.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172192865",
+      "submittedAt": "2026-12-11T00:16:45+08:00",
+      "lastVerifiedAt": "2026-12-12T00:15:32+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172192865",
+      "imageMappings": {
+        "./assets/game/GAME-03/封面.png": "https://i-blog.csdnimg.cn/direct/6f1fa5267b4943c38b4dde3e9d38322e.png#pic_center",
+        "./assets/game/GAME-03/范围边界.png": "https://i-blog.csdnimg.cn/direct/20236d93173b4ceabe802f3c4477f930.png#pic_center",
+        "./assets/game/GAME-03/阶段取舍.png": "https://i-blog.csdnimg.cn/direct/e95eb4af97ba4c9fb70f899c3ad48c4e.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/082eb75b776b4bd3817f775c4f78a1be.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "游戏功能越想越多，首版该怎样划范围？本文结合《末法纪元》的单机定位、自动战斗与离线收益边界，以及后续装备玩法扩展，讨论阶段取舍、暂缓记录和最小闭环，避免把有趣的想法直接变成当前版本的交付承诺。",
+        "tags": [
+          "游戏开发",
+          "需求管理",
+          "项目范围",
+          "单机游戏",
+          "ARPG"
+        ]
+      },
+      "validation": {
+        "codes": 1,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/6f1fa5267b4943c38b4dde3e9d38322e.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/20236d93173b4ceabe802f3c4477f930.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/e95eb4af97ba4c9fb70f899c3ad48c4e.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192837"
+          },
+          {
+            "text": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192837"
+          },
+          {
+            "text": "第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192856"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-04",
       "title": "Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么",
       "file": "04-Godot选型与工程第一天.md",
       "config": "04-Godot选型与工程第一天.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172192874",
+      "submittedAt": "2026-12-11T00:18:01+08:00",
+      "lastVerifiedAt": "2026-12-11T00:18:32+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172192874",
+      "imageMappings": {
+        "./assets/game/GAME-04/封面.png": "https://i-blog.csdnimg.cn/direct/17a42a56c3a943cb85e87a9c96644725.png#pic_center",
+        "./assets/game/GAME-04/工程分工.png": "https://i-blog.csdnimg.cn/direct/a7b3abae3d3040a7bc04649268730442.png#pic_center",
+        "./assets/game/GAME-04/复现检查.png": "https://i-blog.csdnimg.cn/direct/a81df1f73a4740009e30ce3c2ed34b73.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/1307d5ad72384ebaab4ec2124d993156.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文结合《末法纪元》的项目条件，解释Godot与GDScript的选择，并讨论工程第一天应准备的目录职责、跨场景服务、配置校验和可复现启动流程，帮助有软件开发经验的读者把游戏想法推进到可继续开发的工程起点。",
+        "tags": [
+          "godot",
+          "GDScript",
+          "工程搭建",
+          "技术选型",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 3,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/17a42a56c3a943cb85e87a9c96644725.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/a7b3abae3d3040a7bc04649268730442.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/a81df1f73a4740009e30ce3c2ed34b73.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第01篇《Godot 游戏开发·末法纪元 01·一个全栈开发者，开始做自己的单机ARPG》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192837"
+          },
+          {
+            "text": "第03篇《Godot 游戏开发·末法纪元 03·想做的越来越多，首版到底不做什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192865"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-05",
       "title": "Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来",
       "file": "05-从最小闭环到M10里程碑怎样演变.md",
       "config": "05-从最小闭环到M10里程碑怎样演变.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172264245",
+      "submittedAt": "2026-12-12T00:14:07+08:00",
+      "lastVerifiedAt": "2026-12-12T00:15:32+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172264245",
+      "imageMappings": {
+        "./assets/game/GAME-05/封面.png": "https://i-blog.csdnimg.cn/direct/6394b65b5dfc449b8acfc5de717386a6.png#pic_center",
+        "./assets/game/GAME-05/阶段接续.png": "https://i-blog.csdnimg.cn/direct/4c8e6ba1d7854f869ddc88eb7c50d593.png#pic_center",
+        "./assets/game/GAME-05/依赖与出口.png": "https://i-blog.csdnimg.cn/direct/385acde1c96549329d45dadc8ab1bb76.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/c58e35c04f7b482ab91dd237f450d513.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文沿着《末法纪元》的工程记录，回顾从M1货郎经济闭环到任务、多地图、成长收口及M10循环玩法的阶段推进，说明如何按可玩流程、共享依赖和风险拆批次，以及怎样区分配置登记、能力接通与实际验收。",
+        "tags": [
+          "godot",
+          "游戏开发",
+          "里程碑",
+          "MVP",
+          "项目管理"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/6394b65b5dfc449b8acfc5de717386a6.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/4c8e6ba1d7854f869ddc88eb7c50d593.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/385acde1c96549329d45dadc8ab1bb76.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192856"
+          },
+          {
+            "text": "第02篇《Godot 游戏开发·末法纪元 02·打宝、成长、探索，怎样变成能验收的目标》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192856"
+          },
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-06",
       "title": "Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约",
       "file": "06-与AI协作需求为什么要写成契约.md",
       "config": "06-与AI协作需求为什么要写成契约.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172264256",
+      "submittedAt": "2026-12-12T00:15:16+08:00",
+      "lastVerifiedAt": "2026-12-12T00:15:32+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172264256",
+      "imageMappings": {
+        "./assets/game/GAME-06/封面.png": "https://i-blog.csdnimg.cn/direct/9cfcba5837f74e40a3b63c9b51fdbc25.png#pic_center",
+        "./assets/game/GAME-06/任务契约.png": "https://i-blog.csdnimg.cn/direct/dd77cf46f24e43ff8a4cd53bbe5ee49f.png#pic_center",
+        "./assets/game/GAME-06/验证闭环.png": "https://i-blog.csdnimg.cn/direct/cb7041d509604544b412802aa34b1c05.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/d694535bade54bd49a59e324263eecf7.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "以《末法纪元》的自动出售入口、共用规则和交付记录为例，本文讨论AI协作任务怎样写清行为边界、当前状态、复用入口与验收证据。文中任务模板是依据现有规则整理的说明示例，不虚构历史提示词或代码贡献比例。",
+        "tags": [
+          "AI编程",
+          "需求契约",
+          "游戏开发",
+          "工程协作",
+          "验收标准"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/9cfcba5837f74e40a3b63c9b51fdbc25.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/dd77cf46f24e43ff8a4cd53bbe5ee49f.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/cb7041d509604544b412802aa34b1c05.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          },
+          {
+            "text": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264245"
+          },
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          },
+          {
+            "text": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264245"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-07",
       "title": "Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆",
       "file": "07-一份产品需求怎样拆成开发任务.md",
       "config": "07-一份产品需求怎样拆成开发任务.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172322336",
+      "submittedAt": "2026-12-13T00:17:03+08:00",
+      "lastVerifiedAt": "2026-12-13T00:18:54+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172322336",
+      "imageMappings": {
+        "./assets/game/GAME-07/封面.png": "https://i-blog.csdnimg.cn/direct/4a2580b0fbf547d98fedf515e303da8b.png#pic_center",
+        "./assets/game/GAME-07/现状与缺口.png": "https://i-blog.csdnimg.cn/direct/c2d124dfd177409eba18af71f8c02c53.png#pic_center",
+        "./assets/game/GAME-07/任务交付.png": "https://i-blog.csdnimg.cn/direct/c7413e72948f4d74a6434679b172428a.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/41555e3b1e77465690edf9cfbee7230a.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文用《末法纪元》免费步行与车夫直达的工程方案，说明如何盘点现有能力、处理设计冲突、按行为边界拆批次、定义失败状态，并用交付清单把产品需求接到可验证的代码改动。文中阶段规则按历史背景介绍。",
+        "tags": [
+          "需求拆解",
+          "产品设计",
+          "游戏开发",
+          "工程方案",
+          "验收标准"
+        ]
+      },
+      "validation": {
+        "codes": 1,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/4a2580b0fbf547d98fedf515e303da8b.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/c2d124dfd177409eba18af71f8c02c53.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/c7413e72948f4d74a6434679b172428a.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264245"
+          },
+          {
+            "text": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264245"
+          },
+          {
+            "text": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264256"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-08",
       "title": "Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次",
       "file": "08-什么时候该停下来做完整度审查.md",
       "config": "08-什么时候该停下来做完整度审查.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172322358",
+      "submittedAt": "2026-12-13T00:18:26+08:00",
+      "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172322358",
+      "imageMappings": {
+        "./assets/game/GAME-08/封面.png": "https://i-blog.csdnimg.cn/direct/8ad178876d084fa2ade78f59a87ab297.png#pic_center",
+        "./assets/game/GAME-08/状态交界.png": "https://i-blog.csdnimg.cn/direct/ccbdbf87e1884d7dab265490c4349cf4.png#pic_center",
+        "./assets/game/GAME-08/证据分层.png": "https://i-blog.csdnimg.cn/direct/5e694e071a43452abc256f3f4115323b.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/5eabe95405b64c64a5a4211b8c2b0d0c.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "功能齐全以后，为什么还需要完整度审查？本文以《末法纪元》历史审阅中的交易托盘漏存、测试完成标记和职责整改为例，讨论系统交界、审查时机、证据边界及问题优先级，说明怎样把发现的问题变成范围明确的修复。",
+        "tags": [
+          "代码审查",
+          "游戏开发",
+          "存档可靠性",
+          "测试验证",
+          "工程质量"
+        ]
+      },
+      "validation": {
+        "codes": 1,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/8ad178876d084fa2ade78f59a87ab297.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/ccbdbf87e1884d7dab265490c4349cf4.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/5e694e071a43452abc256f3f4115323b.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264245"
+          },
+          {
+            "text": "第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172322336"
+          },
+          {
+            "text": "第05篇《Godot 游戏开发·末法纪元 05·从最小闭环到M10，里程碑怎样一步步长出来》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264245"
+          },
+          {
+            "text": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264256"
+          },
+          {
+            "text": "第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172322336"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-09",
       "title": "Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分",
       "file": "09-从网页状态走向游戏状态.md",
       "config": "09-从网页状态走向游戏状态.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172380139",
+      "submittedAt": "2026-12-14T00:13:40+08:00",
+      "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172380139",
+      "imageMappings": {
+        "./assets/game/GAME-09/封面.png": "https://i-blog.csdnimg.cn/direct/3599bfd383794a15a2c6bf30d419f900.png#pic_center",
+        "./assets/game/GAME-09/状态归属.png": "https://i-blog.csdnimg.cn/direct/785858ef5ec24fcb8a05f3b70900f11d.png#pic_center",
+        "./assets/game/GAME-09/提交与通知.png": "https://i-blog.csdnimg.cn/direct/e8a37c7ae07a4587a09a11a8f2e11261.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/a5747732993c462fac3d94cf9c95b226.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "从前端状态管理出发，本文结合《末法纪元》的全局服务、背包规则、战斗公式和事件通知，讨论状态归属、生命周期、提交边界及UI职责，并用切图说明为什么目录清晰还不足以证明运行时依赖合理。",
+        "tags": [
+          "godot",
+          "状态管理",
+          "游戏架构",
+          "事件总线",
+          "全栈开发"
+        ]
+      },
+      "validation": {
+        "codes": 3,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/3599bfd383794a15a2c6bf30d419f900.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/785858ef5ec24fcb8a05f3b70900f11d.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/e8a37c7ae07a4587a09a11a8f2e11261.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172322358"
+          },
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          },
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          },
+          {
+            "text": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172322358"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-10",
       "title": "Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据",
       "file": "10-模板实例和显示数据为什么分开.md",
       "config": "10-模板实例和显示数据为什么分开.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172380163",
+      "submittedAt": "2026-12-14T00:14:49+08:00",
+      "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172380163",
+      "imageMappings": {
+        "./assets/game/GAME-10/封面.png": "https://i-blog.csdnimg.cn/direct/536ef11d7cd34642b5944dc64576057a.png#pic_center",
+        "./assets/game/GAME-10/模板与实例.png": "https://i-blog.csdnimg.cn/direct/9efa2b0bb00342168bb8af4cdc2d0014.png#pic_center",
+        "./assets/game/GAME-10/显示依赖.png": "https://i-blog.csdnimg.cn/direct/8e2d467e3166432f8529582319bca8c4.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/5f21ffaaff004f05abb793cb17a10c05.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "以两把同名武器为例，本文结合《末法纪元》的ItemFactory、ItemUtil和装备比较入口，解释模板、实例与显示数据的职责，讨论稳定实例ID、随机结果保存、共享引用污染和显示缓存失效，避免整理背包或读取存档时改变装备身份与属性。",
+        "tags": [
+          "godot",
+          "装备系统",
+          "数据建模",
+          "实例快照",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 3,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/536ef11d7cd34642b5944dc64576057a.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/9efa2b0bb00342168bb8af4cdc2d0014.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/8e2d467e3166432f8529582319bca8c4.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172322358"
+          },
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-11",
       "title": "Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前",
       "file": "11-JSON越来越多怎样防止配错.md",
       "config": "11-JSON越来越多怎样防止配错.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172380173",
+      "submittedAt": "2026-12-14T00:15:49+08:00",
+      "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172380173",
+      "imageMappings": {
+        "./assets/game/GAME-11/封面.png": "https://i-blog.csdnimg.cn/direct/12cb5f660f524735949bb20d40c7b8fb.png#pic_center",
+        "./assets/game/GAME-11/引用关系.png": "https://i-blog.csdnimg.cn/direct/219ae44fe59049c693c29ddac38699cc.png#pic_center",
+        "./assets/game/GAME-11/校验层次.png": "https://i-blog.csdnimg.cn/direct/6e4d4e6f3a994ae89984bea68a91d62f.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/e7e63f320e2d40eca7201069321c161f.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "JSON能解析不等于游戏配置正确。本文结合《末法纪元》的DataLoader，讨论字段范围、跨表引用、组合规则、掉落语义、默认值边界和负向验证，并说明静态校验与运行场景测试如何分工，以及配置重载后的缓存失效。",
+        "tags": [
+          "godot",
+          "json",
+          "数据校验",
+          "数据驱动",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/12cb5f660f524735949bb20d40c7b8fb.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/219ae44fe59049c693c29ddac38699cc.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/6e4d4e6f3a994ae89984bea68a91d62f.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380163"
+          },
+          {
+            "text": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264256"
+          },
+          {
+            "text": "第06篇《Godot 游戏开发·末法纪元 06·和AI一起做游戏，需求为什么要写成契约》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172264256"
+          },
+          {
+            "text": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380163"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-12",
       "title": "Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录",
       "file": "12-地图从总表拆成一图一目录.md",
       "config": "12-地图从总表拆成一图一目录.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172380188",
+      "submittedAt": "2026-12-14T00:16:49+08:00",
+      "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172380188",
+      "imageMappings": {
+        "./assets/game/GAME-12/封面.png": "https://i-blog.csdnimg.cn/direct/6a20c921c3b2487081aff146a6576fdb.png#pic_center",
+        "./assets/game/GAME-12/目录与接口.png": "https://i-blog.csdnimg.cn/direct/3e5db9e741514a1ab46dc66faf9c5f2a.png#pic_center",
+        "./assets/game/GAME-12/说明分工.png": "https://i-blog.csdnimg.cn/direct/218fb7d233da4cb494c7b01a1ac90080.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/ae704f360a3740b0811ca7b0c4751541.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文介绍《末法纪元》地图从总表拆成一图一目录后的组织方式，解释索引聚合、稳定ID、配置源、README自动参数区与人工说明的分工，并说明目录校验为何不能代替实际通行和跨图验证。",
+        "tags": [
+          "地图配置",
+          "数据驱动",
+          "目录设计",
+          "文档生成",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 4,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/6a20c921c3b2487081aff146a6576fdb.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/3e5db9e741514a1ab46dc66faf9c5f2a.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/218fb7d233da4cb494c7b01a1ac90080.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          },
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-13",
@@ -1045,5 +1796,28 @@
       "localLinks": "backward_plain_text",
       "onlineLinks": null
     }
-  ]
+  ],
+  "categoryMappings": {
+    "末法纪元": "13231041",
+    "Godot": "13231042"
+  },
+  "lastRun": {
+    "date": "2026-12-14",
+    "submitted": [
+      "GAME-09",
+      "GAME-10",
+      "GAME-11",
+      "GAME-12"
+    ],
+    "nextArticle": "GAME-13",
+    "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+    "reviewStatuses": {
+      "GAME-09": "已发布",
+      "GAME-10": "已发布",
+      "GAME-11": "已发布",
+      "GAME-12": "已发布"
+    },
+    "localAndOnlineLinksVerified": true,
+    "localValidationPassed": true
+  }
 }

@@ -61,6 +61,19 @@ def validate(require_ready=False):
         ident = a["id"]
         p = BLOGS / a["file"]
         t = p.read_text(encoding="utf-8")
+        audited_text = t
+        audit_path = HERE / "publication-link-audit.json"
+        if audit_path.exists():
+            for audit in reversed(read_json(audit_path)["changes"]):
+                if audit["id"] != ident:
+                    continue
+                check(hashlib.sha256(audited_text.encode()).hexdigest() == audit["afterSha256"], ident + " 内链审计结果哈希")
+                for rep in audit["replacements"]:
+                    target = ledger[rep["targetId"]]
+                    check(target.get("publishedUrl") and rep["to"] == "[" + rep["from"] + "](" + target["publishedUrl"] + ")", ident + " 内链真实台账匹配")
+                    check(rep["to"] in audited_text, ident + " 内链审计替换缺失")
+                    audited_text = audited_text.replace(rep["to"], rep["from"])
+                check(hashlib.sha256(audited_text.encode()).hexdigest() == audit["beforeSha256"], ident + " 内链审计原文哈希")
         config = read_json(p.with_suffix(".publish.json"))
         check(ledger[ident]["title"] == config["title"] and ledger[ident]["file"] == a["file"], ident + " 发布台账")
         check(f"[{config['title']}](./{a['file']})" in directory, ident + " 当前目录标题")
@@ -148,7 +161,7 @@ def validate(require_ready=False):
                 check(key in diagrams and diagrams[key]["sha256"] == sha, ident + " 图解制作记录校验")
             all_images.add(key)
             image_rows.append({"path": key, "width": width, "height": height, "sha256": sha})
-        check(digest(p) == changes[ident]["afterSha256"], ident + " 正文变更记录哈希")
+        check(hashlib.sha256(audited_text.encode()).hexdigest() == changes[ident]["afterSha256"], ident + " 正文变更记录哈希")
         source = subprocess.check_output(["git", "show", f"6c7aa51b:docs/blogs/{a['file']}"], cwd=ROOT)
         check(hashlib.sha256(source).hexdigest() == a["sha256"], ident + " 历史审阅基线不一致")
         for ref in links[ident]["references"]:
