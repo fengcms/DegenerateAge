@@ -308,25 +308,25 @@
     "id": "GAME-13",
     "title": "Godot 游戏开发·末法纪元 13·怪物可以按章分，招式为什么不能跟着名字写死",
     "file": "13-怪物按章组织能力不按身份分支.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444395",
     "references": [
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       }
     ]
   },
@@ -334,31 +334,31 @@
     "id": "GAME-14",
     "title": "Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗",
     "file": "14-为游戏做地图编辑器值不值.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444414",
     "references": [
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       },
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       },
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       },
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       }
     ]
   },
@@ -366,31 +366,31 @@
     "id": "GAME-15",
     "title": "Godot 游戏开发·末法纪元 15·能编辑营地以后，离网友帮我做地图还有多远",
     "file": "15-地图编辑器离UGC平台有多远.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444450",
     "references": [
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       },
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       },
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       },
       {
         "target": "GAME-14",
         "replacement": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444414",
+        "status": "linked"
       }
     ]
   },
@@ -398,37 +398,37 @@
     "id": "GAME-16",
     "title": "Godot 游戏开发·末法纪元 16·资源文件明明在，为什么游戏还是起不来",
     "file": "16-文件都在游戏为什么启动不了.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444466",
     "references": [
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       },
       {
         "target": "GAME-04",
         "replacement": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172192874",
+        "status": "linked"
       },
       {
         "target": "GAME-04",
         "replacement": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172192874",
+        "status": "linked"
       },
       {
         "target": "GAME-08",
         "replacement": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322358",
+        "status": "linked"
       },
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       }
     ]
   },
@@ -436,31 +436,31 @@
     "id": "GAME-17",
     "title": "Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱",
     "file": "17-斜着看的世界坐标不能跟着乱.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172507958",
     "references": [
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-14",
         "replacement": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444414",
+        "status": "linked"
       },
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-14",
         "replacement": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444414",
+        "status": "linked"
       }
     ]
   },
@@ -468,25 +468,25 @@
     "id": "GAME-18",
     "title": "Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算",
     "file": "18-键盘鼠标和自动移动谁说了算.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172507990",
     "references": [
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-17",
         "replacement": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507958",
+        "status": "linked"
       }
     ]
   },
@@ -494,37 +494,37 @@
     "id": "GAME-19",
     "title": "Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去",
     "file": "19-看着能过的墙角为什么走不过去.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172508001",
     "references": [
       {
         "target": "GAME-14",
         "replacement": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444414",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-14",
         "replacement": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444414",
+        "status": "linked"
       },
       {
         "target": "GAME-17",
         "replacement": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507958",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       }
     ]
   },
@@ -532,25 +532,25 @@
     "id": "GAME-20",
     "title": "Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废",
     "file": "20-门打开后哪些缓存应该作废.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172508022",
     "references": [
       {
         "target": "GAME-19",
         "replacement": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508001",
+        "status": "linked"
       },
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       },
       {
         "target": "GAME-19",
         "replacement": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508001",
+        "status": "linked"
       }
     ]
   },

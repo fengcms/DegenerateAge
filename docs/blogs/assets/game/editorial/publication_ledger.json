@@ -917,104 +917,636 @@
       "title": "Godot 游戏开发·末法纪元 13·怪物可以按章分，招式为什么不能跟着名字写死",
       "file": "13-怪物按章组织能力不按身份分支.md",
       "config": "13-怪物按章组织能力不按身份分支.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444395",
+      "submittedAt": "2026-12-15T00:14:38+08:00",
+      "lastVerifiedAt": "2026-12-15T00:20:04+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172444395",
+      "imageMappings": {
+        "./assets/game/GAME-13/封面.png": "https://i-blog.csdnimg.cn/direct/eb15119ebe1445efaac1b6bff9a48f45.png#pic_center",
+        "./assets/game/GAME-13/身份表现能力.png": "https://i-blog.csdnimg.cn/direct/12b6a55c564f4f5cb076c78f6819cf3f.png#pic_center",
+        "./assets/game/GAME-13/能力验证.png": "https://i-blog.csdnimg.cn/direct/636826c77964403c9c38fff03c857787.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/2853abfb16a74293884cc5325cd05e89.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文结合《末法纪元》的怪物分章方案和能力配置整改，区分章节归属、稳定身份、外观表现与招式规则，解释为什么按怪物ID写行为分支会阻碍复用，以及怎样通过新身份克隆和真实行为入口验证迁移。",
+        "tags": [
+          "godot",
+          "怪物系统",
+          "数据驱动",
+          "配置设计",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/eb15119ebe1445efaac1b6bff9a48f45.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/12b6a55c564f4f5cb076c78f6819cf3f.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/636826c77964403c9c38fff03c857787.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380163"
+          },
+          {
+            "text": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380163"
+          },
+          {
+            "text": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380188"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-14",
       "title": "Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗",
       "file": "14-为游戏做地图编辑器值不值.md",
       "config": "14-为游戏做地图编辑器值不值.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444414",
+      "submittedAt": "2026-12-15T00:17:12+08:00",
+      "lastVerifiedAt": "2026-12-15T00:20:04+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172444414",
+      "imageMappings": {
+        "./assets/game/GAME-14/封面.png": "https://i-blog.csdnimg.cn/direct/06c38480fa0f44759cd2605262143921.png#pic_center",
+        "./assets/game/GAME-14/编辑分工.png": "https://i-blog.csdnimg.cn/direct/fd2ab880bf1b48d994a3a1dddc365819.png#pic_center",
+        "./assets/game/GAME-14/草稿到运行.png": "https://i-blog.csdnimg.cn/direct/a3a2bd74708443ee9a3ece9e7f49db1f.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/a2a805367581446cbf5662fba0847904.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "以《末法纪元》的营地地图编辑器为例，本文讨论内部工具的投入边界，介绍文档与画布分工、草稿校验、源哈希保护和重建流程，并结合命中与平移修复说明编辑器也需要交互验收，而不能只看数据能否保存。",
+        "tags": [
+          "地图编辑器",
+          "Godot插件",
+          "工具开发",
+          "关卡设计",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/06c38480fa0f44759cd2605262143921.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/fd2ab880bf1b48d994a3a1dddc365819.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/a3a2bd74708443ee9a3ece9e7f49db1f.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380188"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          },
+          {
+            "text": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380188"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-15",
       "title": "Godot 游戏开发·末法纪元 15·能编辑营地以后，离网友帮我做地图还有多远",
       "file": "15-地图编辑器离UGC平台有多远.md",
       "config": "15-地图编辑器离UGC平台有多远.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444450",
+      "submittedAt": "2026-12-15T00:18:27+08:00",
+      "lastVerifiedAt": "2026-12-15T00:20:04+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172444450",
+      "imageMappings": {
+        "./assets/game/GAME-15/封面.png": "https://i-blog.csdnimg.cn/direct/95129516308542808f67f323f6607598.png#pic_center",
+        "./assets/game/GAME-15/外壳与编译.png": "https://i-blog.csdnimg.cn/direct/e52edcdb475c4f689b65958f3de466bf.png#pic_center",
+        "./assets/game/GAME-15/地图包边界.png": "https://i-blog.csdnimg.cn/direct/e121ea2f661148e19b08f201192aa570.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/7879e7f340d5460a80c3f785a4b3b9df.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文基于《末法纪元》的编辑器可行性评估，区分内部插件、独立应用和UGC平台，讨论编译依赖自包含、地图包格式、外部数据校验、运行装载和资源授权边界。文中路线属于评估建议，不代表当前游戏已经支持外部地图。",
+        "tags": [
+          "UGC",
+          "地图编辑器",
+          "工具独立化",
+          "资源契约",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/95129516308542808f67f323f6607598.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/e52edcdb475c4f689b65958f3de466bf.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/e121ea2f661148e19b08f201192aa570.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380188"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          },
+          {
+            "text": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380188"
+          },
+          {
+            "text": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172444414"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-16",
       "title": "Godot 游戏开发·末法纪元 16·资源文件明明在，为什么游戏还是起不来",
       "file": "16-文件都在游戏为什么启动不了.md",
       "config": "16-文件都在游戏为什么启动不了.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172444466",
+      "submittedAt": "2026-12-15T00:19:38+08:00",
+      "lastVerifiedAt": "2026-12-16T00:14:31+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172444466",
+      "imageMappings": {
+        "./assets/game/GAME-16/封面.png": "https://i-blog.csdnimg.cn/direct/8c4abdb1b2b94871a1955cea0aa98626.png#pic_center",
+        "./assets/game/GAME-16/导入依赖.png": "https://i-blog.csdnimg.cn/direct/cde106bab3fb4597bc541f748ced59cf.png#pic_center",
+        "./assets/game/GAME-16/排查顺序.png": "https://i-blog.csdnimg.cn/direct/a78171b025864927adc14c19bab695a7.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/fdb344c504dc42fbb9b95b20abebabd9.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文复盘《末法纪元》一次资源导入未就绪引起的启动失败，沿着preload、脚本编译和场景构建解释连锁错误，讨论如何保存现场、查找首条具体失败、区分缺文件与缓存问题，并强调干净副本验证和历史结论的适用边界。",
+        "tags": [
+          "godot",
+          "资源导入",
+          "启动排查",
+          "脚本依赖",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 3,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/8c4abdb1b2b94871a1955cea0aa98626.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/cde106bab3fb4597bc541f748ced59cf.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/a78171b025864927adc14c19bab695a7.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          },
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          },
+          {
+            "text": "第04篇《Godot 游戏开发·末法纪元 04·选了Godot以后，工程第一天要准备什么》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172192874"
+          },
+          {
+            "text": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172322358"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-17",
       "title": "Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱",
       "file": "17-斜着看的世界坐标不能跟着乱.md",
       "config": "17-斜着看的世界坐标不能跟着乱.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172507958",
+      "submittedAt": "2026-12-16T00:10:33+08:00",
+      "lastVerifiedAt": "2026-12-16T00:14:31+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172507958",
+      "imageMappings": {
+        "./assets/game/GAME-17/封面.png": "https://i-blog.csdnimg.cn/direct/c0a161f611624932a93ad2d4f690d033.png#pic_center",
+        "./assets/game/GAME-17/空间转换.png": "https://i-blog.csdnimg.cn/direct/3d89177e9239492c91d35f1a4c404318.png#pic_center",
+        "./assets/game/GAME-17/地面度量.png": "https://i-blog.csdnimg.cn/direct/83140d9c8d314085a6e1613b11150629.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/a8f110cf7c7e4cf292d9b5ea1b31003c.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文结合《末法纪元》的Iso源码，解释网格、世界像素、地面度量与窗口画布的区别，讨论取整、落点修正、地面圆投影、排序锚点及往返验证，帮助读者在寻路之前先把空间和单位约定清楚。",
+        "tags": [
+          "godot",
+          "等距地图",
+          "坐标转换",
+          "地面几何",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 4,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/c0a161f611624932a93ad2d4f690d033.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/3d89177e9239492c91d35f1a4c404318.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/83140d9c8d314085a6e1613b11150629.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          },
+          {
+            "text": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172444414"
+          },
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          },
+          {
+            "text": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172444414"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-18",
       "title": "Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算",
       "file": "18-键盘鼠标和自动移动谁说了算.md",
       "config": "18-键盘鼠标和自动移动谁说了算.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172507990",
+      "submittedAt": "2026-12-16T00:11:40+08:00",
+      "lastVerifiedAt": "2026-12-16T00:14:31+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172507990",
+      "imageMappings": {
+        "./assets/game/GAME-18/封面.png": "https://i-blog.csdnimg.cn/direct/e5a1f15a1f4a4fa4aa5e7b4b40c8ccb5.png#pic_center",
+        "./assets/game/GAME-18/意图优先级.png": "https://i-blog.csdnimg.cn/direct/6165641d1994439c893c9b9f6fbf7b26.png#pic_center",
+        "./assets/game/GAME-18/面板与世界.png": "https://i-blog.csdnimg.cn/direct/9db0f1a567234280a92af0c8c01c2490.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/04bea263b42d40dc859eaf72436235a3.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文从键盘、鼠标、地图导航和自动战斗共存的场景出发，解释《末法纪元》的意图优先级、手动接管、面板拦截、取消清理与自动恢复，结合源码节选和交接矩阵说明怎样验证角色真正执行了当前命令。",
+        "tags": [
+          "godot",
+          "输入控制",
+          "自动战斗",
+          "状态交接",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/e5a1f15a1f4a4fa4aa5e7b4b40c8ccb5.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/6165641d1994439c893c9b9f6fbf7b26.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/9db0f1a567234280a92af0c8c01c2490.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          },
+          {
+            "text": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380139"
+          },
+          {
+            "text": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172507958"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-19",
       "title": "Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去",
       "file": "19-看着能过的墙角为什么走不过去.md",
       "config": "19-看着能过的墙角为什么走不过去.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172508001",
+      "submittedAt": "2026-12-16T00:12:50+08:00",
+      "lastVerifiedAt": "2026-12-16T00:14:31+08:00",
+      "reviewStatus": "待审核",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172508001",
+      "imageMappings": {
+        "./assets/game/GAME-19/封面.png": "https://i-blog.csdnimg.cn/direct/3ec6dc3e84104534b932a8026452445f.png#pic_center",
+        "./assets/game/GAME-19/墙角反例.png": "https://i-blog.csdnimg.cn/direct/e3039388045542d1b5b3d39d36fc1eee.png#pic_center",
+        "./assets/game/GAME-19/路径与身体.png": "https://i-blog.csdnimg.cn/direct/c4064b5203834e6fa93441c412e9b3cc.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/53b384dbf1794cc0b2b95f77d592d772.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文沿着《末法纪元》的洞穴导航，区分通行掩码、格子路径和真实角色碰撞，解释禁止穿角、线段余量、路径平滑、空路线与偏航重建，并给出微型反例及现有测试入口，避免用穿墙兜底修复卡住。",
+        "tags": [
+          "godot",
+          "寻路",
+          "碰撞",
+          "等距地图",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 2,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/3ec6dc3e84104534b932a8026452445f.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/e3039388045542d1b5b3d39d36fc1eee.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/c4064b5203834e6fa93441c412e9b3cc.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172444414"
+          },
+          {
+            "text": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172507990"
+          },
+          {
+            "text": "第14篇《Godot 游戏开发·末法纪元 14·游戏还没做完，值得先做一个地图编辑器吗》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172444414"
+          },
+          {
+            "text": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172507958"
+          },
+          {
+            "text": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172507990"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-20",
       "title": "Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废",
       "file": "20-门打开后哪些缓存应该作废.md",
       "config": "20-门打开后哪些缓存应该作废.publish.json",
-      "status": "unpublished",
-      "publishedUrl": null,
-      "submittedAt": null,
-      "lastVerifiedAt": null,
-      "reviewStatus": null,
-      "localLinks": "backward_plain_text",
-      "onlineLinks": null
+      "status": "submitted",
+      "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172508022",
+      "submittedAt": "2026-12-16T00:14:06+08:00",
+      "lastVerifiedAt": "2026-12-16T00:14:31+08:00",
+      "reviewStatus": "已发布",
+      "localLinks": "resolved",
+      "onlineLinks": "resolved",
+      "articleId": "172508022",
+      "imageMappings": {
+        "./assets/game/GAME-20/封面.png": "https://i-blog.csdnimg.cn/direct/006508ec93134cdb864cf503de12fb19.png#pic_center",
+        "./assets/game/GAME-20/依赖清单.png": "https://i-blog.csdnimg.cn/direct/9ef2dcab87e3406ab22f226bad7f21a6.png#pic_center",
+        "./assets/game/GAME-20/版本失效.png": "https://i-blog.csdnimg.cn/direct/c46ce5f94afb4ac79824dd73fbb7d454.png#pic_center"
+      },
+      "pendingReferences": [],
+      "publishConfig": {
+        "checked": [
+          "Godot",
+          "末法纪元",
+          "original",
+          "on",
+          "public",
+          "-1",
+          "false"
+        ],
+        "cover": "https://i-blog.csdnimg.cn/direct/d8054047c4f34f748cd1a31993cc8371.png",
+        "cropOpen": false,
+        "declaration": [
+          "部分内容由AI辅助生成"
+        ],
+        "description": "本文结合《末法纪元》门禁和导航源码，梳理动态通行变化对连通区域、路线、巡游及地图底图的影响，解释版本号、合法空结果和双向开关验证，避免门已打开而上游缓存仍拒绝目标。",
+        "tags": [
+          "godot",
+          "缓存失效",
+          "导航版本",
+          "寻路",
+          "游戏开发"
+        ]
+      },
+      "validation": {
+        "codes": 3,
+        "images": [
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/006508ec93134cdb864cf503de12fb19.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/9ef2dcab87e3406ab22f226bad7f21a6.png#pic_center"
+          },
+          {
+            "ok": true,
+            "src": "https://i-blog.csdnimg.cn/direct/c46ce5f94afb4ac79824dd73fbb7d454.png#pic_center"
+          }
+        ],
+        "refs": [
+          {
+            "text": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172508001"
+          },
+          {
+            "text": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172380173"
+          },
+          {
+            "text": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
+            "url": "https://blog.csdn.net/FungLeo/article/details/172508001"
+          }
+        ],
+        "signature": true
+      }
     },
     {
       "id": "GAME-21",
@@ -1802,20 +2334,20 @@
     "Godot": "13231042"
   },
   "lastRun": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "submitted": [
-      "GAME-09",
-      "GAME-10",
-      "GAME-11",
-      "GAME-12"
+      "GAME-17",
+      "GAME-18",
+      "GAME-19",
+      "GAME-20"
     ],
-    "nextArticle": "GAME-13",
-    "lastVerifiedAt": "2026-12-14T00:17:03+08:00",
+    "nextArticle": "GAME-21",
+    "lastVerifiedAt": "2026-12-16T00:14:31+08:00",
     "reviewStatuses": {
-      "GAME-09": "已发布",
-      "GAME-10": "已发布",
-      "GAME-11": "已发布",
-      "GAME-12": "已发布"
+      "GAME-17": "已发布",
+      "GAME-18": "已发布",
+      "GAME-19": "待审核",
+      "GAME-20": "已发布"
     },
     "localAndOnlineLinksVerified": true,
     "localValidationPassed": true
