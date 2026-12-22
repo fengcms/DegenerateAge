@@ -558,31 +558,31 @@
     "id": "GAME-21",
     "title": "Godot 游戏开发·末法纪元 21·624个候选点，需要跑624次完整寻路吗",
     "file": "21-六百多个候选点需要逐个寻路吗.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172571069",
     "references": [
       {
         "target": "GAME-19",
         "replacement": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508001",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-19",
         "replacement": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508001",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       }
     ]
   },
@@ -590,31 +590,31 @@
     "id": "GAME-22",
     "title": "Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击",
     "file": "22-自动战斗不是循环按攻击.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172571121",
     "references": [
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-21",
         "replacement": "第21篇《Godot 游戏开发·末法纪元 21·624个候选点，需要跑624次完整寻路吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571069",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-21",
         "replacement": "第21篇《Godot 游戏开发·末法纪元 21·624个候选点，需要跑624次完整寻路吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571069",
+        "status": "linked"
       }
     ]
   },
@@ -622,43 +622,43 @@
     "id": "GAME-23",
     "title": "Godot 游戏开发·末法纪元 23·自动找怪，为什么要记住上次走到哪里",
     "file": "23-自动找怪为什么要记住巡游进度.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172571130",
     "references": [
       {
         "target": "GAME-21",
         "replacement": "第21篇《Godot 游戏开发·末法纪元 21·624个候选点，需要跑624次完整寻路吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571069",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       }
     ]
   },
@@ -666,31 +666,31 @@
     "id": "GAME-24",
     "title": "Godot 游戏开发·末法纪元 24·Boss还剩血，角色为什么跑去打旁边那只",
     "file": "24-Boss打到一半为什么换目标.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172571138",
     "references": [
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       }
     ]
   },
@@ -698,37 +698,37 @@
     "id": "GAME-25",
     "title": "Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵",
     "file": "25-地图变大刷新怪物不能跟着变贵.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172634726",
     "references": [
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       },
       {
         "target": "GAME-24",
         "replacement": "第24篇《Godot 游戏开发·末法纪元 24·Boss还剩血，角色为什么跑去打旁边那只》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571138",
+        "status": "linked"
       },
       {
         "target": "GAME-12",
         "replacement": "第12篇《Godot 游戏开发·末法纪元 12·地图越来越多，为什么拆成一图一目录》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380188",
+        "status": "linked"
       },
       {
         "target": "GAME-24",
         "replacement": "第24篇《Godot 游戏开发·末法纪元 24·Boss还剩血，角色为什么跑去打旁边那只》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571138",
+        "status": "linked"
       }
     ]
   },
@@ -736,49 +736,49 @@
     "id": "GAME-26",
     "title": "Godot 游戏开发·末法纪元 26·免费步行和付费车夫，怎样各自有用",
     "file": "26-免费步行与付费车夫怎样各有价值.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172634744",
     "references": [
       {
         "target": "GAME-07",
         "replacement": "第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322336",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-08",
         "replacement": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322358",
+        "status": "linked"
       },
       {
         "target": "GAME-25",
         "replacement": "第25篇《Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634726",
+        "status": "linked"
       },
       {
         "target": "GAME-07",
         "replacement": "第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322336",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-25",
         "replacement": "第25篇《Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634726",
+        "status": "linked"
       }
     ]
   },
@@ -786,43 +786,43 @@
     "id": "GAME-27",
     "title": "Godot 游戏开发·末法纪元 27·右上角的小地图，该装下整个世界吗",
     "file": "27-小地图显示整张图还是附近道路.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172634760",
     "references": [
       {
         "target": "GAME-26",
         "replacement": "第26篇《Godot 游戏开发·末法纪元 26·免费步行和付费车夫，怎样各自有用》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634744",
+        "status": "linked"
       },
       {
         "target": "GAME-17",
         "replacement": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507958",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-17",
         "replacement": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507958",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-26",
         "replacement": "第26篇《Godot 游戏开发·末法纪元 26·免费步行和付费车夫，怎样各自有用》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634744",
+        "status": "linked"
       }
     ]
   },
@@ -830,55 +830,55 @@
     "id": "GAME-28",
     "title": "Godot 游戏开发·末法纪元 28·迷雾、任务标记和路线，怎样讲清同一个世界",
     "file": "28-迷雾任务标记和路线怎样共用世界.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172634770",
     "references": [
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-19",
         "replacement": "第19篇《Godot 游戏开发·末法纪元 19·看着能过的墙角，为什么角色走不过去》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508001",
+        "status": "linked"
       },
       {
         "target": "GAME-27",
         "replacement": "第27篇《Godot 游戏开发·末法纪元 27·右上角的小地图，该装下整个世界吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634760",
+        "status": "linked"
       },
       {
         "target": "GAME-26",
         "replacement": "第26篇《Godot 游戏开发·末法纪元 26·免费步行和付费车夫，怎样各自有用》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634744",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-26",
         "replacement": "第26篇《Godot 游戏开发·末法纪元 26·免费步行和付费车夫，怎样各自有用》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634744",
+        "status": "linked"
       },
       {
         "target": "GAME-27",
         "replacement": "第27篇《Godot 游戏开发·末法纪元 27·右上角的小地图，该装下整个世界吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634760",
+        "status": "linked"
       }
     ]
   },
@@ -886,31 +886,31 @@
     "id": "GAME-29",
     "title": "Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害",
     "file": "29-一次攻击在哪一步算伤害.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172697427",
     "references": [
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       },
       {
         "target": "GAME-08",
         "replacement": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322358",
+        "status": "linked"
       },
       {
         "target": "GAME-08",
         "replacement": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322358",
+        "status": "linked"
       },
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       }
     ]
   },
@@ -918,25 +918,25 @@
     "id": "GAME-30",
     "title": "Godot 游戏开发·末法纪元 30·伤害里有随机，出了问题怎样重来一遍",
     "file": "30-伤害公式为什么要能更换随机源.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172697461",
     "references": [
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       }
     ]
   },
@@ -944,49 +944,49 @@
     "id": "GAME-31",
     "title": "Godot 游戏开发·末法纪元 31·怪物死了以后，状态机还没下班",
     "file": "31-怪物状态机还要管理死亡以后.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172748737",
     "references": [
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-25",
         "replacement": "第25篇《Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634726",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-25",
         "replacement": "第25篇《Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634726",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       }
     ]
   },
@@ -994,37 +994,37 @@
     "id": "GAME-32",
     "title": "Godot 游戏开发·末法纪元 32·Boss还没接战，怎么已经开始放技能了",
     "file": "32-Boss没有接战为什么已经放技能.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172748753",
     "references": [
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-13",
         "replacement": "第13篇《Godot 游戏开发·末法纪元 13·怪物可以按章分，招式为什么不能跟着名字写死》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444395",
+        "status": "linked"
       },
       {
         "target": "GAME-31",
         "replacement": "第31篇《Godot 游戏开发·末法纪元 31·怪物死了以后，状态机还没下班》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172748737",
+        "status": "linked"
       },
       {
         "target": "GAME-13",
         "replacement": "第13篇《Godot 游戏开发·末法纪元 13·怪物可以按章分，招式为什么不能跟着名字写死》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172444395",
+        "status": "linked"
       },
       {
         "target": "GAME-31",
         "replacement": "第31篇《Godot 游戏开发·末法纪元 31·怪物死了以后，状态机还没下班》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172748737",
+        "status": "linked"
       }
     ]
   },
@@ -1032,43 +1032,43 @@
     "id": "GAME-33",
     "title": "Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数",
     "file": "33-技能不只是几个伤害系数.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172795463",
     "references": [
       {
         "target": "GAME-11",
         "replacement": "第11篇《Godot 游戏开发·末法纪元 11·JSON越写越多，怎样把配置错误拦在进游戏之前》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380173",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-24",
         "replacement": "第24篇《Godot 游戏开发·末法纪元 24·Boss还剩血，角色为什么跑去打旁边那只》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571138",
+        "status": "linked"
       },
       {
         "target": "GAME-24",
         "replacement": "第24篇《Godot 游戏开发·末法纪元 24·Boss还剩血，角色为什么跑去打旁边那只》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571138",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-32",
         "replacement": "第32篇《Godot 游戏开发·末法纪元 32·Boss还没接战，怎么已经开始放技能了》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172748753",
+        "status": "linked"
       }
     ]
   },
@@ -1076,49 +1076,49 @@
     "id": "GAME-34",
     "title": "Godot 游戏开发·末法纪元 34·从武士扩到法师，原来只有一个职业也会留下这么多假设",
     "file": "34-从武士扩到法师哪里容易写死.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172795466",
     "references": [
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       },
       {
         "target": "GAME-08",
         "replacement": "第08篇《Godot 游戏开发·末法纪元 08·功能越来越齐，什么时候该停下来审查一次》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322358",
+        "status": "linked"
       },
       {
         "target": "GAME-09",
         "replacement": "第09篇《Godot 游戏开发·末法纪元 09·从网页状态走到游戏状态，职责该怎么分》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380139",
+        "status": "linked"
       },
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       },
       {
         "target": "GAME-33",
         "replacement": "第33篇《Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795463",
+        "status": "linked"
       }
     ]
   },
@@ -1126,49 +1126,49 @@
     "id": "GAME-35",
     "title": "Godot 游戏开发·末法纪元 35·怪都围上来了，法师为什么还不放群攻",
     "file": "35-被围住以后法师为什么不群攻.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172795472",
     "references": [
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       },
       {
         "target": "GAME-31",
         "replacement": "第31篇《Godot 游戏开发·末法纪元 31·怪物死了以后，状态机还没下班》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172748737",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-33",
         "replacement": "第33篇《Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795463",
+        "status": "linked"
       },
       {
         "target": "GAME-18",
         "replacement": "第18篇《Godot 游戏开发·末法纪元 18·键盘、鼠标和自动移动，到底谁说了算》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507990",
+        "status": "linked"
       },
       {
         "target": "GAME-22",
         "replacement": "第22篇《Godot 游戏开发·末法纪元 22·自动战斗，不是写一个循环替玩家按攻击》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172571121",
+        "status": "linked"
       },
       {
         "target": "GAME-33",
         "replacement": "第33篇《Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795463",
+        "status": "linked"
       }
     ]
   },
@@ -1176,37 +1176,37 @@
     "id": "GAME-36",
     "title": "Godot 游戏开发·末法纪元 36·蓝条变长以后，自动喝药和魔法盾才刚开始算账",
     "file": "36-自动喝药和魔法盾怎样形成资源玩法.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://blog.csdn.net/FungLeo/article/details/172795483",
     "references": [
       {
         "target": "GAME-34",
         "replacement": "第34篇《Godot 游戏开发·末法纪元 34·从武士扩到法师，原来只有一个职业也会留下这么多假设》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795466",
+        "status": "linked"
       },
       {
         "target": "GAME-35",
         "replacement": "第35篇《Godot 游戏开发·末法纪元 35·怪都围上来了，法师为什么还不放群攻》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795472",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-34",
         "replacement": "第34篇《Godot 游戏开发·末法纪元 34·从武士扩到法师，原来只有一个职业也会留下这么多假设》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795466",
+        "status": "linked"
       },
       {
         "target": "GAME-35",
         "replacement": "第35篇《Godot 游戏开发·末法纪元 35·怪都围上来了，法师为什么还不放群攻》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795472",
+        "status": "linked"
       }
     ]
   },
@@ -1214,49 +1214,49 @@
     "id": "GAME-37",
     "title": "Godot 游戏开发·末法纪元 37·技能能升级以后，怎样留下成长又不把数值推翻",
     "file": "37-技能升阶怎样留下成长空间.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://fungleo.blog.csdn.net/article/details/172845310",
     "references": [
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-07",
         "replacement": "第07篇《Godot 游戏开发·末法纪元 07·从产品文档到代码，中间那一步怎么拆》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172322336",
+        "status": "linked"
       },
       {
         "target": "GAME-36",
         "replacement": "第36篇《Godot 游戏开发·末法纪元 36·蓝条变长以后，自动喝药和魔法盾才刚开始算账》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795483",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-36",
         "replacement": "第36篇《Godot 游戏开发·末法纪元 36·蓝条变长以后，自动喝药和魔法盾才刚开始算账》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795483",
+        "status": "linked"
       }
     ]
   },
@@ -1264,49 +1264,49 @@
     "id": "GAME-38",
     "title": "Godot 游戏开发·末法纪元 38·差了几十级装备，为什么打怪还没明显变慢",
     "file": "38-等级高了为什么打怪没慢多少.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://fungleo.blog.csdn.net/article/details/172845346",
     "references": [
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-25",
         "replacement": "第25篇《Godot 游戏开发·末法纪元 25·地图变大了，刷新怪物不能跟着越来越贵》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634726",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-35",
         "replacement": "第35篇《Godot 游戏开发·末法纪元 35·怪都围上来了，法师为什么还不放群攻》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795472",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-35",
         "replacement": "第35篇《Godot 游戏开发·末法纪元 35·怪都围上来了，法师为什么还不放群攻》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795472",
+        "status": "linked"
       }
     ]
   },
@@ -1314,49 +1314,49 @@
     "id": "GAME-39",
     "title": "Godot 游戏开发·末法纪元 39·装备落后二十级，怎样有缓冲又有换装压力",
     "file": "39-装备跨级二十级缓冲怎样设计.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://fungleo.blog.csdn.net/article/details/172845366",
     "references": [
       {
         "target": "GAME-29",
         "replacement": "第29篇《Godot 游戏开发·末法纪元 29·一次攻击，到底在哪一步算伤害》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172697427",
+        "status": "linked"
       },
       {
         "target": "GAME-33",
         "replacement": "第33篇《Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795463",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-10",
         "replacement": "第10篇《Godot 游戏开发·末法纪元 10·同一种武器，为什么不能共用一份装备数据》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172380163",
+        "status": "linked"
       },
       {
         "target": "GAME-20",
         "replacement": "第20篇《Godot 游戏开发·末法纪元 20·一扇门打开以后，哪些缓存应该作废》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172508022",
+        "status": "linked"
       },
       {
         "target": "GAME-33",
         "replacement": "第33篇《Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795463",
+        "status": "linked"
       },
       {
         "target": "GAME-38",
         "replacement": "第38篇《Godot 游戏开发·末法纪元 38·差了几十级装备，为什么打怪还没明显变慢》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://fungleo.blog.csdn.net/article/details/172845346",
+        "status": "linked"
       }
     ]
   },
@@ -1364,43 +1364,43 @@
     "id": "GAME-40",
     "title": "Godot 游戏开发·末法纪元 40·地上的攻击范围，为什么不能直接画个圆",
     "file": "40-地上的攻击范围为什么必须是椭圆.md",
-    "publishedUrl": null,
+    "publishedUrl": "https://fungleo.blog.csdn.net/article/details/172845389",
     "references": [
       {
         "target": "GAME-17",
         "replacement": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507958",
+        "status": "linked"
       },
       {
         "target": "GAME-32",
         "replacement": "第32篇《Godot 游戏开发·末法纪元 32·Boss还没接战，怎么已经开始放技能了》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172748753",
+        "status": "linked"
       },
       {
         "target": "GAME-27",
         "replacement": "第27篇《Godot 游戏开发·末法纪元 27·右上角的小地图，该装下整个世界吗》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172634760",
+        "status": "linked"
       },
       {
         "target": "GAME-17",
         "replacement": "第17篇《Godot 游戏开发·末法纪元 17·斜着看的世界，坐标不能跟着乱》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172507958",
+        "status": "linked"
       },
       {
         "target": "GAME-32",
         "replacement": "第32篇《Godot 游戏开发·末法纪元 32·Boss还没接战，怎么已经开始放技能了》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172748753",
+        "status": "linked"
       },
       {
         "target": "GAME-33",
         "replacement": "第33篇《Godot 游戏开发·末法纪元 33·加一项技能，远不止填一个伤害系数》",
-        "url": null,
-        "status": "plain_text_until_published"
+        "url": "https://blog.csdn.net/FungLeo/article/details/172795463",
+        "status": "linked"
       }
     ]
   },
